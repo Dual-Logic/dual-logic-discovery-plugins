@@ -10,7 +10,7 @@ the roadmap shows how their time actually goes.
 They keep the roadmap and send a copy to Dual Logic. Dual Logic uses it to build and support the work.
 Clients on the Dual Logic portal can save it there.
 
-Claude: upload `ai-integration-roadmap-builder.zip` (Customize › Skills › Upload) and say "Build my AI
+Claude: upload `ai-integration-roadmap-builder.zip` (Plugins › Add › Upload plugin) and say "Build my AI
 roadmap". Microsoft 365 Copilot: use the Copilot package. Any other tool: paste `fallback-prompt.md`.
 
 ## Source

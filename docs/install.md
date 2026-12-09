@@ -26,17 +26,19 @@ or not fully documented. Confirm them on the first real install, then update thi
 | | Claude | ChatGPT | Microsoft 365 Copilot |
 |---|---|---|---|
 | **Org-wide** | Owner provisions the skills (Team/Enterprise) | Admin uploads the plugin zip | Admin uploads the app package |
-| **One person** | Upload each skill zip | Upload each skill zip | Upload each skill zip |
+| **One person** | Plugins › Add › Upload plugin, each skill zip | Skills › Add › Upload, each skill zip | Plugins › Cowork › Add › Upload, each skill zip |
 | **Plans** | Any paid plan; Team/Enterprise owner must enable Skills | Business, Enterprise, Edu | Microsoft Copilot (Premium) / Microsoft 365 Copilot license (**verify** naming) |
 | **Package** | `claude/<plugin>/<skill>.zip` | `chatgpt/<plugin>-plugin.zip`; single skills in `chatgpt/skills/` | `copilot/<plugin>-app-package.zip`; single skills in `copilot/skills/` |
 | **Not packaged** | | AI Integration Roadmap (use the paste-in prompt) | |
 
 ## Claude
 
-- **Org-wide (Team or Enterprise):** an owner goes to Organization settings › Plugins & skills, turns
-  on Skills (and code execution), and uploads each skill zip to provision it for everyone.
-- **One person:** Settings › Capabilities › turn on "Code execution and file creation", then
-  Customize › Skills › + › Upload a skill, one zip at a time.
+- **Org-wide (Team or Enterprise):** an owner goes to Admin settings › Capabilities, turns on "Cloud
+  code execution and file creation" and Skills, then uploads the skills from the org Plugins page
+  ("Manage org plugins") to provision them for everyone.
+- **One person:** Settings › Capabilities › turn on "Code execution and file creation" (newer layout:
+  "Create and edit files"). Then Plugins › Add › Upload plugin, one skill zip at a time. Older
+  accounts still show Customize › Skills › + › Upload a skill.
 - **Claude Code or Cowork:** `/plugin install <plugin> --marketplace Dual-Logic/dual-logic-discovery-plugins`
   (the repo is public).
 
@@ -62,8 +64,11 @@ or not fully documented. Confirm them on the first real install, then update thi
 - **Org-wide:** in the Microsoft 365 admin center, Agents › Tools › Registry › Upload, then install
   `copilot/<plugin>-app-package.zip`. Under Agents › Settings › Agent and plugin access, allow the
   publisher. Under Agents › Tools › Plugins › [plugin] › Users, choose All users or groups.
-- **One person:** Copilot Chat › Agents › More agents › Add › Upload skill, one zip from
-  `copilot/skills/` at a time (each has SKILL.md at the zip root, as Copilot requires).
+- **One person (Cowork, the route the Discovery Overview uses):** Plugins › Cowork tab › Add ›
+  Upload, one zip from `copilot/skills/` at a time (each has SKILL.md at the zip root, as Copilot
+  requires). Run the discovery in a Cowork project, not a Notebook: notebooks don't run skills.
+- **One person (Copilot Chat only):** Agents › More agents › Add › Upload skill. Needs Microsoft
+  Copilot (Premium).
 - **Package:** a Teams/Microsoft 365 app manifest (v1.31) listing the skills under `agentSkills`, with
   the Dual Logic icons. No declarative agent. The manifest id is fixed per plugin, so uploading a new
   version replaces the old one.
@@ -72,7 +77,8 @@ or not fully documented. Confirm them on the first real install, then update thi
   The roadmap builder is about 20,500, and the build warns about it.
 - **Verify:** we assembled the manifest from Microsoft's documentation. We didn't generate it with
   `wiqd plugin create`. Run `wiqd` validation (or a test upload) before the first client install.
-  Also verify that skills can be used from inside a Copilot Notebook.
+  Also verify that uploaded skills run in Cowork project tasks, and whether Cowork's Upload accepts
+  the app package as well as single skills.
 - Help pages: learn.microsoft.com "Build skills for Copilot Chat", "Deploy a plugin",
   microsoft.github.io/wiqd plugin reference.
 

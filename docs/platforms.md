@@ -12,33 +12,41 @@ Logic. Items marked **verify** were new or unconfirmed when we wrote this guide.
 
 | | Claude | ChatGPT | Gemini | Microsoft 365 Copilot |
 |---|---|---|---|---|
-| **Workspace** | Project | Project | Gemini notebook (personal or Workspace, rolling out); a Gem for Workspace accounts until Gems move to Skills | Copilot Notebook |
-| **Conversation guides** | Skills, run by name (Team/Enterprise owner must enable) | The Discovery Overview plugin, installed by a workspace admin (Business/Enterprise/Edu), or skill uploads; fallback: guide files in the project | Guide files in the notebook (or Gem knowledge), called by name | The Discovery Overview skills, installed by an admin as a plugin or uploaded by the user; fallback: guide files as notebook references |
-| **Saving an output** | Download the file, upload it to project files | "Add to project sources" on the response (**verify**); otherwise download and upload | Export to Google Docs, then add the Doc as a Drive source (it stays current) | "Save to Pages" or "Edit in Pages", then add the Page to the notebook |
-| **Slide deck** | File creation makes a .pptx (needs code execution and file creation on); fallback: an HTML slide artifact | ChatGPT Slides, export to .pptx or Google Slides (**verify**) | Canvas, ask for a presentation; Slides export **unconfirmed**, fallback: Canvas web page | Save the summary as a Word file, then Copilot in PowerPoint: "Create a presentation from file" (Microsoft 365 Copilot license) |
-| **Operating model visual** | HTML/SVG artifact (renders natively) | Canvas, HTML with preview | Canvas, ask for a web page | A PowerPoint slide (SmartArt or shapes) built by Copilot in PowerPoint, or Mermaid source pasted into a Mermaid editor |
+| **Workspace** | Project (classic: Project coordinator off) | Project | Gemini notebook (personal or Workspace, rolling out); a Gem for Workspace accounts until Gems move to Skills | Cowork project |
+| **Conversation guides** | Skills, uploaded on the Plugins page (Team/Enterprise owner must enable Skills) | The Discovery Overview plugin, installed by a workspace admin (Business/Enterprise/Edu), or skill uploads; fallback: guide files in the project | Guide files in the notebook (or Gem knowledge), called by name | The Discovery Overview skills, uploaded to Cowork on the Plugins page; fallback: guide files in the project |
+| **Saving an output** | Download the file, upload it to project files | "Add to project sources" on the response (**verify**); otherwise download and upload | Export to Google Docs, then add the Doc as a Drive source (it stays current) | Cowork saves the output file to OneDrive; it shows under the project's Outputs |
+| **Slide deck** | File creation makes a .pptx (needs code execution and file creation on); fallback: an HTML slide artifact | ChatGPT Slides, export to .pptx or Google Slides (**verify**) | Canvas, ask for a presentation; Slides export **unconfirmed**, fallback: Canvas web page | Cowork makes the .pptx with its built-in PowerPoint skill |
+| **Operating model visual** | HTML/SVG artifact (renders natively) | Canvas, HTML with preview | Canvas, ask for a web page | An .html file from Cowork, or one PowerPoint slide in the deck |
 
 To install the plugins themselves, see `install.md` (in the Dual Logic kit).
 
 ## Claude (claude.ai)
 
-- **Create the project.** Sidebar › Projects › Create project. Name it, then "Set project instructions"
-  and add files. Files: 30 MB each, and up to 20 per chat.
-- **Install the skills.** Settings › Capabilities: turn on "Code execution and file creation". Then
-  Customize › Skills › + › Upload a skill, one zip at a time. Skills belong to the account, not the
-  project, so start each conversation inside the project and call the skill there. On Team and
-  Enterprise an owner must turn on Skills (Organization settings › Plugins & skills) and can provision
-  them for everyone.
+Claude renamed **Customize** to **Plugins** in late 2026. Older accounts may still show Customize.
+
+- **Turn on file creation.** Settings › Capabilities › **Code execution and file creation** (newer
+  layouts call it "Create and edit files"). Team and Enterprise: an owner turns on **Cloud code
+  execution and file creation** in Admin settings › Capabilities, and turns on **Skills**. Skills
+  need this setting.
+- **Install the skills.** Sidebar › **Plugins** › **Add** › **Upload plugin**, one skill zip at a
+  time. Each zip holds one skill folder. The skills show under "Your plugins". Older layout:
+  Customize › Skills › + › Upload a skill. Skills belong to the account, not the project, so start
+  each conversation inside the project and call the skill there.
+- **Create the project.** Sidebar › Projects › **New project**. Type the name. Turn **Project
+  coordinator** (Beta) off: the discovery uses a classic project, which you can share and which has
+  "Set project instructions". Then click **Create project**, click **Set project instructions**,
+  paste, and click **Save instructions**. Add files with **+** in the project knowledge area. Files:
+  30 MB each, and up to 20 per chat.
 - **No skills?** Upload the guide files to the project instead. The project instructions point to them
   by name.
 - **Save outputs.** Download the output (or copy it into a .md file) and upload it to the project files.
-- **Share with colleagues.** Team and Enterprise: share the project from its menu. Each colleague also
-  needs the skills, unless an owner provisioned them for everyone.
+- **Share with colleagues.** Team and Enterprise: share the project from its menu ("Share project").
+  Each colleague also needs the skills, unless an owner provisioned them for everyone.
 - **Deck.** Ask for a .pptx (file creation). If file creation is off, ask for an HTML slide artifact
   and use its export option if shown.
 - **Visual.** HTML or SVG artifact.
-- Help pages: support.claude.com articles 9519177 (projects), 12512180 (skills), 12512198 (custom
-  skills), 13119606 (org skills), 12111783 (files).
+- Help pages: support.claude.com articles 17740565 (one Plugins page), 12512180 (skills), 9519177
+  (projects), 9517075 (what projects are), 12111783 (files), 13837440 (plugins).
 
 ## ChatGPT
 
@@ -74,32 +82,34 @@ To install the plugins themselves, see `install.md` (in the Dual Logic kit).
 
 ## Microsoft 365 Copilot
 
-- **Create the notebook.** Copilot app › Notebooks › New notebook › Add Copilot instructions, then add
-  references (the guide files in OneDrive or SharePoint). Needs a Microsoft 365 Copilot license and
-  OneDrive.
-- **Guides.** Add them as notebook references. The notebook instructions call them by name. (You can
-  build an Agent Builder agent, with 8,000-character instructions, but you can't use it inside a
-  notebook. Don't use one for this kit.)
-- **Save outputs.** On the response, "Save to Pages" (or "Edit in Pages"), title the Page with the
-  file name without ".md" (for example "01-direction"). Then add the Page to the notebook if Copilot
-  doesn't add it automatically.
-- **Share with colleagues.** Share the notebook if the option shows (**verify**). Otherwise each
-  colleague runs their conversation in their own notebook and sends the Page to the coordinator.
-- **Check the instructions.** After you paste them, check that they still end with the SUMMARY
-  section. Microsoft doesn't publish the notebook instruction limit.
-- **Deck.** Ask Copilot to write the summary as a Word document and save it to OneDrive. In
-  PowerPoint, Copilot › "Create a presentation from file" and pick it. Needs the Microsoft 365
-  Copilot license.
-- **Visual.** In the same deck, ask Copilot in PowerPoint for one slide that shows the operating model
-  as stages with teams and systems underneath. Or paste the Mermaid source from the summary into a
-  Mermaid editor and insert the picture.
-- Help pages: support.microsoft.com "Copilot Notebooks licensing" and "Add reference files to your
-  Microsoft 365 Copilot notebooks"; learn.microsoft.com "Agent Builder".
+The discovery runs in **Copilot Cowork**, inside a Cowork **project**. Don't use a Copilot Notebook:
+notebooks don't run skills. Cowork needs a Microsoft 365 Copilot license. Cowork use is billed by
+usage, and an admin can turn it off or set limits, so check with IT first. Microsoft renamed
+Cowork's **Customize** page to **Plugins** in November 2026.
+
+- **Install the skills.** Sidebar › **Plugins** › **Cowork** tab › **Add** › **Upload**, one skill zip
+  at a time (each zip has SKILL.md at its root, up to 10 MB). Cowork does not check uploaded skills.
+  An admin can also install the app package for everyone (see `install.md`).
+- **Create the project.** Sidebar › **Projects** › **+** (or "Add project"). Type the name, pick a
+  color, click **Create**. Then open the project › **More actions** (•••) › **Edit instructions**,
+  paste, and click **Save**. Project instructions take priority over your general Cowork
+  instructions. Add the organization profile and other files to the project context.
+- **Run the conversations.** Start each one as a new task inside the project, in Cowork (not Chat).
+- **Save outputs.** Ask Cowork to save each output as a file named as the guide says (for example
+  `01-direction.md`). Cowork saves files to OneDrive, and they show under the project's **Outputs**.
+- **Share with colleagues.** Cowork projects are private to the person who made them. Each colleague
+  runs their conversation in their own project and sends the output file to the coordinator.
+- **Deck.** Cowork makes the .pptx itself with its built-in PowerPoint skill, saved to OneDrive.
+- **Visual.** Ask Cowork for the filled template as an .html file, or one PowerPoint slide in the deck.
+- Help pages: learn.microsoft.com "Customize Copilot Cowork" (cowork-customize), "Use projects in
+  Copilot Cowork and Chat" (cowork-projects), "Copilot Cowork FAQ", "What's new in Copilot Cowork".
 
 ## Open items to verify
 
 - ChatGPT Skills and Slides articles; Gemini Gems-to-Skills page (all dated Dec 2026).
 - Gemini Gem file limit (widely cited as 10).
-- Copilot Notebook reference limits (Microsoft pages disagree: 50 / 100 / 300).
+- Copilot Cowork: the label for adding files to a project, and whether uploaded skills run in
+  project tasks (Microsoft's pages don't say; test on first install).
+- Claude: whether Project coordinator projects run uploaded skills (we use a classic project).
 - Gemini Canvas export to Google Slides.
 - Whether ChatGPT and Copilot render Mermaid inline.

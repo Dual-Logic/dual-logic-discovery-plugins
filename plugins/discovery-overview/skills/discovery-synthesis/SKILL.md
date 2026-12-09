@@ -209,10 +209,9 @@ Then give the person the deck on their platform:
   PowerPoint or Google Slides.
 - **Gemini:** in Canvas, create the presentation. If it can't export to Google Slides, make a Canvas
   web page with one section per slide.
-- **Copilot:** if this skill can run code (Copilot skills include python-pptx), run the deck builder.
-  Otherwise write the deck content as a Word document (one heading per slide, bullets underneath,
-  notes in italics) and tell them to save it to OneDrive, then in PowerPoint use Copilot › "Create a
-  presentation from file".
+- **Copilot:** in Cowork, run the deck builder if code can run. Otherwise make the deck with Cowork's
+  built-in PowerPoint skill, following the design rules above. Cowork saves it to OneDrive, under the
+  project's Outputs.
 
 ## Step 5: The operating model visual
 
@@ -254,8 +253,8 @@ Then show it:
 - **Claude:** as an HTML artifact.
 - **ChatGPT:** in Canvas as HTML, using the preview.
 - **Gemini:** in Canvas as a web page.
-- **Copilot:** if this skill can run code, save the filled page as an .html file for the person to
-  download and open in a browser. Otherwise build one PowerPoint slide with the same parts (stages in a
+- **Copilot:** in Cowork, save the filled page as an .html file for the person to download and open
+  in a browser. Otherwise build one PowerPoint slide with the same parts (stages in a
   row with volume, teams and where the time goes; each team's step and the shortlist at the side).
 
 If the platform can't run the template, give the Mermaid version below as a fallback:
@@ -287,9 +286,8 @@ organization. Then they can send the three to Dual Logic or bring them to the fo
 - **Claude:** deck as .pptx (file creation) or an HTML slide artifact; visual as an HTML/SVG artifact.
 - **ChatGPT:** ChatGPT slides, export to PowerPoint or Google Slides; visual in Canvas.
 - **Gemini:** Canvas for both; a web page if Slides export isn't offered.
-- **Copilot:** .pptx built in code if the skill can run code; otherwise a Word file, then PowerPoint ›
-  Copilot › "Create a presentation from file". Visual: the filled template as an .html file, or one
-  PowerPoint slide.
+- **Copilot (Cowork):** .pptx from the deck builder, or from Cowork's built-in PowerPoint skill.
+  Visual: the filled template as an .html file, or one PowerPoint slide.
 
 ## Adopt, Redesign, Compete (if reference/adopt-redesign-compete.md isn't available)
 

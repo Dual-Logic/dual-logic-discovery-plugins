@@ -9,12 +9,12 @@ It's an interview only. It doesn't read your email, calendar, files or connected
 ## Use it in Claude
 
 1. Save `leader-interview.zip` to your computer. Don't unzip it.
-2. In Claude, open **Customize** in the left sidebar, then the **Skills** tab.
-3. Click **+ Add**, choose **Upload skill**, select the zip and click **Upload**.
+2. In Claude, open **Plugins** in the left sidebar (older accounts: **Customize**, then the **Skills** tab).
+3. Click **Add**, choose **Upload plugin**, select the zip and upload it. (Older accounts: **+**, then **Upload a skill**.)
 4. Check that the skill is switched on. Don't click **Publish to org**.
 5. Start a new chat, type **/**, choose **leader-interview**, add "Start my leader interview," and send.
 
-If you don't see **Skills**, use the paste-in prompt instead. It runs the same interview.
+If you can't upload skills, use the paste-in prompt instead. It runs the same interview.
 
 ## Use it in ChatGPT, Copilot or Gemini
 

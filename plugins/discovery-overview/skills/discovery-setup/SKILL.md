@@ -58,18 +58,21 @@ Up to 10 minutes, and never more than 30: about 11 questions.
 Ask which AI tool they'll use for the discovery: Claude, ChatGPT, Gemini, Microsoft 365 Copilot, or
 another. If it's a company or team plan, ask whether they can upload files and create projects or notebooks
 (admins sometimes turn these off). On a Claude Team or Enterprise plan, also ask whether they can add
-skills (Customize › Skills); if they aren't sure, plan for both routes.
+skills (Plugins › Add › Upload plugin; older accounts: Customize › Skills); if they aren't sure, plan
+for both routes.
 
 Note what that means, from the platform guide:
 
-- **Claude:** project + skills. If skills can't be turned on, guide files in the project instead.
+- **Claude:** a classic project (Project coordinator off) + skills. If skills can't be turned on,
+  guide files in the project instead.
 - **ChatGPT:** project + the Discovery Overview plugin (or its skills), which a workspace admin
   installs. If skills aren't available in their workspace, guide files in the project instead.
 - **Gemini:** a notebook if they have notebooks; otherwise a Gem (Workspace accounts).
-- **Copilot:** a Copilot Notebook + the Discovery Overview skills (installed by an admin as a plugin,
-  or uploaded by the user). If skills aren't available, guide files as notebook references instead. Ask whether they see **Notebooks** in
-  the Copilot app: Notebooks need a Microsoft 365 Copilot license, and Copilot Chat alone doesn't have
-  them. If they don't, tell them to ask IT for a license before they continue.
+- **Copilot:** a Copilot Cowork project + the Discovery Overview skills (uploaded on Plugins › Cowork,
+  or installed by an admin). Never a Copilot Notebook: notebooks don't run skills. If skills aren't
+  available, guide files in the project instead. Ask whether they see **Cowork** and **Projects** in
+  the Copilot app: Cowork needs a Microsoft 365 Copilot license, and an admin can turn it off. If they
+  don't see them, tell them to ask IT before they continue.
 - **Other:** any tool with a project or workspace that holds instructions and files. Use the generic
   steps.
 
@@ -101,8 +104,8 @@ those briefs to the project, and the summary will use them.
 ## Step 3: Write the outputs
 
 Say "I have what I need" and produce four outputs, each in its own clearly labeled block so the
-person can copy it. Use their platform's terms (project, notebook or Gem; files, sources or
-references).
+person can copy it. Use their platform's terms (project, notebook or Gem; files, sources, project
+context or references).
 
 ### Output 1: Checklist
 
@@ -112,8 +115,8 @@ A short checklist, in order, for their platform. Typically:
 - [ ] Create the project and name it "[Organization] AI discovery".
 - [ ] Paste the project instructions (Output 3).
 - [ ] Save the organization profile (Output 4) as `00-organization-profile.md` and add it.
-- [ ] Add the conversation guides from the kit Dual Logic sent (Claude with skills: upload the five
-      discovery skill zips; ChatGPT or Copilot with the plugin installed: nothing to add; every other
+- [ ] Add the conversation guides from the kit Dual Logic sent (Claude or Copilot with skills: upload the
+      six discovery skill zips; ChatGPT with the plugin installed: nothing to add; every other
       case: upload the guide files `01-direction-guide.md` to `05-summary-guide.md`). If you don't have the kit, ask your Dual Logic contact for it.
 - [ ] Guide files only: also add `platforms.md`, `adopt-redesign-compete.md` and
       `operating-model-template.html` and `build_deck.py` (the summary uses them; the skills already include them).
@@ -129,17 +132,18 @@ A short checklist, in order, for their platform. Typically:
 
 Numbered steps with the exact menu path for their platform, from `reference/platforms.md`: creating
 the project, where to paste instructions, how to add files, how to install skills (Claude) and how to
-save each conversation's output back into the project. On Copilot, saved outputs are Pages: tell them
-to title each Page with its file name without ".md" (for example "01-direction"). Sharing the
-project with colleagues: Claude and ChatGPT projects can be shared from the project menu; on Copilot
-and Gemini, share the notebook if the option shows, otherwise each colleague runs their conversation
-in their own notebook and sends the output to the coordinator to add (verify).
+save each conversation's output back into the project. On Copilot, tell them to ask Cowork to save
+each output as a file with its file name (for example "01-direction.md"); it shows under the
+project's Outputs. Sharing the project with colleagues: Claude (classic) and ChatGPT projects can be
+shared from the project menu. Copilot Cowork projects are private, and on Gemini share the notebook
+if the option shows; otherwise each colleague runs their conversation in their own project or
+notebook and sends the output to the coordinator to add.
 
 ### Output 3: Project instructions
 
 Fill in the template below. Keep it under 6,000 characters so it fits every platform. Replace every
 [bracket]; remove lines that don't apply to their platform. On Copilot, tell them to check that the
-pasted instructions still end with the SUMMARY section; if they were cut off, tell Dual Logic.
+pasted project instructions still end with the SUMMARY section; if they were cut off, tell Dual Logic.
 
 ```
 You guide [Organization]'s AI discovery, which we run with Dual Logic, an AI consulting firm.
@@ -226,8 +230,10 @@ conversation 1: Direction'." Offer to change anything first.
 
 ## Platform summary (if reference/platforms.md isn't available)
 
-- **Claude:** Projects › Create project › Set project instructions; add files. Skills: Settings ›
-  Capabilities › turn on code execution and file creation, then Customize › Skills › Upload. Save:
+- **Claude:** Projects › New project (Project coordinator off) › Create project › Set project
+  instructions; add files with +. Skills: Settings › Capabilities › turn on code execution and file
+  creation (Team/Enterprise: an owner, in Admin settings › Capabilities), then Plugins › Add › Upload
+  plugin, one zip at a time (older accounts: Customize › Skills). Save:
   download the output, upload to project files. Deck: .pptx via file creation (fallback: HTML slide
   artifact). Visual: HTML or SVG artifact.
 - **ChatGPT:** Sidebar › New project; choose project-only memory; instructions in project settings;
@@ -236,8 +242,8 @@ conversation 1: Direction'." Offer to change anything first.
   Visual: Canvas HTML with preview.
 - **Gemini:** Notebooks › New notebook (or Gems › New Gem on Workspace). Save: export to Google Docs,
   add the Doc as a source. Deck and visual: Canvas.
-- **Copilot:** Copilot app › Notebooks › New notebook › Add Copilot instructions; add references from
-  OneDrive. Needs a Microsoft 365 Copilot license. Save: "Save to Pages", title the Page with the file
-  name, add it to the notebook. Deck: Word summary saved to OneDrive, then PowerPoint › Copilot ›
-  "Create a presentation from file". Visual: one PowerPoint slide built by Copilot in PowerPoint, or
-  the Mermaid source pasted into a Mermaid editor.
+- **Copilot:** Copilot Cowork (Microsoft 365 Copilot license). Skills: Plugins › Cowork › Add ›
+  Upload, one zip at a time. Project: Projects › + › name › Create, then More actions › Edit
+  instructions › Save; add files to the project context. Not a Notebook (notebooks don't run skills).
+  Save: ask Cowork to save the output file; it shows under Outputs. Deck: Cowork's built-in
+  PowerPoint skill makes the .pptx. Visual: an .html file, or one slide in the deck.

@@ -17,7 +17,7 @@ leader reviews before sending:
 5. Readiness: whether the team has room for change, whether to set a clear direction or give people
    room, where leaders may differ, and concerns.
 
-Claude: upload `leader-interview.zip` (Customize › Skills › Upload) and say "Start my leader
+Claude: upload `leader-interview.zip` (Plugins › Add › Upload plugin) and say "Start my leader
 interview". Other tools: paste the prompt you were sent into a new chat.
 
 ## combine-leader-briefs
