@@ -3,6 +3,23 @@
 Each plugin installs natively on Claude, ChatGPT and Microsoft 365 Copilot. On any other tool, use the
 paste-in prompt and guide files. `scripts/build.py` makes every package listed here.
 
+## Download links
+
+The latest release has a download for each platform:
+https://github.com/Dual-Logic/dual-logic-discovery-plugins/releases/latest
+
+| Download | What is inside |
+|---|---|
+| `discovery-overview-claude.zip` | The six Discovery Overview skills for Claude |
+| `discovery-overview-chatgpt.zip` | The six skills for ChatGPT |
+| `discovery-overview-copilot.zip` | The six skills for Microsoft 365 Copilot (SKILL.md at each zip root) |
+| `discovery-overview-guides.zip` | The paste-in setup prompt and guide files, for any other AI tool |
+
+Unzip the download once. Upload the six .zip files inside it as they are.
+
+If a download does not work on your platform, contact Dual Logic. We send an export of the plugin you
+need for your platform.
+
 We checked this file against vendor documentation in December 2026. Items marked **verify** were new
 or not fully documented. Confirm them on the first real install, then update this file.
 
@@ -21,7 +38,7 @@ or not fully documented. Confirm them on the first real install, then update thi
 - **One person:** Settings › Capabilities › turn on "Code execution and file creation", then
   Customize › Skills › + › Upload a skill, one zip at a time.
 - **Claude Code or Cowork:** `/plugin install <plugin> --marketplace Dual-Logic/dual-logic-discovery-plugins`
-  (needs access to the private repo).
+  (the repo is public).
 
 ## ChatGPT (Business, Enterprise, Edu)
 

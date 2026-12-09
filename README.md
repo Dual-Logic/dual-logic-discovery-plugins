@@ -11,8 +11,10 @@ internally.
 | **AI Integration Roadmap** (`plugins/ai-integration-roadmap`) | `ai-integration-roadmap-builder` | Each staff member, after the leader round |
 
 All three install natively on Claude, ChatGPT and Microsoft 365 Copilot (the roadmap builder: Claude
-and Copilot), and run anywhere else from paste-in prompts and guide files. Install steps:
-`docs/install.md`. Platform steps for running the discovery: `docs/platforms.md`.
+and Copilot), and run anywhere else from paste-in prompts and guide files. Downloads for each platform:
+https://github.com/Dual-Logic/dual-logic-discovery-plugins/releases/latest. Install steps:
+`docs/install.md`. If a download does not work for you, contact Dual Logic and we send an export of the
+plugin for your platform. Platform steps for running the discovery: `docs/platforms.md`.
 
 ## The frame: Adopt, Redesign, Compete
 
