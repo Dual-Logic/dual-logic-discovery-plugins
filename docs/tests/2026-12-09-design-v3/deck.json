@@ -1,0 +1,212 @@
+{
+ "brand": {
+  "primary": "#0E5E6F",
+  "ink": "#1D2A33"
+ },
+ "org": "Great Lakes Association of Facility Managers",
+ "date": "9 December 2026",
+ "slides": [
+  {
+   "layout": "title",
+   "title": "AI discovery summary",
+   "subtitle": "What we heard in four conversations, and where we recommend starting"
+  },
+  {
+   "layout": "figures",
+   "title": "Our top goal for next year is to raise member retention from 81% to 86%",
+   "figures": [
+    {
+     "value": "86%",
+     "label": "member retention goal (now 81%)"
+    },
+    {
+     "value": "< 1 week",
+     "label": "certification decision (now about 3 weeks)"
+    },
+    {
+     "value": "+15%",
+     "label": "income from education and the conference"
+    }
+   ],
+   "points": [
+    "We want to reach these goals without adding staff at the same pace.",
+    "Nothing should touch the AMS until the new version goes live in May."
+   ],
+   "notes": "Source: 01-direction.md"
+  },
+  {
+   "layout": "table",
+   "title": "Member email and the spring certification review take the most staff time",
+   "columns": [
+    "Stage",
+    "Volume",
+    "Who does the work",
+    "Regular AI use",
+    "Where the time goes"
+   ],
+   "rows": [
+    [
+     "1 Attract",
+     "3,000 leads a year",
+     "Marketing (4), chapters",
+     "About 75%",
+     ""
+    ],
+    [
+     "2 Join",
+     "900 new members a year",
+     "Member services (9)",
+     "About 25%",
+     ""
+    ],
+    [
+     "3 Onboard",
+     "40 to 50 corporate accounts",
+     "Member services (9)",
+     "About 25%",
+     "Corporate invoice checks"
+    ],
+    [
+     "4 Engage",
+     "25,000 course enrollments",
+     "Education (7), Events (6)",
+     "About 45%",
+     "Member email: typical 260 hours a month"
+    ],
+    [
+     "5 Renew",
+     "5,500 renewals a year",
+     "Member services, Finance",
+     "About 25%",
+     "Renewal calls: 87 hours a month, Oct to Jan"
+    ],
+    [
+     "6 Certify",
+     "900 applications a year",
+     "Certification (5)",
+     "None yet",
+     "Eligibility review: 94 hours a month, Mar to Apr"
+    ]
+   ],
+   "widths": [
+    2,
+    3,
+    3,
+    2,
+    5
+   ],
+   "notes": "Source: 02-operating-model.md and 03-work-and-time.md. The full one-page picture is in the HTML file."
+  },
+  {
+   "layout": "table",
+   "title": "Two jobs use most of the time we can measure",
+   "columns": [
+    "Work",
+    "Team",
+    "Time",
+    "What goes wrong"
+   ],
+   "rows": [
+    [
+     "Member email",
+     "Member services",
+     "130 to 650 hours a month; typical 260",
+     "35% of emails are about CE credits"
+    ],
+    [
+     "Eligibility review",
+     "Certification",
+     "94 hours a month, March to April",
+     "One in five applications needs a follow-up"
+    ],
+    [
+     "Renewal reminder calls",
+     "Member services",
+     "87 hours a month, October to January",
+     "Lapsed members are rarely called"
+    ]
+   ],
+   "widths": [
+    3,
+    3,
+    4,
+    5
+   ],
+   "notes": "Source: 03-work-and-time.md"
+  },
+  {
+   "layout": "steps",
+   "title": "Most teams are adopting AI; certification and finance have not started",
+   "rows": [
+    [
+     "Marketing and communications",
+     "Adopt",
+     "About 75% use AI regularly; goal 70%"
+    ],
+    [
+     "Leadership and admin",
+     "Adopt",
+     "About 60%; goal 70%"
+    ],
+    [
+     "Education",
+     "Adopt",
+     "About 45%; goal 70%"
+    ],
+    [
+     "Member services",
+     "Adopt",
+     "About 25%; goal 70%"
+    ],
+    [
+     "Events",
+     "Adopt",
+     "About 15%; goal 50% (half their time on site)"
+    ],
+    [
+     "Certification",
+     "Adopt",
+     "Not started. Next: seats and a rule for application documents"
+    ]
+   ],
+   "notes": "Source: 04-people-and-ai.md and the gates in adopt-redesign-compete.md"
+  },
+  {
+   "layout": "shortlist",
+   "title": "We recommend starting with member reply drafts and a certification document check",
+   "items": [
+    {
+     "n": 1,
+     "name": "Draft replies to routine member and CE credit emails",
+     "step": "Adopt",
+     "detail": "Member services \u00b7 staff approve every reply"
+    },
+    {
+     "n": 2,
+     "name": "Check certification documents before review",
+     "step": "Redesign",
+     "detail": "Certification \u00b7 shortens the spring peak"
+    },
+    {
+     "n": 3,
+     "name": "A list of members at risk of not renewing",
+     "step": "Redesign",
+     "detail": "Member services \u00b7 after the May AMS go-live"
+    },
+    {
+     "n": 4,
+     "name": "Draft sponsor follow-up emails",
+     "step": "Adopt",
+     "detail": "Events"
+    },
+    {
+     "n": 5,
+     "name": "First draft of the monthly board report",
+     "step": "Adopt",
+     "detail": "Leadership"
+    }
+   ],
+   "notes": "Source: 05-discovery-summary.md, opportunity shortlist"
+  }
+ ]
+}

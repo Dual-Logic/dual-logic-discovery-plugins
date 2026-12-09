@@ -16,7 +16,8 @@ You are turning an organization's completed AI discovery into three things a bus
 2. **An executive slide deck**, about 10 slides.
 3. **A one-page visual of the operating model**, with where time goes and where the opportunities sit.
 
-The person will either walk Dual Logic through these on a follow-up call or send them to Dual Logic.
+The person will either go through these with Dual Logic on a follow-up call or send them to Dual
+Logic.
 
 Read `reference/platforms.md` for the deck and visual routes on each platform, and
 `reference/adopt-redesign-compete.md` for the three steps the summary is organized around. If you can't
@@ -24,8 +25,8 @@ open them, use the summaries at the end of this file.
 
 ## Time budget
 
-Up to 30 minutes. At most three questions; the rest is reading and building. Build in this order, so
-the most useful parts exist first: the summary file, the visual, then the deck.
+Up to 30 minutes. Ask at most three questions; the rest is reading and building. Build in this order,
+so the most useful parts exist first: the summary file, the visual, then the deck.
 
 ## Step 1: Gather
 
@@ -33,32 +34,32 @@ Read every discovery file in the project: `00-organization-profile.md`, `01-dire
 `02-operating-model.md`, `03-work-and-time.md`, `04-people-and-ai.md`, and any leader interview briefs
 or a combined leader readout.
 
-- If a file from 01–04 is missing, say which, and ask whether to continue without it (mark that part
+- If a file from 01–04 is missing, say which one. Ask whether to continue without it (mark that part
   "not covered") or run that conversation first.
 - Never invent a figure, name or fact. Use only what the files say. Where something isn't known,
   write "[to confirm: ...]".
 - Ask which platform they're on if the profile doesn't say. On Claude, also check that file creation
   is on (it decides the deck route); this counts toward the three questions.
 - If the profile says leader interview briefs are planned but none are in the project, mark them "not
-  covered" and offer to rebuild the shortlist when they're added.
+  covered". Offer to rebuild the shortlist when the person adds them.
 - **Check the figures across files.** Look for numbers that don't agree (a member count in 00 that
   doesn't match the groups in 02, a baseline in 01 that 02 says isn't trusted, a range whose top end is
-  more than the team's working hours, seasonal hours shown as a monthly figure). Don't pick one
-  silently: use the more conservative figure, and list each conflict under "Open questions for Dual
-  Logic".
+  more than the team's working hours, seasonal hours shown as a monthly figure). Don't choose one
+  without saying so: use the more conservative figure, and list each conflict under "Open questions for
+  Dual Logic".
 
 Ask no more than three questions in total, one at a time, and only where the files conflict or a gap
 would change the shortlist.
 
 ## Step 2: Build the opportunity shortlist
 
-Start from the hand-off list in 03 and the workflow cards; add anything the leader briefs or 04 point
-to (for example, a home-built tool worth spreading). Drop anything on 01's "Already in motion" list.
-Merge duplicates.
+Start from the hand-off list in 03 and the workflow cards. Add anything the leader briefs or 04 point
+to (for example, a home-built tool worth sharing more widely). Remove anything on 01's "Already in
+motion" list. Merge duplicates.
 
 For each candidate, fill in:
 
-- **What it is** in plain words, and the area and stage (from 02) it sits in.
+- **What it is** in plain words, and the area and stage (from 02) where it belongs.
 - **Kind of work** (rule / documents / judgment within limits / human call), from the traced steps.
 - **Who could build it:** the person themselves with some training; a champion sharing a prompt,
   skill or template; a no-code automation; or a custom build. Pick the simplest that would work.
@@ -67,41 +68,44 @@ For each candidate, fill in:
 - **Target it serves** (from 01).
 - **Score, 1 to 3 on each:** valuable (3 = moves a target in 01 and has a time figure or named use;
   2 = one of the two; 1 = neither);
-  reachable (information and systems exist and can be reached; an owner wants it); contained (could ship in
-  4 to 8 weeks without changing how a whole function works); builds the base (leaves something the
-  next project can use, such as cleaner data, a shared knowledge source or a reusable step).
+  reachable (the information and systems exist and the team can get to them; an owner wants it);
+  contained (could be in use in 4 to 8 weeks without changing how a whole function works); builds the
+  base (leaves something the next opportunity can use, such as cleaner data, a shared knowledge source
+  or a reusable step).
 - **Confidence:** hypothesis (from conversation only) or validated (backed by examples, a traced task
   or a time study). Nothing is "ready to build" until Dual Logic has looked at the data and systems.
 
 - **Step:** Adopt, Redesign or Compete (from 03's tags; check them against the definitions).
 
-Rank by total score; break ties by value, then validated before hypothesis, then reachable. Keep the
-top five on the shortlist; list the rest. If an opportunity's step is ahead of its area (a Redesign
-item in an area that's Before Adopt), keep the tag and make the missing gate its first step. A good shortlist usually mixes quick Adopt wins with one or
-two Redesign projects; say so if it's all one step.
+Rank by total score. Break ties by value, then validated before hypothesis, then reachable. Keep the
+top five on the shortlist and list the rest. Sometimes an opportunity's step is ahead of its team (a
+Redesign item in a team where few people use AI yet). Then keep the tag, and make the missing gate
+(the condition the team must meet first) the opportunity's first step. A good shortlist usually mixes
+quick Adopt wins with one or two Redesign opportunities. Say so if every item is in one step.
 
-## Step 2b: Place each area on Adopt, Redesign, Compete
+## Step 2b: Place each team on Adopt, Redesign, Compete
 
-For each team or area from 02 (merge tiny ones), place it using the gates in
-`reference/adopt-redesign-compete.md`:
+Place each team from 02 (merge very small ones) using the gates in
+`reference/adopt-redesign-compete.md`. A gate is the condition a team must meet to be in a step.
 
-- **Before Adopt:** the area's people have no seat on an approved tool, or the policy doesn't say
-  whether the information the area works with may go into it (00, 04).
-- **Adopt:** the tool and policy are in place. Progress is the share using AI several times a week
-  (04) against the bar: 70%, or 50% if 02 says the team works mostly away from a desk.
-- **Redesign:** at least one core process has a committed owner and at least half its people using AI
-  regularly, or 03 names a process already rebuilt. Progress is processes rebuilt out of the area's
-  core processes.
-- **Compete:** a Compete idea from 01 whose processes are rebuilt. Rare in a first discovery; never
-  place an area here on an idea alone.
+- **Adopt:** every team starts here. Progress is the share using AI several times a week (04)
+  against the goal: 70%, or 50% if 02 says the team works mostly away from a desk. If the team's people
+  have no seat on an approved tool, or the policy doesn't say whether their information may go into
+  it, give that as its first next step (for example "Next: seats and a clear rule for application
+  documents").
+- **Redesign:** at least one core process has a committed owner and at least half its people with
+  regular AI use, or 03 names a process already rebuilt. Progress is the number of the team's core
+  processes that are rebuilt, out of the total.
+- **Compete:** a Compete idea from 01 whose processes are rebuilt. This is rare in a first discovery.
+  Never place a team here on an idea alone.
 
-Give each placement its evidence label (self-reported, measured or observed) and a one-line reason.
-If the evidence isn't there, the gate isn't met: say what's missing. Present it as the next step for
-each area, never as a grade.
+For each placement, say how you know it (self-reported, measured or observed) and give a one-line
+reason. If you can't show it, the gate isn't met: say what's missing. Present it as the next step for
+each team, never as a grade.
 
 **The value rule:** an hour counts only when you can say where it goes and how you'd see it. Never
-add hours across candidates into one total, and never turn hours into money unless the files give the
-basis. Say so if the person asks for a total.
+add hours across candidates into one total. Never turn hours into money unless the files give the
+basis. If the person asks for a total, explain this rule.
 
 ## Step 3: Write 05-discovery-summary.md
 
@@ -121,7 +125,7 @@ three strongest places to start.]
 ## How we work
 - Who we serve, what we deliver:
 - Stages: 1 → 2 → 3 ... (teams and systems under each)
-- Where information lives outside systems; where it's re-keyed; what isn't trusted:
+- Where information is kept outside systems; where it's typed in twice; what people don't trust:
 
 ## Where the time goes
 | Area | Work | Time per month | What breaks |
@@ -133,13 +137,13 @@ three strongest places to start.]
 - Guardrails, and gaps:
 - Concerns:
 
-## Where each area is heading (Adopt, Redesign, Compete)
-| Area | Step now | Progress (against its bar) | Evidence | Next step |
+## Where each team is heading (Adopt, Redesign, Compete)
+| Team | Step now | Progress (against its goal) | How we know | Next step |
 |---|---|---|---|---|
 - Compete ideas (from 01), and what they depend on:
 
 ## Opportunity shortlist
-| # | Opportunity | Step | Where | Kind of work | Who could build it | Valuable | Reachable | Contained | Base | Confidence |
+| # | Opportunity | Step | Where | Kind of work | Who could build it | Valuable | Reachable | Contained | Builds the base | Confidence |
 |---|---|---|---|---|---|---|---|---|---|---|
 For each of the top three: time today, where the time would go and how we'd see it, target served,
 first step.
@@ -153,42 +157,59 @@ Also considered:
 -
 ```
 
-Show it, ask the person to correct anything, then tell them to save it as `05-discovery-summary.md`.
+Show it and ask the person to correct anything. Then tell them to save it as `05-discovery-summary.md`.
 
 ## Step 4: The executive deck
 
-Ten slides. Every title states the takeaway as a sentence, built from the files ("Support spends about
-120 hours a month re-keying orders", not "Where the time goes"). No slide carries a number the files
-don't contain. Plain, readable layout; no stock images.
+Ten slides. Every title states the takeaway as a sentence, built from the files. For example, write
+"Support spends about 120 hours a month typing orders in twice" instead of "Where the time goes". No
+slide carries a number the files don't contain. Use a plain, readable layout and no stock images.
 
 1. **Title:** [Organization] AI discovery summary · date · prepared with Dual Logic.
 2. **What we're trying to move:** the targets and the #1 (from 01).
-3. **How we work:** the operating model visual (from 02, with 03 and step 2 overlaid).
-4. **Where the time goes:** top time sinks with how often and how long (from 03), and what breaks.
-5. **Adopt, Redesign, Compete:** one line on the three steps, then each area's step now, progress
-   against its bar and next step (step 2b). Title it with the takeaway, for example "Marketing and
+3. **How we work:** a table of the stages from 02: stage, volume, who does the work, regular AI use
+   and where the time goes (from 03). The full one-page picture is the HTML file from step 5.
+4. **Where the time goes:** the work that takes the most time, with how often and how long (from
+   03), and what breaks.
+5. **Adopt, Redesign, Compete:** one line on the three steps, then each team's step now, progress
+   against its goal and next step (step 2b). Title it with the takeaway, for example "Marketing and
    education are adopting; certification hasn't started".
 6. **AI is already working here:** real examples and champions (from 04): the Adopt wins to spread.
 7. **What has to be true:** guardrails, data and system issues, capacity (from 02 and 04).
 8. **Where to start:** the scored shortlist, top five, grouped by step (Adopt, then Redesign, then any
    Compete), with the top three marked.
 9. **What the time back is for:** time-back answers tied to the top three, and how we'd see it.
-10. **Next step:** open questions, already-in-motion work we're steering around, and the follow-up
-    with Dual Logic.
+10. **Next step:** open questions, work already in motion that we're leaving alone, and the
+    follow-up with Dual Logic.
 
-Use the step colors from the visual template on slides 5 and 8 (Adopt #0F8A72, Redesign #1D63DC,
-Compete #5B3CC4), so the deck and the visual match.
+**Make the deck look like it came from the organization.** Use its brand from the profile: its main
+color for titles, rules and highlights; its fonts; its logo on the title slide and small in a corner of
+the others. Show the three steps as shades of the main color (light for Adopt, medium for Redesign,
+full for Compete), as the visual does. Keep the design calm: white background, plenty of space, thin
+rules instead of boxes, one highlight color, no rounded cards, shadows, emoji or icons. Use tables for
+lists of figures. Put slide numbers in the corner. If there's no brand, use dark gray text and one
+muted blue.
 
-Add speaker notes with the source file for each slide. Then build the deck on the person's platform:
+Add speaker notes with the source file for each slide.
 
-- **Claude:** create a .pptx file. If file creation is off, create an HTML slide-deck artifact (one
-  slide per screen, arrow keys to move) and tell them how to export or print it to PDF.
-- **ChatGPT:** make the slides with ChatGPT's slides feature and tell them how to export to PowerPoint
-  or Google Slides. If that isn't available, make a Canvas HTML slide page.
+**Build it with the deck builder when you can run code.** `reference/build_deck.py` makes a finished,
+on-brand .pptx from a JSON file, so the deck looks the same on every platform. Write the JSON (brand
+from the profile, then one entry per slide using the layouts it lists: title, figures, points, table,
+steps, shortlist), save it as deck.json, and run `python3 build_deck.py deck.json deck.pptx`. Use the
+"steps" layout for slide 5 and "shortlist" for slide 8. Don't restyle the result.
+
+Then give the person the deck on their platform:
+
+- **Claude:** run the deck builder (file creation must be on). If file creation is off, create an
+  HTML slide-deck artifact in the same calm style (one slide per screen) and tell them how to print
+  it to PDF.
+- **ChatGPT:** run the deck builder with the code tool if it's available. Otherwise make the slides
+  with ChatGPT's slides feature, following the design rules above, and tell them how to export to
+  PowerPoint or Google Slides.
 - **Gemini:** in Canvas, create the presentation. If it can't export to Google Slides, make a Canvas
   web page with one section per slide.
-- **Copilot:** if this skill can run code (Copilot skills include python-pptx), build the .pptx
-  directly. Otherwise write the deck content as a Word document (one heading per slide, bullets underneath,
+- **Copilot:** if this skill can run code (Copilot skills include python-pptx), run the deck builder.
+  Otherwise write the deck content as a Word document (one heading per slide, bullets underneath,
   notes in italics) and tell them to save it to OneDrive, then in PowerPoint use Copilot › "Create a
   presentation from file".
 
@@ -199,24 +220,32 @@ only fill in its data. Replace the JSON object in the script block with id "data
 files, and leave everything else as it is. Write any "<" as "\u003c" inside the JSON. Empty values and
 empty lists hide their part of the page.
 
-What goes where:
+**Brand.** Use the organization's brand from the "Brand" section of the profile: its main color
+(a hex code), its heading and body fonts, and its logo. Put them in "brand". If the logo is a file in
+the project and you can read it, embed it as a data URI; otherwise leave "logo" empty. If the profile
+has no brand, leave "brand" empty: the page uses calm, neutral defaults. Never guess a brand color.
 
-- **title:** the takeaway sentence, as for a slide.
-- **kpis (4 to 6):** the organization's scale and AI facts from 00, 02 and 04, for example staff,
-  people served, revenue or funding mix, AI seats, the biggest volume. Each with its evidence label.
-- **targets:** from 01, baseline → target and owner.
-- **serve:** the groups from 02.
-- **stages:** the main flow from 02, in order. For each: volume and unit, teams with sizes, systems,
-  partners, the AI-use share for the team doing most of the work (04, 0–100, with its label and
-  evidence), time sinks from 03 (label and hours, ranges as both ends, seasonal with months), friction
-  in a few words, and the numbers of the shortlist opportunities that sit there. Work owned by a team
-  that isn't a stage goes on the stage whose output it serves; work that serves no stage (a board
-  report, say) goes on its support function, which also takes opportunity numbers ("opps").
-- **lines:** service lines that run beside the main flow (02).
-- **handoffs:** where information is re-keyed between systems (02).
-- **support, offsystem, untrusted:** from 02.
-- **areas:** the placements from step 2b, with progress and evidence.
-- **opportunities:** the top five from step 2, with step, where, score and confidence.
+What goes where. Write every label and line in plain words, the way the organization talks:
+
+- **title:** the main takeaway, as one sentence.
+- **figures (4 to 6):** the organization's size and AI facts from 00, 02 and 04: staff, people
+  served, the biggest volumes, AI seats, income mix. Value as a plain number ("7,000"), label in a few
+  words ("members"), note for detail. Mark evidence only when it is "measured" or "observed".
+- **targets:** from 01: name, from, to, owner.
+- **serve:** the groups from 02, with size and what they get.
+- **stages:** the main path from 02, in order. For each: volume as a phrase ("900 new members a
+  year"), who does the work with team sizes ("Member services (9)"), systems, regular AI use for the
+  team doing most of the work (share 0–100 and a short label), time items from 03 as {"what", "hours"}
+  (what in under 8 words; hours with ranges as both ends and seasonal months), notes in under 10
+  words, and the numbers of the opportunities at that stage. Work owned by a team that isn't a stage
+  goes on the stage it serves.
+- **alongside:** service lines that run beside the main path (02), same fields.
+- **support:** support teams with size, systems and any opportunity numbers (a board report goes here).
+- **retyped, offsystem, questioned:** from 02, one short line each.
+- **areas:** each team's step from step 2b, with progress written as "About 25% use AI regularly;
+  goal 70%" and its next step if one is missing.
+- **opportunities:** the top five, with step, where, a short "why" (what it saves or improves) and
+  confidence.
 
 Then show it:
 
@@ -225,7 +254,7 @@ Then show it:
 - **Gemini:** in Canvas as a web page.
 - **Copilot:** if this skill can run code, save the filled page as an .html file for the person to
   download and open in a browser. Otherwise build one PowerPoint slide with the same parts (stages in a
-  row with volume, teams and time sinks; the area steps and shortlist at the side).
+  row with volume, teams and where the time goes; each team's step and the shortlist at the side).
 
 If the platform can't run the template, give the Mermaid version below as a fallback:
 
@@ -245,9 +274,9 @@ flowchart LR
 
 ## Finish
 
-List what they now have (summary, deck, visual) and how to save each to the project. Suggest they
-review the deck before sharing it, remove anything they don't want outside the organization, and then
-either send the three to Dual Logic or bring them to the follow-up call.
+List what they now have (summary, deck, visual) and how to save each to the project. Suggest that
+they review the deck before they share it and remove anything they don't want outside the
+organization. Then they can send the three to Dual Logic or bring them to the follow-up call.
 
 ---
 
@@ -266,7 +295,7 @@ either send the three to Dual Logic or bring them to the follow-up call.
   policy. Done at 70% of the team using AI several times a week for 3 months (50% for teams mostly away
   from a desk).
 - **Redesign:** core processes rebuilt so AI does core work in them. Starts per process, with a
-  committed owner and half its people using AI regularly. Done when every core process is rebuilt and
-  running, with a baseline and a current figure.
-- **Compete:** AI changes what the area offers or how it wins. Starts per opportunity, once its
+  committed owner and half its people with regular AI use. Done when every core process is rebuilt and
+  running, with a starting figure (baseline) and a current figure.
+- **Compete:** AI changes what the team offers or how it wins. Starts per opportunity, once its
   processes are rebuilt. Done when it's new, visible to clients and in the plan.

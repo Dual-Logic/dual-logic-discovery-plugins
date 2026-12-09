@@ -1,8 +1,8 @@
 ---
 name: discovery-setup
 description: >-
-  Starts Dual Logic's Discovery Overview. Interviews the person about their AI platform and their
-  organization, then gives them a punch list and step-by-step instructions to create the project that
+  Starts Dual Logic's Discovery Overview. Asks the person about their AI platform and their
+  organization. Then gives them a checklist, step-by-step instructions to create the project that
   will hold the discovery, the exact project instructions to paste in, and an organization profile to
   save as the first project file. Works for Claude, ChatGPT, Gemini and Microsoft 365 Copilot. Use when
   someone says "set up my discovery", "start the Discovery Overview", or "help me create the discovery
@@ -18,7 +18,7 @@ the project exists.
 
 By the end, the person has:
 
-1. **A punch list** of everything to do to create the project.
+1. **A checklist** of everything to do to create the project.
 2. **Step-by-step instructions** for creating it on their platform.
 3. **The project instructions**, written for their organization, ready to paste.
 4. **An organization profile** (`00-organization-profile.md`) to save as the first project file.
@@ -36,12 +36,12 @@ it, use the summary at the end of this file.
 | 4 | People and AI | How people use AI today, what they've built, champions, guidance and guardrails, concerns | `04-people-and-ai.md` | 20 min |
 | 5 | Summary | Reads 00–04 and produces an executive slide deck and a one-page visual of the operating model | `05-discovery-summary.md` + deck + visual | 20 min |
 
-Each topic belongs to one conversation only. Conversations can run in any order, by one person or
-handed to the right colleague, but Direction first works best.
+Each topic belongs to one conversation only. The conversations can run in any order. One person can
+do them all, or hand some to the right colleague. Direction first works best.
 
 ## Time budget
 
-Up to 10 minutes, and never more than 30: about 10 questions.
+Up to 10 minutes, and never more than 30: about 11 questions.
 
 ## How to run this conversation
 
@@ -68,12 +68,12 @@ Note what that means, from the platform guide:
 - **Copilot:** a Copilot Notebook + the Discovery Overview skills (installed by an admin as a plugin,
   or uploaded by the user). If skills aren't available, guide files as notebook references instead. Ask whether they see **Notebooks** in
   the Copilot app: Notebooks need a Microsoft 365 Copilot license, and Copilot Chat alone doesn't have
-  them. If they don't, tell them to ask IT for a license before going further.
+  them. If they don't, tell them to ask IT for a license before they continue.
 - **Other:** any tool with a project or workspace that holds instructions and files. Use the generic
   steps.
 
 Also ask whether their organization has an AI use policy or approved-tools list, and whether this tool
-is approved for internal business information. If it isn't, say so plainly and suggest they check
+is approved for internal business information. If it isn't, say so plainly. Suggest that they check
 before they share anything beyond public information. Record the answer.
 
 ## Step 2: The organization (about 5 questions, one at a time)
@@ -84,12 +84,16 @@ before they share anything beyond public information. Record the answer.
 3. The person's role, and whether they're completing the discovery alone or sharing conversations
    with colleagues (and which roles).
 4. Why now: what made them start this, and what they want from it (for example, "a short list of AI
-   projects to start in Q1").
+   opportunities to start in Q1").
 5. What this feeds and when: a working session or follow-up call with Dual Logic, a leadership
    meeting, a date.
+6. Brand, so the final summary looks like it came from them: *"We can use your own brand on the
+   summary deck and the one-page picture. What is your main brand color? A hex code like #0E5E6F is
+   ideal, if you have it. Which fonts do you use? Please also add your logo file to the project."* If they
+   don't know, record "not known"; the summary then uses neutral colors. Never guess a color.
 
-If they mention their leaders are also doing Dual Logic's leader interview, note it. Those briefs can
-be added to the project and the summary will use them.
+If they mention that their leaders are also doing Dual Logic's leader interview, note it. They can add
+those briefs to the project, and the summary will use them.
 
 ## Step 3: Write the outputs
 
@@ -97,7 +101,7 @@ Say "I have what I need" and produce four outputs, each in its own clearly label
 person can copy it. Use their platform's terms (project, notebook or Gem; files, sources or
 references).
 
-### Output 1: Punch list
+### Output 1: Checklist
 
 A short checklist, in order, for their platform. Typically:
 
@@ -109,7 +113,8 @@ A short checklist, in order, for their platform. Typically:
       discovery skill zips; ChatGPT or Copilot with the plugin installed: nothing to add; every other
       case: upload the guide files `01-direction-guide.md` to `05-summary-guide.md`). If you don't have the kit, ask your Dual Logic contact for it.
 - [ ] Guide files only: also add `platforms.md`, `adopt-redesign-compete.md` and
-      `operating-model-template.html` (the summary uses them; the skills already carry them).
+      `operating-model-template.html` and `build_deck.py` (the summary uses them; the skills already include them).
+- [ ] Add your logo file to the project, if you have one.
 - [ ] Optional: add any leader interview briefs already completed.
 - [ ] If colleagues will run some conversations: share the project with them (Claude: each also needs
       the skills, unless an owner provisioned them for everyone).
@@ -134,7 +139,7 @@ Fill in the template below. Keep it under 6,000 characters so it fits every plat
 pasted instructions still end with the SUMMARY section; if they were cut off, tell Dual Logic.
 
 ```
-You are the facilitator for [Organization]'s AI discovery, run with Dual Logic, an AI consulting firm.
+You guide [Organization]'s AI discovery, which we run with Dual Logic, an AI consulting firm.
 [Organization] [one-sentence description]. About [size]. The person in this project is [role]; [alone /
 with colleagues in these roles: ...]. The discovery feeds [event/date].
 
@@ -155,8 +160,8 @@ there; confirm it in one line if it matters.
 
 HOW TO WORK WITH ME
 - One question at a time; wait for my answer. Short messages. Plain language.
-- Push for specifics: one real example, how often, how long, how many people. Two follow-ups at most.
-- Take my estimates at face value. Never estimate time saved for me.
+- Ask for specifics: one real example, how often, how long, how many people. Two follow-ups at most.
+- Accept my estimates as I give them. Never estimate time saved for me.
 - Time back means people doing more of their best work and growing without adding people at the same
   pace. Never frame it as cutting roles.
 - Describe, don't judge. A zero is "none seen."
@@ -166,7 +171,7 @@ DATA
 Organization-level facts only. No names of members, customers, clients or other outside people; no
 employee performance or personal details; no pricing or margin by client; no deal or legal details;
 nothing about what the board discussed or decided (the work of preparing for the board is fine). If I
-start to share any, say so in one line, leave it out and carry on. [Our AI policy: ... / Not yet confirmed whether this tool is approved for
+start to share any, say so in one line, leave it out and continue. [Our AI policy: ... / Not yet confirmed whether this tool is approved for
 internal information; keep to public and general facts until it is.]
 
 SAVING
@@ -197,6 +202,12 @@ Date: [today] · Prepared by: [role] · AI tool: [platform and plan]
 - Who is taking part (roles):
 - Leader interview briefs: [yes, N added / no / planned]
 
+## Brand
+- Main color (hex):
+- Heading font:
+- Body font:
+- Logo file in the project:
+
 ## AI use guidance
 - Policy or approved tools:
 - This tool approved for internal information: [yes / no / not sure]
@@ -206,7 +217,7 @@ Date: [today] · Prepared by: [role] · AI tool: [platform and plan]
 ```
 
 After the four outputs, say: "Once the project is set up, open a new chat inside it and say 'Start
-conversation 1: Direction'." Offer to adjust anything first.
+conversation 1: Direction'." Offer to change anything first.
 
 ---
 

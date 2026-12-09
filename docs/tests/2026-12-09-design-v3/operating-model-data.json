@@ -1,0 +1,391 @@
+{
+ "brand": {
+  "primary": "#0E5E6F",
+  "ink": "#1D2A33",
+  "headingFont": "",
+  "bodyFont": "",
+  "logo": ""
+ },
+ "org": "Great Lakes Association of Facility Managers",
+ "title": "Member email and the spring certification review take the most staff time, and certification has not started using AI",
+ "date": "9 December 2026",
+ "sources": "discovery conversations 1 to 4",
+ "figures": [
+  {
+   "value": "55",
+   "label": "staff",
+   "note": "Chicago office and remote"
+  },
+  {
+   "value": "7,000",
+   "label": "members",
+   "note": "6,200 individual, 300 corporate"
+  },
+  {
+   "value": "900",
+   "label": "certification applications a year",
+   "note": "250 of them in March and April"
+  },
+  {
+   "value": "600",
+   "label": "member emails a week",
+   "note": "35% about CE credits"
+  },
+  {
+   "value": "20",
+   "label": "Claude seats",
+   "note": "Team plan"
+  },
+  {
+   "value": "45%",
+   "label": "of income from dues",
+   "note": "conference 30%, certification 15%"
+  }
+ ],
+ "targets": [
+  {
+   "name": "Member retention",
+   "from": "~81%",
+   "to": "86%",
+   "owner": "COO"
+  },
+  {
+   "name": "Certification turnaround",
+   "from": "~3 weeks",
+   "to": "under 1 week",
+   "owner": "Certification Manager"
+  },
+  {
+   "name": "Non-dues revenue",
+   "from": "",
+   "to": "up ~15%",
+   "owner": "Events and Education Directors"
+  }
+ ],
+ "serve": [
+  {
+   "group": "Individual members",
+   "size": "6,200",
+   "gets": "Benefits, education, network"
+  },
+  {
+   "group": "Corporate members",
+   "size": "300 orgs",
+   "gets": "Memberships for their staff"
+  },
+  {
+   "group": "Certification candidates",
+   "size": "900 apps/yr",
+   "gets": "The CFMx credential"
+  },
+  {
+   "group": "Sponsors and exhibitors",
+   "size": "120",
+   "gets": "Access to ~1,800 attendees"
+  },
+  {
+   "group": "Chapters",
+   "size": "14",
+   "gets": "Support and content for local events"
+  }
+ ],
+ "stages": [
+  {
+   "name": "Attract",
+   "volume": "3,000 leads / yr",
+   "teams": "Marketing / comms (4), Chapters",
+   "systems": "Website, HubSpot",
+   "aiUse": {
+    "share": 75,
+    "label": "~75% of marketing use AI weekly",
+    "evidence": "self-reported"
+   },
+   "time": [],
+   "notes": [],
+   "opps": []
+  },
+  {
+   "name": "Join",
+   "volume": "900 new members / yr",
+   "teams": "Member services (9)",
+   "systems": "Join form, AMS",
+   "aiUse": {
+    "share": 25,
+    "label": "~25% of member services",
+    "evidence": "self-reported"
+   },
+   "time": [],
+   "notes": [],
+   "opps": []
+  },
+  {
+   "name": "Onboard",
+   "volume": "40\u201350 new corporate accounts / yr (not checked)",
+   "teams": "Member services (9)",
+   "systems": "HubSpot, Welcome calls",
+   "aiUse": {
+    "share": 25,
+    "label": "~25% of member services",
+    "evidence": "self-reported"
+   },
+   "time": [
+    {
+     "what": "Corporate invoice checks",
+     "hours": "not timed"
+    }
+   ],
+   "notes": [
+    "Corporate seat counts often wrong"
+   ],
+   "opps": []
+  },
+  {
+   "name": "Engage",
+   "volume": "25,000 course enrollments / yr",
+   "teams": "Education (7), Events (6), Chapters (4)",
+   "systems": "LMS, Zoom, AMS",
+   "aiUse": {
+    "share": 45,
+    "label": "~45% of education",
+    "evidence": "self-reported"
+   },
+   "time": [
+    {
+     "what": "Member email",
+     "hours": "130 to 650 hours a month; typical 260"
+    },
+    {
+     "what": "CE credit questions",
+     "hours": "about 90 hours a month"
+    }
+   ],
+   "notes": [
+    "The weekly Cvent import often fails"
+   ],
+   "opps": [
+    1
+   ]
+  },
+  {
+   "name": "Renew",
+   "volume": "5,500 renewals / yr",
+   "teams": "Member services (9), Finance (3)",
+   "systems": "AMS invoices, Reminder emails",
+   "aiUse": {
+    "share": 25,
+    "label": "~25% of member services",
+    "evidence": "self-reported"
+   },
+   "time": [
+    {
+     "what": "Renewal reminder calls",
+     "hours": "~87 hrs/mo, Oct\u2013Jan"
+    }
+   ],
+   "notes": [
+    "Lapsed members rarely called"
+   ],
+   "opps": [
+    3
+   ]
+  },
+  {
+   "name": "Certify",
+   "volume": "900 applications / yr, most in Mar\u2013Apr",
+   "teams": "Certification (5)",
+   "systems": "Access database, Email, Exam vendor portal, Exam vendor (partner)",
+   "aiUse": {
+    "share": 0,
+    "label": "0% of certification",
+    "evidence": "self-reported"
+   },
+   "time": [
+    {
+     "what": "Eligibility review",
+     "hours": "94 hours a month, March to April"
+    },
+    {
+     "what": "Typing applications into Access",
+     "hours": "21 hours a month, March to April"
+    }
+   ],
+   "notes": [
+    "One in five applications needs a follow-up, adding a week"
+   ],
+   "opps": [
+    2
+   ]
+  }
+ ],
+ "alongside": [
+  {
+   "name": "Annual conference",
+   "volume": "1,800 attendees, 120 sponsors",
+   "teams": "Events (6)",
+   "systems": "Cvent; sponsors in one spreadsheet",
+   "time": [
+    {
+     "what": "Sponsor follow-up",
+     "hours": "not timed"
+    }
+   ],
+   "opps": [
+    4
+   ]
+  }
+ ],
+ "support": [
+  {
+   "name": "Finance",
+   "teams": "3",
+   "systems": "QuickBooks, AMS",
+   "opps": []
+  },
+  {
+   "name": "IT",
+   "teams": "2",
+   "systems": "Microsoft 365, AMS",
+   "opps": []
+  },
+  {
+   "name": "Communications",
+   "teams": "4",
+   "systems": "HubSpot, website",
+   "opps": []
+  },
+  {
+   "name": "HR",
+   "teams": "1",
+   "systems": "payroll is outsourced",
+   "opps": []
+  },
+  {
+   "name": "Leadership and admin",
+   "teams": "5",
+   "systems": "Microsoft 365; the monthly board report",
+   "opps": [
+    5
+   ]
+  }
+ ],
+ "retyped": [
+  "Emailed PDF into Access: certification applications re-typed, ~10 min each",
+  "Cvent into AMS: attendance for CE credits, weekly CSV, often fails",
+  "Chapter Google Sheets into AMS: rosters checked by hand each quarter"
+ ],
+ "offsystem": [
+  "Sponsor tracker spreadsheet",
+  "Chapter rosters in Google Sheets",
+  "Reviewer notes in email",
+  "CE credit approvals in a shared drive",
+  "Corporate seat tracker"
+ ],
+ "questioned": [
+  "Retention: AMS and finance disagree",
+  "CE credit totals: the import fails"
+ ],
+ "areas": [
+  {
+   "area": "Marketing / comms",
+   "step": "Adopt",
+   "progress": "~75%; goal 70%; 3 months not shown",
+   "evidence": "self-reported"
+  },
+  {
+   "area": "Exec / admin",
+   "step": "Adopt",
+   "progress": "~60%; goal 70%",
+   "evidence": "self-reported"
+  },
+  {
+   "area": "IT",
+   "step": "Adopt",
+   "progress": "~50%; goal 70%",
+   "evidence": "self-reported"
+  },
+  {
+   "area": "Education",
+   "step": "Adopt",
+   "progress": "~45%; goal 70%; 0 processes rebuilt",
+   "evidence": "self-reported"
+  },
+  {
+   "area": "Member services",
+   "step": "Adopt",
+   "progress": "~25%; goal 70%",
+   "evidence": "self-reported"
+  },
+  {
+   "area": "Events",
+   "step": "Adopt",
+   "progress": "~15%; goal 50% (half time on site)",
+   "evidence": "self-reported"
+  },
+  {
+   "area": "Finance",
+   "step": "Adopt",
+   "progress": "0%; goal 70%",
+   "evidence": "self-reported"
+  },
+  {
+   "area": "Chapters / advocacy",
+   "step": "Adopt",
+   "progress": "share not known",
+   "evidence": "self-reported"
+  },
+  {
+   "area": "Certification",
+   "step": "Adopt",
+   "progress": "No rule for application documents; reviewers likely without seats",
+   "evidence": "self-reported"
+  },
+  {
+   "area": "Chapter volunteer boards",
+   "step": "Adopt",
+   "progress": "Not on the organization's tools",
+   "evidence": "self-reported"
+  }
+ ],
+ "opportunities": [
+  {
+   "n": 1,
+   "name": "CE credit and routine member reply drafts",
+   "step": "Adopt",
+   "where": "Member services",
+   "why": "",
+   "confidence": "hypothesis"
+  },
+  {
+   "n": 2,
+   "name": "Certification document pre-check",
+   "step": "Redesign",
+   "where": "Certify",
+   "why": "",
+   "confidence": "validated time; effect hypothesis"
+  },
+  {
+   "n": 3,
+   "name": "At-risk member list (after May)",
+   "step": "Redesign",
+   "where": "Renew",
+   "why": "",
+   "confidence": "hypothesis"
+  },
+  {
+   "n": 4,
+   "name": "Sponsor follow-up drafts",
+   "step": "Adopt",
+   "where": "Conference",
+   "why": "",
+   "confidence": "hypothesis"
+  },
+  {
+   "n": 5,
+   "name": "Board report first draft",
+   "step": "Adopt",
+   "where": "Exec",
+   "why": "",
+   "confidence": "hypothesis"
+  }
+ ]
+}

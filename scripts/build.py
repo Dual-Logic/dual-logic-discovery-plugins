@@ -198,6 +198,7 @@ def build_guides(out: Path, values: dict) -> None:
     shutil.copy(FRAMEWORK, g / "adopt-redesign-compete.md")
     shutil.copy(do / "discovery-synthesis" / "reference" / "operating-model-template.html",
                 g / "operating-model-template.html")
+    shutil.copy(do / "discovery-synthesis" / "reference" / "build_deck.py", g / "build_deck.py")
 
     li = PLUGINS / "leadership-inventory"
     g = out / "guides" / "leadership-inventory"
