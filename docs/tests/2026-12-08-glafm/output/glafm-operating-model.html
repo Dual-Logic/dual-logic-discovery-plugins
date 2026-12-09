@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GLAFM operating model: where time goes and where to start</title>
+<style>
+  :root { --navy:#14213D; --blue:#1D63DC; --bluel:#E6EEFC; --grey:#5B6472; --light:#F2F4F7; --line:#D5DAE1; --warn:#B4531A; --warnl:#FBEFE6; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#fff; color:var(--navy); font:16px/1.4 -apple-system, "Segoe UI", Calibri, Arial, sans-serif; }
+  .page { width:1400px; margin:24px auto; }
+  h1 { font-size:28px; margin:0 0 4px; }
+  .sub { color:var(--grey); font-size:15px; margin:0 0 20px; }
+  .layout { display:grid; grid-template-columns: 1fr 290px; gap:20px; }
+  .band { background:var(--light); border:1px solid var(--line); border-radius:6px; padding:12px 16px; }
+  .band h2, .side h2 { font-size:14px; text-transform:uppercase; letter-spacing:.06em; color:var(--grey); margin:0 0 8px; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; }
+  .chip { background:#fff; border:1px solid var(--line); border-radius:4px; padding:6px 10px; font-size:15px; }
+  .chip b { font-weight:600; }
+  .arrow-down { text-align:center; color:var(--grey); font-size:20px; line-height:1; margin:6px 0; }
+  .stages { display:grid; grid-template-columns:repeat(6, 1fr); gap:0; align-items:stretch; }
+  .stage { position:relative; background:#fff; border:2px solid var(--blue); border-radius:6px; padding:12px 12px 14px; margin-right:22px; min-height:250px; }
+  .stage:last-child { margin-right:0; }
+  .stage:not(:last-child)::after { content:"\2192"; position:absolute; right:-21px; top:22px; color:var(--blue); font-size:20px; font-weight:700; }
+  .stage h3 { margin:0 0 8px; font-size:18px; color:var(--blue); }
+  .stage .lbl { font-size:12px; text-transform:uppercase; letter-spacing:.05em; color:var(--grey); margin-top:8px; }
+  .stage .val { font-size:15px; }
+  .stage .vol { font-size:14px; color:var(--grey); margin-top:8px; }
+  .sink { margin-top:10px; background:var(--warnl); border-left:4px solid var(--warn); padding:6px 8px; font-size:14px; }
+  .sink::before { content:"\25B2 "; color:var(--warn); }
+  .tags { position:absolute; top:-14px; right:10px; display:flex; gap:4px; }
+  .tag { width:28px; height:28px; border-radius:50%; background:var(--blue); color:#fff; font-weight:700; font-size:15px; display:flex; align-items:center; justify-content:center; border:2px solid #fff; }
+  .conf { margin-top:14px; display:grid; grid-template-columns: 1fr; }
+  .conf .box { position:relative; background:#fff; border:2px dashed var(--blue); border-radius:6px; padding:10px 14px; display:flex; gap:22px; align-items:center; flex-wrap:nowrap; font-size:15px; }
+  .conf .box .tags { top:-14px; right:10px; }
+  .support { margin-top:14px; }
+  .side { display:flex; flex-direction:column; gap:14px; }
+  .side .card { background:var(--light); border:1px solid var(--line); border-radius:6px; padding:12px 14px; font-size:15px; }
+  .side ul { margin:0; padding-left:18px; }
+  .side li { margin-bottom:6px; }
+  .legend .row { display:flex; align-items:center; gap:8px; margin-bottom:8px; }
+  .legend .sw { flex:none; width:26px; height:16px; background:var(--warnl); border-left:4px solid var(--warn); }
+  .legend .tag { width:24px; height:24px; font-size:13px; flex:none; }
+  .shortlist { font-size:15px; }
+  .shortlist li { margin-bottom:5px; }
+  .foot { color:var(--grey); font-size:13px; margin-top:16px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>GLAFM runs six stages from first contact to certification; the largest time sinks sit in Engage, Renew and Certify</h1>
+  <p class="sub">Operating model with time sinks and shortlist opportunities · 8 December 2026 · prepared with Dual Logic · Sources: 02 (model), 03 (time), 05 (shortlist)</p>
+
+  <div class="layout">
+    <div>
+      <div class="band">
+        <h2>Who we serve</h2>
+        <div class="chips">
+          <span class="chip"><b>Individual members</b> ~6,200</span>
+          <span class="chip"><b>Corporate members</b> ~300 organizations</span>
+          <span class="chip"><b>Certification candidates</b> ~900 applications/yr</span>
+          <span class="chip"><b>Sponsors and exhibitors</b> ~120</span>
+          <span class="chip"><b>Chapters</b> 14 volunteer boards, 8 states</span>
+        </div>
+      </div>
+      <div class="arrow-down">&#8595;</div>
+
+      <div class="stages">
+        <div class="stage">
+          <h3>1. Attract</h3>
+          <div class="lbl">Teams</div><div class="val">Marketing/comms; chapters</div>
+          <div class="lbl">Systems</div><div class="val">Website, HubSpot</div>
+          <div class="vol">~3,000 leads/yr</div>
+        </div>
+        <div class="stage">
+          <h3>2. Join</h3>
+          <div class="lbl">Teams</div><div class="val">Member services</div>
+          <div class="lbl">Systems</div><div class="val">Online join form, AMS</div>
+          <div class="vol">~900 new members/yr</div>
+        </div>
+        <div class="stage">
+          <h3>3. Onboard</h3>
+          <div class="lbl">Teams</div><div class="val">Member services</div>
+          <div class="lbl">Systems</div><div class="val">HubSpot welcome emails; manual corporate calls</div>
+          <div class="vol">~900/yr (~30–40 corporate calls, rough)</div>
+        </div>
+        <div class="stage">
+          <div class="tags"><span class="tag">2</span><span class="tag">4</span></div>
+          <h3>4. Engage</h3>
+          <div class="lbl">Teams</div><div class="val">Education, events, chapters</div>
+          <div class="lbl">Systems</div><div class="val">LMS, Zoom, AMS (CE credits)</div>
+          <div class="vol">~25,000 course enrollments/yr</div>
+          <div class="sink">Member email, ~35% CE credit questions: ~130 to ~650 hrs/month (member services)</div>
+        </div>
+        <div class="stage">
+          <div class="tags"><span class="tag">3</span></div>
+          <h3>5. Renew</h3>
+          <div class="lbl">Teams</div><div class="val">Member services, finance</div>
+          <div class="lbl">Systems</div><div class="val">AMS invoices, reminder emails, renewal calls</div>
+          <div class="vol">~5,500 renewals/yr</div>
+          <div class="sink">Renewal calls: ~87 hrs/month, Oct to Jan</div>
+        </div>
+        <div class="stage">
+          <div class="tags"><span class="tag">1</span></div>
+          <h3>6. Certify</h3>
+          <div class="lbl">Teams</div><div class="val">Certification team; exam vendor</div>
+          <div class="lbl">Systems</div><div class="val">Access database, email, exam vendor portal</div>
+          <div class="vol">~900 applications/yr</div>
+          <div class="sink">Eligibility review: ~56 hrs/month; ~94 in Mar–Apr</div>
+        </div>
+      </div>
+
+      <div class="conf">
+        <div class="box">
+          <div class="tags"><span class="tag">5</span></div>
+          <div><b>Separate line: Annual conference</b> (September, ~1,800 attendees)</div>
+          <div><span style="color:var(--grey)">Teams</span> Events team</div>
+          <div><span style="color:var(--grey)">Systems</span> Cvent; sponsors in a spreadsheet</div>
+          <div><span style="color:var(--grey)">Volume</span> ~120 sponsors and exhibitors</div>
+        </div>
+      </div>
+
+      <div class="band support">
+        <h2>Support functions</h2>
+        <div class="chips">
+          <span class="chip"><b>Finance</b> (3) · QuickBooks, AMS</span>
+          <span class="chip"><b>IT</b> (2) · Microsoft 365; administers the AMS</span>
+          <span class="chip"><b>Communications</b> (4) · HubSpot, website CMS</span>
+          <span class="chip"><b>HR</b> (1) · payroll outsourced</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="side">
+      <div class="card legend">
+        <h2>Legend</h2>
+        <div class="row"><span class="sw"></span> Top time sink on that stage (from 03)</div>
+        <div class="row"><span class="tag">1</span> Shortlist opportunity number (from 05)</div>
+        <div class="row" style="font-size:14px;color:var(--grey)">Hours are per month and are not added together.</div>
+      </div>
+      <div class="card shortlist">
+        <h2>Shortlist</h2>
+        <ol style="margin:0;padding-left:20px">
+          <li><b>Certification document pre-check</b> (top three)</li>
+          <li><b>CE and member email drafts staff approve</b> (top three)</li>
+          <li><b>At-risk list and renewal reminders</b> (top three; after May AMS go-live)</li>
+          <li>Share the course description project</li>
+          <li>Sponsor follow-up drafts</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h2>Outside systems</h2>
+        <ul>
+          <li>Sponsor tracker spreadsheet</li>
+          <li>Chapter rosters in each chapter's Google Sheet</li>
+          <li>Certification reviewer notes in email</li>
+          <li>CE credit approvals on a shared drive</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Re-keyed by hand</h2>
+        <ul>
+          <li>Certification applications typed from PDF into Access</li>
+          <li>Cvent attendance into the AMS by weekly CSV import (often fails)</li>
+          <li>Chapter rosters reconciled with the AMS each quarter</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <p class="foot">Member email sits on Engage because most of the volume is CE credit questions; member services handles it. Its upper bound exceeds four people's working hours and needs a one-week count to confirm. Already in motion and not shown as opportunities: AMS cloud upgrade (May), new website, LMS renewal.</p>
+</div>
+</body>
+</html>

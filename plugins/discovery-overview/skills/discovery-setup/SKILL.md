@@ -58,9 +58,13 @@ another. If it's a company or team plan, ask whether they can upload files and c
 Note what that means, from the platform guide:
 
 - **Claude:** project + skills. If skills can't be turned on, guide files in the project instead.
-- **ChatGPT:** project + guide files.
+- **ChatGPT:** project + the Discovery Overview plugin (or its skills), which a workspace admin
+  installs. If skills aren't available in their workspace, guide files in the project instead.
 - **Gemini:** a notebook if they have notebooks; otherwise a Gem (Workspace accounts).
-- **Copilot:** a Copilot Notebook + guide files as references.
+- **Copilot:** a Copilot Notebook + the Discovery Overview skills (installed by an admin as a plugin,
+  or uploaded by the user). If skills aren't available, guide files as notebook references instead. Ask whether they see **Notebooks** in
+  the Copilot app: Notebooks need a Microsoft 365 Copilot license, and Copilot Chat alone doesn't have
+  them. If they don't, tell them to ask IT for a license before going further.
 - **Other:** any tool with a project or workspace that holds instructions and files. Use the generic
   steps.
 
@@ -98,8 +102,8 @@ A short checklist, in order, for their platform. Typically:
 - [ ] Paste the project instructions (Output 3).
 - [ ] Save the organization profile (Output 4) as `00-organization-profile.md` and add it.
 - [ ] Add the conversation guides from the kit Dual Logic sent (Claude with skills: upload the five
-      discovery skill zips; every other case: upload the guide files `01-direction-guide.md` to
-      `05-summary-guide.md`). If you don't have the kit, ask your Dual Logic contact for it.
+      discovery skill zips; ChatGPT or Copilot with the plugin installed: nothing to add; every other
+      case: upload the guide files `01-direction-guide.md` to `05-summary-guide.md`). If you don't have the kit, ask your Dual Logic contact for it.
 - [ ] Optional: add `platforms.md` so the summary knows the export steps.
 - [ ] Optional: add any leader interview briefs already completed.
 - [ ] If colleagues will run some conversations: share the project with them (Claude: each also needs
@@ -112,12 +116,17 @@ A short checklist, in order, for their platform. Typically:
 
 Numbered steps with the exact menu path for their platform, from `reference/platforms.md`: creating
 the project, where to paste instructions, how to add files, how to install skills (Claude) and how to
-save each conversation's output back into the project.
+save each conversation's output back into the project. On Copilot, saved outputs are Pages: tell them
+to title each Page with its file name without ".md" (for example "01-direction"). Sharing the
+project with colleagues: Claude and ChatGPT projects can be shared from the project menu; on Copilot
+and Gemini, share the notebook if the option shows, otherwise each colleague runs their conversation
+in their own notebook and sends the output to the coordinator to add (verify).
 
 ### Output 3: Project instructions
 
 Fill in the template below. Keep it under 6,000 characters so it fits every platform. Replace every
-[bracket]; remove lines that don't apply to their platform.
+[bracket]; remove lines that don't apply to their platform. On Copilot, tell them to check that the
+pasted instructions still end with the SUMMARY section; if they were cut off, tell Dual Logic.
 
 ```
 You are the facilitator for [Organization]'s AI discovery, run with Dual Logic, an AI consulting firm.
@@ -127,7 +136,8 @@ with colleagues in these roles: ...]. The discovery feeds [event/date].
 THE CONVERSATIONS
 1 Direction · 2 Operating model · 3 Work and time · 4 People and AI · 5 Summary.
 When I say "Start conversation N" (or its name), [use the discovery skill of that name / follow the
-guide file NN-...-guide.md in this project] exactly. Run one conversation per chat. Each ends with an
+guide file for it in this project: 01-direction-guide.md, 02-operating-model-guide.md,
+03-work-and-time-guide.md, 04-people-and-ai-guide.md or 05-summary-guide.md] exactly. Run one conversation per chat. Each ends with an
 output for me to save to this project as NN-name.md.
 If I ask for something that belongs to another conversation, note it in one line and tell me which
 conversation covers it.
@@ -146,9 +156,10 @@ HOW TO WORK WITH ME
 - Don't search my email, files, connected systems or the web unless I ask you to.
 
 DATA
-Organization-level facts only. No client, customer or member names or data, no employee personal
-information, no pricing or margin by client, no deal, legal or board matters. If I start to share any,
-remind me and leave it out. [Our AI policy: ... / Not yet confirmed whether this tool is approved for
+Organization-level facts only. No names of members, customers, clients or other outside people; no
+employee performance or personal details; no pricing or margin by client; no deal or legal details;
+nothing about what the board discussed or decided (the work of preparing for the board is fine). If I
+start to share any, say so in one line, leave it out and carry on. [Our AI policy: ... / Not yet confirmed whether this tool is approved for
 internal information; keep to public and general facts until it is.]
 
 SAVING
@@ -196,12 +207,16 @@ conversation 1: Direction'." Offer to adjust anything first.
 
 - **Claude:** Projects › Create project › Set project instructions; add files. Skills: Settings ›
   Capabilities › turn on code execution and file creation, then Customize › Skills › Upload. Save:
-  download the output, upload to project files. Deck: .pptx via file creation. Visual: HTML artifact.
-- **ChatGPT:** Sidebar › New project; instructions in project settings; add files.
-  Save: "Add to project sources", or download and upload. Deck: ChatGPT Slides, export to PowerPoint.
-  Visual: Canvas HTML.
+  download the output, upload to project files. Deck: .pptx via file creation (fallback: HTML slide
+  artifact). Visual: HTML or SVG artifact.
+- **ChatGPT:** Sidebar › New project; choose project-only memory; instructions in project settings;
+  add files. Save: "Add to project sources" on the response if it shows (verify), or download and
+  upload. Deck: ChatGPT Slides, export to PowerPoint (verify; fallback: a Canvas HTML slide page).
+  Visual: Canvas HTML with preview.
 - **Gemini:** Notebooks › New notebook (or Gems › New Gem on Workspace). Save: export to Google Docs,
   add the Doc as a source. Deck and visual: Canvas.
 - **Copilot:** Copilot app › Notebooks › New notebook › Add Copilot instructions; add references from
-  OneDrive. Save: "Save to Pages", add the Page. Deck: Word summary, then PowerPoint › Copilot ›
-  "Create a presentation from file".
+  OneDrive. Needs a Microsoft 365 Copilot license. Save: "Save to Pages", title the Page with the file
+  name, add it to the notebook. Deck: Word summary saved to OneDrive, then PowerPoint › Copilot ›
+  "Create a presentation from file". Visual: one PowerPoint slide built by Copilot in PowerPoint, or
+  the Mermaid source pasted into a Mermaid editor.

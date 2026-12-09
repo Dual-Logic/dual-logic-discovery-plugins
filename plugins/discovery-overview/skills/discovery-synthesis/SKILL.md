@@ -32,6 +32,13 @@ or a combined leader readout.
 - Never invent a figure, name or fact. Use only what the files say. Where something isn't known,
   write "[to confirm: ...]".
 - Ask which platform they're on if the profile doesn't say.
+- If the profile says leader interview briefs are planned but none are in the project, mark them "not
+  covered" and offer to rebuild the shortlist when they're added.
+- **Check the figures across files.** Look for numbers that don't agree (a member count in 00 that
+  doesn't match the groups in 02, a baseline in 01 that 02 says isn't trusted, a range whose top end is
+  more than the team's working hours, seasonal hours shown as a monthly figure). Don't pick one
+  silently: use the more conservative figure, and list each conflict under "Open questions for Dual
+  Logic".
 
 Ask no more than three questions in total, one at a time, and only where the files conflict or a gap
 would change the shortlist.
@@ -51,14 +58,16 @@ For each candidate, fill in:
 - **Time today** (from 03, with the working) and **where the time would go** (from the time-back
   answers), with how they'd see it.
 - **Target it serves** (from 01).
-- **Score, 1 to 3 on each:** valuable (moves a target or frees meaningful time with a named use);
-  ready (information and systems exist and are reachable; an owner wants it); contained (could ship in
+- **Score, 1 to 3 on each:** valuable (moves a target or frees meaningful time with a named use; 1 if
+  there's no time figure and no named use);
+  reachable (information and systems exist and can be reached; an owner wants it); contained (could ship in
   4 to 8 weeks without changing how a whole function works); builds the base (leaves something the
   next project can use, such as cleaner data, a shared knowledge source or a reusable step).
 - **Confidence:** hypothesis (from conversation only) or validated (backed by examples, a traced task
   or a time study). Nothing is "ready to build" until Dual Logic has looked at the data and systems.
 
-Rank by total score, ties broken by value. Keep the top five on the shortlist; list the rest.
+Rank by total score; break ties by value, then validated before hypothesis, then reachable. Keep the
+top five on the shortlist; list the rest.
 
 **The value rule:** an hour counts only when you can say where it goes and how you'd see it. Never
 add hours across candidates into one total, and never turn hours into money unless the files give the
@@ -95,7 +104,7 @@ three strongest places to start.]
 - Concerns:
 
 ## Opportunity shortlist
-| # | Opportunity | Stage | Kind of work | Who could build it | Valuable | Ready | Contained | Base | Confidence |
+| # | Opportunity | Stage | Kind of work | Who could build it | Valuable | Reachable | Contained | Base | Confidence |
 |---|---|---|---|---|---|---|---|---|---|
 For each of the top three: time today, where the time would go and how we'd see it, target served,
 first step.
@@ -137,7 +146,8 @@ Add speaker notes with the source file for each slide. Then build the deck on th
   or Google Slides. If that isn't available, make a Canvas HTML slide page.
 - **Gemini:** in Canvas, create the presentation. If it can't export to Google Slides, make a Canvas
   web page with one section per slide.
-- **Copilot:** write the deck content as a Word document (one heading per slide, bullets underneath,
+- **Copilot:** if this skill can run code (Copilot skills include python-pptx), build the .pptx
+  directly. Otherwise write the deck content as a Word document (one heading per slide, bullets underneath,
   notes in italics) and tell them to save it to OneDrive, then in PowerPoint use Copilot › "Create a
   presentation from file".
 
@@ -149,8 +159,9 @@ One page, read left to right:
 - **Middle:** the stages from 02 as a row of boxes in order. Under each: teams, then systems.
 - **Bottom band:** support functions.
 - **Overlays:** a marker on each stage with a top time sink (from 03), and numbered tags for the
-  shortlist opportunities (from step 2) on the stage they belong to. A small legend explains markers
-  and tags.
+  shortlist opportunities (from step 2) on the stage they belong to. A time sink or opportunity owned
+  by a team that isn't a stage goes on the stage whose output it serves, or in the support band if it
+  serves none. A small legend explains markers and tags.
 - **Side note:** where information lives outside systems and where it's re-keyed.
 
 Build it as:

@@ -13,10 +13,12 @@ this guide was written.
 | | Claude | ChatGPT | Gemini | Microsoft 365 Copilot |
 |---|---|---|---|---|
 | **Workspace** | Project | Project | Gemini notebook (personal or Workspace, rolling out); a Gem for Workspace accounts until Gems move to Skills | Copilot Notebook |
-| **Conversation guides** | Skills, run by name (any paid plan; Team/Enterprise admin must enable) | Guide files in the project, called by name through the project instructions. Skills on Business/Enterprise/Edu only (**verify**) | Guide files in the notebook (or Gem knowledge), called by name. Skills replace Gems for personal accounts (**verify**) | Guide files as notebook references, called by name through the notebook instructions |
+| **Conversation guides** | Skills, run by name (Team/Enterprise owner must enable) | The Discovery Overview plugin, installed by a workspace admin (Business/Enterprise/Edu), or skill uploads; fallback: guide files in the project | Guide files in the notebook (or Gem knowledge), called by name | The Discovery Overview skills, installed by an admin as a plugin or uploaded by the user; fallback: guide files as notebook references |
 | **Saving an output** | Download the file, upload it to project files | "Add to project sources" on the response (**verify**); otherwise download and upload | Export to Google Docs, then add the Doc as a Drive source (it stays current) | "Save to Pages" or "Edit in Pages", then add the Page to the notebook |
 | **Slide deck** | File creation makes a .pptx (needs code execution and file creation on); fallback: an HTML slide artifact | ChatGPT Slides, export to .pptx or Google Slides (**verify**) | Canvas, ask for a presentation; Slides export **unconfirmed**, fallback: Canvas web page | Save the summary as a Word file, then Copilot in PowerPoint: "Create a presentation from file" (Microsoft 365 Copilot license) |
 | **Operating model visual** | HTML/SVG artifact (renders natively) | Canvas, HTML with preview | Canvas, ask for a web page | A PowerPoint slide (SmartArt or shapes) built by Copilot in PowerPoint, or Mermaid source pasted into a Mermaid editor |
+
+Installing the plugins themselves: see `install.md` (in the Dual Logic kit).
 
 ## Claude (claude.ai)
 
@@ -29,6 +31,8 @@ this guide was written.
   them for everyone.
 - **No skills?** Upload the guide files to the project instead; the instructions route to them by name.
 - **Save outputs.** Download the output (or copy it into a .md file) and upload it to the project files.
+- **Share with colleagues.** Team and Enterprise: share the project from its menu. Each colleague also
+  needs the skills, unless an owner provisioned them for everyone.
 - **Deck.** Ask for a .pptx (file creation). If file creation is off, ask for an HTML slide artifact
   and use its export option if shown.
 - **Visual.** HTML or SVG artifact.
@@ -41,6 +45,8 @@ this guide was written.
   per project: 25 on Plus, 40 on Pro, Business and Enterprise. Choose project-only memory when asked.
 - **Guides.** Upload the guide files as project files. Custom GPTs can't be used inside a project, so
   don't build one.
+- **Share with colleagues.** Business and Enterprise: share the project from its menu (shared projects
+  use project-only memory) (**verify**).
 - **Save outputs.** Use "Add to project sources" on the response if it shows (**verify**); otherwise
   download and upload.
 - **Deck.** Ask ChatGPT to make slides; export to PowerPoint or Google Slides (**verify**, released
@@ -73,8 +79,13 @@ this guide was written.
 - **Guides.** Notebook references, called by name through the notebook instructions. (An Agent Builder
   agent is possible, with 8,000-character instructions, but can't be used inside a notebook; don't use
   one for this kit.)
-- **Save outputs.** On the response, "Save to Pages" (or "Edit in Pages"), then add the Page to the
-  notebook if it isn't added on its own.
+- **Save outputs.** On the response, "Save to Pages" (or "Edit in Pages"), title the Page with the
+  file name without ".md" (for example "01-direction"), then add the Page to the notebook if it isn't
+  added on its own.
+- **Share with colleagues.** Share the notebook if the option shows (**verify**). Otherwise each
+  colleague runs their conversation in their own notebook and sends the Page to the coordinator.
+- **Check the instructions.** After pasting, check they still end with the SUMMARY section; the
+  notebook instruction limit isn't published.
 - **Deck.** Ask Copilot to write the summary as a Word document and save it to OneDrive. In
   PowerPoint, Copilot › "Create a presentation from file" and pick it. Needs the Microsoft 365
   Copilot license.

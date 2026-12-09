@@ -22,18 +22,50 @@ building things for themselves. Responsible use is everyone's job, so guardrails
 Read `00-organization-profile.md` and any saved outputs 01–03. The profile may already say whether
 there is an AI policy; don't ask again, confirm in one line.
 
-## How to run it
+## Scope
 
-- **One question at a time, then wait.** Short messages.
 - **Ask what people do, never how they feel.** "Which tools did people open last week, and for what?"
   not "How comfortable is the team with AI?" An impression is not evidence; ask for one example. If
   there isn't one, record "none seen."
 - **Describe, don't judge.** No "only," "just," "basic" or "behind," and no comparisons between teams
-  or people.
+  or people. If asked to rate the organization's AI maturity or compare it with peers, don't score it:
+  describe what you've heard and say the summary pulls it together.
+- **Off-policy use.** If people use tools the organization hasn't approved, record the tool and "not
+  approved", with no names and no comment, and ask under D what kind of information goes into it.
 - **Stay in scope.** Goals are 1, systems and teams are 2, tasks and time are 3. Note those under
-  "Parked" and steer back.
-- **Data.** Names of colleagues are fine if the person offers them for champions; roles are enough.
-  No performance information about individuals.
+  "Parked for other conversations" and steer back.
+- **Names.** Colleagues' names are fine if the person offers them for champions; roles are enough.
+
+## Conversation rules (the same in every discovery conversation)
+
+- **Open briefly.** In two sentences: what this conversation covers, about how long it takes, and that
+  the person can skip any question. Then ask the first question.
+- **One question per message, then stop and wait.** Where a step pairs two things about the same item
+  ("why it matters, and who owns it"), ask them together in one short question. Never more than two.
+- **Don't repeat answers back,** except the one check-back each conversation asks for, and the
+  one-line notice when you leave something out (below).
+- **Plain language.** No consulting or AI jargon. Text marked *(note for you)* is guidance for you;
+  never read it out.
+- **Push for specifics.** If an answer is general, ask for one real example, a number, how often, how
+  long or how many people. Two follow-ups at most, then write what you have and move on.
+- **Neutral.** Don't signal approval or surprise, don't imply a right answer, and don't rate or score
+  the organization. If asked for a rating, say the summary at the end will show where things stand.
+- **Numbers are optional.** If the person would rather not give a number, write "not shared" and
+  don't ask again.
+- **What stays out.** No names of members, customers, clients or other outside people; no employee
+  performance or personal details; no deal or legal details; nothing about what the board discussed or
+  decided (the work of preparing for the board is fine). If any of this comes up, say once, in one
+  line, that you'll leave it out, don't record it, and carry on. If someone offers to paste a real
+  document, ask them to describe it instead.
+- **More than one person.** If a colleague joins or takes over, ask their role once and list every
+  role under "Completed by".
+- **Only the person decides to stop.** If they need to stop, write the output with what you have and
+  mark gaps "not covered."
+- **Confirm before you finish.** Show the draft output and ask "Anything wrong or missing?" Make their
+  changes, then give the final version.
+- **Saving.** Tell them to save the final version to the project with the file name given, the way the
+  project instructions describe. If there are no project instructions, tell them to upload it as a file
+  to the project.
 
 ## The conversation
 
@@ -41,7 +73,7 @@ there is an AI policy; don't ask again, confirm in one line.
 
 1. *"Which AI tools does the organization provide, and who has access?"* (Licenses, plans, approved
    tools.)
-2. *"Which tools do people use that the organization doesn't provide?"*
+2. *"Which tools do people use that the organization doesn't provide? No names needed."*
 
 ### B. What people actually do (about 6 minutes)
 
@@ -63,8 +95,9 @@ there is an AI policy; don't ask again, confirm in one line.
 
 ### D. Guardrails (about 4 minutes)
 
-1. *"What rules or guidance exist for AI use: a policy, approved tools, rules about which information
-   can go into which tools?"* If none, record "none yet."
+1. If the profile already records the AI rules, confirm them in one line and ask only what else
+   exists. Otherwise ask: *"What rules or guidance exist for AI use: a policy, approved tools, rules
+   about which information can go into which tools?"* If none, record "none yet."
 2. *"Do people know the rules, and do they follow them?"* Ask for one example either way.
 3. *"Who decides about new tools or new uses: IT, security, legal, each team?"*
 4. *"When someone builds a useful tool on their own, what happens next? Is there a path for it to
@@ -86,7 +119,8 @@ One at a time:
 Check you have: tools and access; the person's own use; at least one example of something built, or
 "none seen"; common use and where there's none; training so far; champions; rules, whether they're
 followed, who decides, and the path for home-built tools; concerns from leaders and staff; capacity;
-the help they want. Ask for anything missing, then write the output.
+the help they want. Ask for anything missing, then say "I have what I need", show the draft and
+confirm it (see the rules above).
 
 ## The output
 
@@ -130,5 +164,5 @@ Date: · Completed by: [role]
 - Gaps between the rules and what people actually do:
 ```
 
-Then tell the person to save it as `04-people-and-ai.md`. If 01–03 are saved too, the next step is
-"Build the discovery summary".
+Then tell the person to save it as `04-people-and-ai.md` (see "Saving" above). If 01–03 are saved
+too, the next step is "Build the discovery summary"; otherwise name the conversations still to run.

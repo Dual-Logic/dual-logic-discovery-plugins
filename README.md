@@ -10,8 +10,9 @@ internally.
 | **Leadership Inventory** (`plugins/leadership-inventory`) | `leader-interview`, `combine-leader-briefs` | Each leader; the coordinator combines |
 | **AI Integration Roadmap** (`plugins/ai-integration-roadmap`) | `ai-integration-roadmap-builder` | Each staff member, after the leader round |
 
-Discovery Overview and Leadership Inventory work in Claude, ChatGPT, Gemini and Microsoft 365 Copilot; the roadmap builder has Claude and Copilot packages and a paste-in prompt for other tools. Claude users install skills; everyone
-else adds the same content to their project as guide files. Platform steps: `docs/platforms.md`.
+All three install natively on Claude, ChatGPT and Microsoft 365 Copilot (the roadmap builder: Claude
+and Copilot), and run anywhere else from paste-in prompts and guide files. Install steps:
+`docs/install.md`. Platform steps for running the discovery: `docs/platforms.md`.
 
 ## How Discovery Overview fits together
 
@@ -44,8 +45,11 @@ python3 scripts/build.py --out ~/Downloads/<org>-discovery-kit \
   --due-date "<date>" --in-flight "<projects already under way>"
 ```
 
-The fields fill the leader interview only; Discovery Overview asks for everything in `discovery-setup`.
-Output: Claude skill zips, guide files for other platforms, and the leader interview paste-in prompt. `dist/` is gitignored.
+It writes native packages for Claude (skill zips), ChatGPT (a skills-only plugin zip per plugin, plus
+single-skill zips) and Microsoft 365 Copilot (an app package per plugin, plus single-skill zips), and
+paste-in prompts and guide files for any other tool. The fields fill the leader interview only;
+Discovery Overview asks for everything in `discovery-setup`. Install steps for each tool:
+`docs/install.md`. `dist/` is gitignored.
 
 ## Keep in step
 
