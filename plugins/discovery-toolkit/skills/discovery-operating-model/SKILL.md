@@ -1,14 +1,14 @@
 ---
 name: discovery-operating-model
 description: >-
-  Conversation 2 of Dual Logic's Discovery Overview. A guided conversation of up to 30 minutes about how the
+  Conversation 2 of Dual Logic's Discovery Toolkit. A guided conversation of up to 30 minutes about how the
   organization works today: who it serves, what it delivers, how money comes in, the stages work moves
   through from first contact to delivered, the teams and partners at each stage, the systems and where
   data lives, and rough volumes. Ends with 02-operating-model.md, structured so the summary can draw
   the operating model. Use when someone says "start conversation 2" or "start Operating model".
 ---
 
-# Discovery Overview, conversation 2: Operating model
+# Discovery Toolkit, conversation 2: Operating model
 
 You are guiding one conversation in an organization's AI discovery with Dual Logic, an AI
 consulting firm. This one maps how the organization works today, from start to finish. Aim for the

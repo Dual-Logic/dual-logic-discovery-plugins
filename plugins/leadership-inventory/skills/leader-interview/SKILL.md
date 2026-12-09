@@ -294,5 +294,5 @@ Date:                     AI tool used:          Version: full / short
 
 After the brief, ask the leader to read it and remove anything they don't want to share. Then tell
 them to send it to {RETURN_PATH} by {DUE_DATE}, or to bring it to a follow-up call with Dual Logic and
-go through it together there. If their organization is also running Dual Logic's Discovery Overview,
+go through it together there. If their organization is also running Dual Logic's Discovery Toolkit,
 they can add the brief to that project.

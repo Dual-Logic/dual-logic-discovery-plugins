@@ -1,4 +1,4 @@
-# Transcript: Discovery Overview, conversation 1 (Direction), GLAFM test run
+# Transcript: Discovery Toolkit, conversation 1 (Direction), GLAFM test run
 
 Simulated 2026-12-08. Facilitator follows `discovery-direction/SKILL.md`. User answers from `persona-facts.md` only.
 Facilitator context: `00-organization-profile.md` (read before turn 1; no other discovery files present).

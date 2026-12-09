@@ -1,4 +1,4 @@
-# Test: full Discovery Overview run, plus setup on ChatGPT and Copilot (2026-12-08)
+# Test: full Discovery Toolkit run, plus setup on ChatGPT and Copilot (2026-12-08)
 
 **Organization (fictional):** Great Lakes Association of Facility Managers. Facts are in
 `persona-facts.md`; nothing here is a real client.

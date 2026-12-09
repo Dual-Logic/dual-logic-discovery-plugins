@@ -17,7 +17,7 @@ Output, under --out (plus install.md, the install steps for each tool):
   copilot/<plugin>-cowork-plugin.zip     Copilot Cowork: Plugins › Cowork › Add › Upload (all skills)
   copilot/<plugin>-app-package.zip       Microsoft 365 admin center › Agents › Tools › Registry › Upload
   copilot/skills/<skill>.zip             Copilot Chat › Agents › Add › Upload skill (SKILL.md at zip root)
-  guides/discovery-overview/00-setup-prompt.md, 01..05-*-guide.md, platforms.md
+  guides/discovery-toolkit/00-setup-prompt.md, 01..05-*-guide.md, platforms.md
                                          any other tool: paste the setup prompt, add guide files
   guides/leadership-inventory/leader-interview-prompt.txt, combine-leader-briefs-guide.md
   guides/ai-integration-roadmap/fallback-prompt.md
@@ -44,7 +44,7 @@ NEEDS_PLATFORMS = {"discovery-setup", "discovery-synthesis"}
 FILLED = {"leader-interview"}
 ROADMAP = "ai-integration-roadmap-builder"
 NATIVE_TOOLS = {  # plugin -> tools that get a native package
-    "discovery-overview": {"claude", "chatgpt", "copilot"},
+    "discovery-toolkit": {"claude", "chatgpt", "copilot"},
     "leadership-inventory": {"claude", "chatgpt", "copilot"},
     "ai-integration-roadmap": {"claude", "copilot"},
 }
@@ -198,8 +198,8 @@ def build_native(out: Path, values: dict, warnings: list) -> None:
 
 
 def build_guides(out: Path, values: dict) -> None:
-    do = PLUGINS / "discovery-overview" / "skills"
-    g = out / "guides" / "discovery-overview"
+    do = PLUGINS / "discovery-toolkit" / "skills"
+    g = out / "guides" / "discovery-toolkit"
     g.mkdir(parents=True)
     (g / "00-setup-prompt.md").write_text(
         "Paste everything below into a new chat (not inside a project) and send it.\n\n---\n\n"

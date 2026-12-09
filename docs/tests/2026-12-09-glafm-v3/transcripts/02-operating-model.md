@@ -1,5 +1,5 @@
 # Transcript: Conversation 2, Operating model (simulated)
-Skill: discovery-overview/skills/discovery-operating-model/SKILL.md
+Skill: discovery-toolkit/skills/discovery-operating-model/SKILL.md
 Facilitator could see: 00-organization-profile.md only (01-direction.md not visible)
 People: COO; IT manager joins for section D (systems)
 Minute counter: 1 per Q/A, 2 for a long answer, +2 for draft review.

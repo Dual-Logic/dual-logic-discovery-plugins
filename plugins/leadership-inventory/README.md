@@ -26,7 +26,7 @@ For the person running the round. Add the briefs to a chat or project and say "C
 briefs". It produces a two-page leadership readout: shared aims, AI already working, where work gets
 stuck across teams, merged hand-off ideas, readiness and where leaders differ. By default, it doesn't
 say who said what.
-If your organization is also running Discovery Overview, add the readout to that project.
+If your organization is also running the Discovery Toolkit, add the readout to that project.
 
 ## Install in Claude Code or Cowork
 

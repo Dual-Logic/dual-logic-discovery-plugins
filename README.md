@@ -6,7 +6,7 @@ internally.
 
 | Plugin | Skills | Who runs it |
 |---|---|---|
-| **Discovery Overview** (`plugins/discovery-overview`) | `discovery-setup`, `discovery-direction`, `discovery-operating-model`, `discovery-work`, `discovery-people-and-ai`, `discovery-synthesis` | The sponsor or coordinator, for the whole organization |
+| **Discovery Toolkit** (`plugins/discovery-toolkit`) | `discovery-setup`, `discovery-direction`, `discovery-operating-model`, `discovery-work`, `discovery-people-and-ai`, `discovery-synthesis` | The sponsor or coordinator, for the whole organization |
 | **Leadership Inventory** (`plugins/leadership-inventory`) | `leader-interview`, `combine-leader-briefs` | Each leader; the coordinator combines |
 | **AI Integration Roadmap** (`plugins/ai-integration-roadmap`) | `ai-integration-roadmap-builder` | Each staff member, after the leader round |
 
@@ -24,7 +24,7 @@ changes what the organization offers or how it wins). The conversations gather t
 step, and the summary places every area on the path and tags every opportunity. Each conversation is
 capped at 30 minutes.
 
-## How Discovery Overview fits together
+## How Discovery Toolkit fits together
 
 ```
 discovery-setup (any chat)  ->  creates the project + instructions + 00-organization-profile.md
@@ -58,7 +58,7 @@ python3 scripts/build.py --out ~/Downloads/<org>-discovery-kit \
 It writes native packages for Claude (skill zips), ChatGPT (a skills-only plugin zip per plugin, plus
 single-skill zips) and Microsoft 365 Copilot (an app package per plugin, plus single-skill zips), and
 paste-in prompts and guide files for any other tool. The fields fill the leader interview only;
-Discovery Overview asks for everything in `discovery-setup`. Install steps for each tool:
+Discovery Toolkit asks for everything in `discovery-setup`. Install steps for each tool:
 `docs/install.md`. `dist/` is gitignored.
 
 ## Keep in step
@@ -74,5 +74,5 @@ Discovery Overview asks for everything in `discovery-setup`. Install steps for e
 - Leader interview: the leadership input and AI baseline interviews Dual Logic ran with clients in
   2026, made client-agnostic and sector-neutral. (Client names stay out of this repo; the lineage is
   recorded in GTM.)
-- Discovery Overview: Dual Logic's discovery method (working draft in GTM,
+- Discovery Toolkit: Dual Logic's discovery method (working draft in GTM,
   `03-content/frameworks/discovery-toolkit/`).

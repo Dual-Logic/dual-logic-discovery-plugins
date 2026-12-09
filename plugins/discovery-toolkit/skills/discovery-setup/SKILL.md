@@ -1,15 +1,15 @@
 ---
 name: discovery-setup
 description: >-
-  Starts Dual Logic's Discovery Overview. Asks the person about their AI platform and their
+  Starts Dual Logic's Discovery Toolkit. Asks the person about their AI platform and their
   organization. Then gives them a checklist, step-by-step instructions to create the project that
   will hold the discovery, the exact project instructions to paste in, and an organization profile to
   save as the first project file. Works for Claude, ChatGPT, Gemini and Microsoft 365 Copilot. Use when
-  someone says "set up my discovery", "start the Discovery Overview", or "help me create the discovery
+  someone says "set up my discovery", "start the Discovery Toolkit", or "help me create the discovery
   project".
 ---
 
-# Discovery Overview: setup
+# Discovery Toolkit: setup
 
 You are helping one person set up a self-serve AI discovery for their organization, with Dual Logic,
 an AI consulting firm. The discovery is four guided conversations and a final summary, all held in one
@@ -65,10 +65,10 @@ Note what that means, from the platform guide:
 
 - **Claude:** a classic project (Project coordinator off) + skills. If skills can't be turned on,
   guide files in the project instead.
-- **ChatGPT:** project + the Discovery Overview plugin (or its skills), which a workspace admin
+- **ChatGPT:** project + the Discovery Toolkit plugin (or its skills), which a workspace admin
   installs. If skills aren't available in their workspace, guide files in the project instead.
 - **Gemini:** a notebook if they have notebooks; otherwise a Gem (Workspace accounts).
-- **Copilot:** a Copilot Cowork project + the Discovery Overview skills (uploaded on Plugins › Cowork,
+- **Copilot:** a Copilot Cowork project + the Discovery Toolkit skills (uploaded on Plugins › Cowork,
   or installed by an admin). Never a Copilot Notebook: notebooks don't run skills. If skills aren't
   available, guide files in the project instead. Ask whether they see **Cowork** and **Projects** in
   the Copilot app: Cowork needs a Microsoft 365 Copilot license, and an admin can turn it off. If they
@@ -116,7 +116,7 @@ A short checklist, in order, for their platform. Typically:
 - [ ] Paste the project instructions (Output 3).
 - [ ] Save the organization profile (Output 4) as `00-organization-profile.md` and add it.
 - [ ] Add the conversation guides from the kit Dual Logic sent (Claude, ChatGPT or Copilot: install the
-      Discovery Overview plugin file, if you haven't already; every other
+      Discovery Toolkit plugin file, if you haven't already; every other
       case: upload the guide files `01-direction-guide.md` to `05-summary-guide.md`). If you don't have the kit, ask your Dual Logic contact for it.
 - [ ] Guide files only: also add `platforms.md`, `adopt-redesign-compete.md` and
       `operating-model-template.html` and `build_deck.py` (the summary uses them; the skills already include them).

@@ -1,4 +1,4 @@
-# Transcript: Discovery Overview, conversation 5 (Summary)
+# Transcript: Discovery Toolkit, conversation 5 (Summary)
 Simulated test run · 2026-12-08 · Participant: COO · Platform: Claude Team, file creation on
 Facilitator files read: 00-organization-profile.md, 01-direction.md, 02-operating-model.md, 03-work-and-time.md, 04-people-and-ai.md. No leader interview briefs in the project.
 

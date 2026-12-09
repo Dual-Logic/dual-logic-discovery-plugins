@@ -1,6 +1,6 @@
 # Simulated setup conversation: ChatGPT Business
 
-Simulation of `kit/discovery-overview/guides/00-setup-prompt.md` pasted into a new ChatGPT chat (not in
+Simulation of `kit/discovery-toolkit/guides/00-setup-prompt.md` pasted into a new ChatGPT chat (not in
 a project) on a ChatGPT Business workspace. FACILITATOR = ChatGPT following the pasted prompt. USER =
 GLAFM's COO, answering only from `persona-facts.md` (test override: ChatGPT Business is the approved
 tool; same exclusions). Date of run: 2026-12-08.

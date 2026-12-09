@@ -1,6 +1,6 @@
 # Platform guide: Claude, ChatGPT, Gemini, Microsoft 365 Copilot
 
-How the Discovery Overview works on each AI tool: where the project lives, how to add the guides, how
+How the Discovery Toolkit works on each AI tool: where the project lives, how to add the guides, how
 to save each conversation's output, and how to make the summary deck and visual.
 
 We checked this guide against each vendor's help pages in December 2026. The kit assumes a paid
@@ -13,7 +13,7 @@ Logic. Items marked **verify** were new or unconfirmed when we wrote this guide.
 | | Claude | ChatGPT | Gemini | Microsoft 365 Copilot |
 |---|---|---|---|---|
 | **Workspace** | Project (classic: Project coordinator off) | Project | Gemini notebook (personal or Workspace, rolling out); a Gem for Workspace accounts until Gems move to Skills | Cowork project |
-| **Conversation guides** | Skills, uploaded on the Plugins page (Team/Enterprise owner must enable Skills) | The Discovery Overview plugin: Plugins › Add › Upload plugin archive (or a workspace admin installs it); fallback: guide files in the project | Guide files in the notebook (or Gem knowledge), called by name | The Discovery Overview skills, uploaded to Cowork on the Plugins page; fallback: guide files in the project |
+| **Conversation guides** | Skills, uploaded on the Plugins page (Team/Enterprise owner must enable Skills) | The Discovery Toolkit plugin: Plugins › Add › Upload plugin archive (or a workspace admin installs it); fallback: guide files in the project | Guide files in the notebook (or Gem knowledge), called by name | The Discovery Toolkit skills, uploaded to Cowork on the Plugins page; fallback: guide files in the project |
 | **Saving an output** | Download the file, upload it to project files | "Add to project sources" on the response (**verify**); otherwise download and upload | Export to Google Docs, then add the Doc as a Drive source (it stays current) | Cowork saves the output file to OneDrive; it shows under the project's Outputs |
 | **Slide deck** | File creation makes a .pptx (needs code execution and file creation on); fallback: an HTML slide artifact | ChatGPT Slides, export to .pptx or Google Slides (**verify**) | Canvas, ask for a presentation; Slides export **unconfirmed**, fallback: Canvas web page | Cowork makes the .pptx with its built-in PowerPoint skill |
 | **Operating model visual** | HTML/SVG artifact (renders natively) | Canvas, HTML with preview | Canvas, ask for a web page | An .html file from Cowork, or one PowerPoint slide in the deck |

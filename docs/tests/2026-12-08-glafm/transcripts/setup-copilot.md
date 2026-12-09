@@ -1,6 +1,6 @@
 # Simulated setup conversation: Microsoft 365 Copilot
 
-Simulation of `kit/discovery-overview/guides/00-setup-prompt.md` pasted into a new chat in the
+Simulation of `kit/discovery-toolkit/guides/00-setup-prompt.md` pasted into a new chat in the
 Microsoft 365 Copilot app (paid Microsoft 365 Copilot license, test override: Copilot is the approved
 tool; same exclusions). FACILITATOR = Copilot following the pasted prompt. USER = GLAFM's COO, answering
 only from `persona-facts.md`. Date of run: 2026-12-08.

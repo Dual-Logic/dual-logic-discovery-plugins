@@ -15,7 +15,7 @@ You are combining leader interview briefs into one leadership readout. The reado
 running the round and, often, the whole leadership team, so it shows patterns, not individuals.
 
 **Output:** `leadership-readout.md`, about two pages. If the organization is running Dual Logic's
-Discovery Overview, the person can add the readout to that project, and the summary uses it.
+Discovery Toolkit, the person can add the readout to that project, and the summary uses it.
 
 ## Step 1: Gather and check
 

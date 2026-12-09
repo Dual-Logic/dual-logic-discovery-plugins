@@ -7,8 +7,8 @@
   "description": "Dual Logic's client-facing discovery plugins: self-serve pre-work that prospects and clients run in their own AI tool before or during an AI discovery with Dual Logic.",
   "plugins": [
     {
-      "name": "discovery-overview",
-      "source": "./plugins/discovery-overview",
+      "name": "discovery-toolkit",
+      "source": "./plugins/discovery-toolkit",
       "description": "An organization-wide AI discovery in one project: a setup skill, four guided conversations (direction, operating model, work and time, people and AI) and a summary skill that builds an executive deck and an operating model visual."
     },
     {

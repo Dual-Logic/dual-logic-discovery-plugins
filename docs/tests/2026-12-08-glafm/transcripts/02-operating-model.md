@@ -1,4 +1,4 @@
-# Transcript: Discovery Overview, conversation 2 (Operating model)
+# Transcript: Discovery Toolkit, conversation 2 (Operating model)
 Simulated test run · 2026-12-08 · Participants: COO; IT manager joins for section D
 
 ---

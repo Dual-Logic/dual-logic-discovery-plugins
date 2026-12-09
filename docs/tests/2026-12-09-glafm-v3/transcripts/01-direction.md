@@ -1,5 +1,5 @@
 # Transcript: Conversation 1, Direction (simulated)
-Skill: discovery-overview/skills/discovery-direction/SKILL.md
+Skill: discovery-toolkit/skills/discovery-direction/SKILL.md
 Facilitator could see: 00-organization-profile.md
 Person: COO, Great Lakes Association of Facility Managers
 Minute counter: 1 per Q/A, 2 for a long answer, +2 for draft review.

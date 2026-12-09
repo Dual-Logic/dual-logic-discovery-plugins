@@ -1,4 +1,4 @@
-# Transcript: Discovery Overview, conversation 4 (People and AI)
+# Transcript: Discovery Toolkit, conversation 4 (People and AI)
 Simulated test run · 2026-12-08 · Participant: COO
 Facilitator files read: 00-organization-profile.md, 01-direction.md, 02-operating-model.md (03 not yet saved)
 

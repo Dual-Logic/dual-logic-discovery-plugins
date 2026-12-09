@@ -10,10 +10,10 @@ https://github.com/Dual-Logic/dual-logic-discovery-plugins/releases/latest
 
 | Download | What it is |
 |---|---|
-| `discovery-overview-claude.zip` | The Discovery Overview plugin for Claude: one file, all six skills |
-| `discovery-overview-chatgpt.zip` | The plugin for ChatGPT: one file, all six skills |
-| `discovery-overview-copilot.zip` | The plugin for Copilot Cowork: one file, all six skills |
-| `discovery-overview-guides.zip` | The paste-in setup prompt and guide files, for any other AI tool |
+| `discovery-toolkit-claude.zip` | The Discovery Toolkit plugin for Claude: one file, all six skills |
+| `discovery-toolkit-chatgpt.zip` | The plugin for ChatGPT: one file, all six skills |
+| `discovery-toolkit-copilot.zip` | The plugin for Copilot Cowork: one file, all six skills |
+| `discovery-toolkit-guides.zip` | The paste-in setup prompt and guide files, for any other AI tool |
 
 Upload the downloaded file as it is. Do not unzip it. If your browser unzips it for you, use the
 .zip file from your Downloads folder or download it again with a different browser.
@@ -59,7 +59,7 @@ or not fully documented. Confirm them on the first real install, then update thi
 - **Package:** skills only, with `.codex-plugin/plugin.json` (ChatGPT's manifest) and
   `.claude-plugin/plugin.json` (kept for OpenAI's Claude-plugin import). No apps or connectors.
 - **Verify:** that the workspace upload accepts this layout, that skills-only plugins run on web and
-  mobile, that skills run inside Projects (the Discovery Overview runs in a project), and the size
+  mobile, that skills run inside Projects (the Discovery Toolkit runs in a project), and the size
   limits.
 - Help pages: help.openai.com articles 20001066 (skills) and 20001256 (plugins);
   developers.openai.com/plugins.
@@ -69,7 +69,7 @@ or not fully documented. Confirm them on the first real install, then update thi
 - **Org-wide:** in the Microsoft 365 admin center, Agents › Tools › Registry › Upload, then install
   `copilot/<plugin>-app-package.zip`. Under Agents › Settings › Agent and plugin access, allow the
   publisher. Under Agents › Tools › Plugins › [plugin] › Users, choose All users or groups.
-- **One person (Cowork, the route the Discovery Overview uses):** Plugins › Cowork tab › Add ›
+- **One person (Cowork, the route the Discovery Toolkit uses):** Plugins › Cowork tab › Add ›
   Upload, and pick `copilot/<plugin>-cowork-plugin.zip`. It is a Claude-format plugin package, which
   Cowork converts on upload. Fallback: upload the single skill zips from `copilot/skills/` (each has
   SKILL.md at the zip root, as Copilot requires). Run the discovery in a Cowork project, not a Notebook: notebooks don't run skills.
@@ -90,7 +90,7 @@ or not fully documented. Confirm them on the first real install, then update thi
 
 ## Any other tool
 
-- Discovery Overview: paste `guides/discovery-overview/00-setup-prompt.md` into a new chat. It explains
+- Discovery Toolkit: paste `guides/discovery-toolkit/00-setup-prompt.md` into a new chat. It explains
   the rest.
 - Leader interview: paste `guides/leadership-inventory/leader-interview-prompt.txt`.
 - Roadmap builder: paste `guides/ai-integration-roadmap/fallback-prompt.md`.

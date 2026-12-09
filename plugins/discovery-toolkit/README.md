@@ -1,4 +1,4 @@
-# Discovery Overview
+# Discovery Toolkit
 
 A self-serve AI discovery for your organization. You run it inside one project in your own AI tool.
 Four short conversations capture where you're going, how the organization works, where time goes, and
@@ -31,7 +31,7 @@ about this.
 
 | File | Use |
 |---|---|
-| `discovery-overview-<platform>.zip` | The whole plugin in one file: Claude (Plugins › Add › Upload plugin), ChatGPT (Plugins › Add › Upload plugin archive), Copilot Cowork (Plugins › Cowork › Add › Upload) |
+| `discovery-toolkit-<platform>.zip` | The whole plugin in one file: Claude (Plugins › Add › Upload plugin), ChatGPT (Plugins › Add › Upload plugin archive), Copilot Cowork (Plugins › Cowork › Add › Upload) |
 | `00-setup-prompt.md` | Paste into a new chat to run the setup on any tool |
 | `01` to `05-*-guide.md` | Add to your project on ChatGPT, Gemini or Copilot |
 | `platforms.md` | Instructions for each platform. Add it to the project too. |
@@ -39,5 +39,5 @@ about this.
 ## Install in Claude Code or Cowork
 
 ```
-/plugin install discovery-overview --marketplace Dual-Logic/dual-logic-discovery-plugins
+/plugin install discovery-toolkit --marketplace Dual-Logic/dual-logic-discovery-plugins
 ```

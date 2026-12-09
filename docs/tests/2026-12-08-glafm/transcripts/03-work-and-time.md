@@ -1,4 +1,4 @@
-# Transcript: Discovery Overview, conversation 3 (Work and time)
+# Transcript: Discovery Toolkit, conversation 3 (Work and time)
 Simulated test run · 2026-12-08 · Participants: Director of Member Services (member services); COO in the same chat (certification and events)
 
 ---

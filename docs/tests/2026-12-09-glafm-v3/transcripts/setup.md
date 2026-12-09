@@ -1,7 +1,7 @@
 # Simulated run: discovery-setup (Claude Team, GLAFM)
 
 **How it ran:** simulated, 2026-12-09. The facilitator followed
-`plugins/discovery-overview/skills/discovery-setup/SKILL.md` exactly, with `docs/platforms.md` as
+`plugins/discovery-toolkit/skills/discovery-setup/SKILL.md` exactly, with `docs/platforms.md` as
 `reference/platforms.md` (the build script copies it there). The user answered only from
 `/tmp/glafm-test/persona-facts.md` plus the brand answers given for this test. No web or MCP tools.
 

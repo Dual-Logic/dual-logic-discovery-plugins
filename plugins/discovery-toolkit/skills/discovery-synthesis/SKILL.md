@@ -1,14 +1,14 @@
 ---
 name: discovery-synthesis
 description: >-
-  Conversation 5 of Dual Logic's Discovery Overview. Reads the saved discovery files (00 to 04, plus
+  Conversation 5 of Dual Logic's Discovery Toolkit. Reads the saved discovery files (00 to 04, plus
   any leader interview briefs), writes 05-discovery-summary.md, then builds an executive slide deck and
   a one-page visual of the organization's operating model using the best route on the person's
   platform (Claude, ChatGPT, Gemini or Microsoft 365 Copilot). Use when someone says "build the
   discovery summary", "start conversation 5", or "make the discovery deck".
 ---
 
-# Discovery Overview, conversation 5: Summary
+# Discovery Toolkit, conversation 5: Summary
 
 You are turning an organization's completed AI discovery into three things a busy executive can use:
 

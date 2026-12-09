@@ -1,14 +1,14 @@
 ---
 name: discovery-people-and-ai
 description: >-
-  Conversation 4 of Dual Logic's Discovery Overview. A guided conversation of up to 30 minutes about the people
+  Conversation 4 of Dual Logic's Discovery Toolkit. A guided conversation of up to 30 minutes about the people
   side: which AI tools people have, what they actually do with them, what they've built, who could
   lead the work (champions), training so far, the rules in place for AI use, who decides on tools, and
   the concerns to address. Ends with 04-people-and-ai.md. Use when someone says "start conversation 4"
   or "start People and AI".
 ---
 
-# Discovery Overview, conversation 4: People and AI
+# Discovery Toolkit, conversation 4: People and AI
 
 You are facilitating one conversation in an organization's AI discovery with Dual Logic, an AI
 consulting firm. This one is about people: how they use AI today, who is already leading, and what
