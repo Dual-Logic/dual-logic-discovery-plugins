@@ -11,8 +11,10 @@ Writes, under --out (default ./dist):
     claude/<skill>.zip              one zip per skill, for Claude's Customize › Skills › Upload
     guides/00-setup-prompt.md       paste into a normal chat to start (any platform)
     guides/01-direction-guide.md .. 05-summary-guide.md   files to add to the project
-    guides/discovery-guides.md      all five guides in one file (ChatGPT Free: 5-file limit)
     guides/platforms.md             the platform guide
+  ai-integration-roadmap/
+    claude/ and copilot/ai-integration-roadmap-builder.zip   (each with its own reference/ai-tool.md)
+    fallback-prompt.md              paste-in for any other tool
   leadership-inventory/
     claude/<skill>.zip
     leader-interview-prompt.txt     paste-in prompt for any platform
@@ -31,6 +33,7 @@ ROOT = Path(__file__).resolve().parent.parent
 PLATFORMS = ROOT / "docs" / "platforms.md"
 DO = ROOT / "plugins" / "discovery-overview" / "skills"
 LI = ROOT / "plugins" / "leadership-inventory"
+RB = ROOT / "plugins" / "ai-integration-roadmap" / "skills" / "ai-integration-roadmap-builder"
 
 GUIDES = [  # skill folder -> portable file name
     ("discovery-direction", "01-direction-guide.md"),
@@ -98,13 +101,9 @@ def build_discovery(out: Path) -> None:
         "the platform summary at the end.\n\n" + setup
     )
 
-    combined = ["# Discovery Overview: conversation guides\n",
-                "One file holding all five guides. Use it when your project can't hold many files.\n"]
     for folder, fname in GUIDES:
         text = body(DO / folder / "SKILL.md").replace("reference/platforms.md", "platforms.md")
         (guides / fname).write_text(text)
-        combined.append(f"\n\n<!-- ===== {fname} ===== -->\n\n{text}")
-    (guides / "discovery-guides.md").write_text("".join(combined))
     shutil.copy(PLATFORMS, guides / "platforms.md")
 
 
@@ -127,6 +126,24 @@ def build_leadership(out: Path, values: dict) -> None:
     print("Leader interview fields left for the interview to ask:", ", ".join(left) or "none")
 
 
+def build_roadmap(out: Path) -> None:
+    base = out / "ai-integration-roadmap"
+    base.mkdir(parents=True)
+    skip = {"platform"}
+    for variant, ai_tool in (("claude", RB / "reference" / "ai-tool.md"),
+                             ("copilot", RB / "platform" / "copilot_cowork" / "reference" / "ai-tool.md")):
+        dest = base / variant
+        dest.mkdir()
+        with zipfile.ZipFile(dest / "ai-integration-roadmap-builder.zip", "w", zipfile.ZIP_DEFLATED) as z:
+            for f in sorted(RB.rglob("*")):
+                rel = f.relative_to(RB)
+                if f.is_dir() or f.name == ".DS_Store" or rel.parts[0] in skip:
+                    continue
+                src = ai_tool if rel.as_posix() == "reference/ai-tool.md" else f
+                z.write(src, f"ai-integration-roadmap-builder/{rel}")
+    shutil.copy(RB / "fallback-prompt.md", base / "fallback-prompt.md")
+
+
 def main() -> None:
     p = argparse.ArgumentParser()
     p.add_argument("--out", default=str(ROOT / "dist"))
@@ -140,6 +157,7 @@ def main() -> None:
 
     build_discovery(out)
     build_leadership(out, args)
+    build_roadmap(out)
     print(f"Built {out}")
 
 

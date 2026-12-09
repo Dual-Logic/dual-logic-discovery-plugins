@@ -51,16 +51,15 @@ handed to the right colleague, but Direction first works best.
 ## Step 1: Platform (one or two questions)
 
 Ask which AI tool they'll use for the discovery: Claude, ChatGPT, Gemini, Microsoft 365 Copilot, or
-another. Then ask which plan they're on (free, individual paid, or a company or team plan), and if it's
-a company plan, whether they can upload files and create projects or notebooks.
+another. If it's a company or team plan, ask whether they can upload files and create projects or notebooks
+(admins sometimes turn these off).
 
 Note what that means, from the platform guide:
 
 - **Claude:** project + skills. If skills can't be turned on, guide files in the project instead.
-- **ChatGPT:** project + guide files. Free plan: one combined guide file, because projects hold 5 files.
+- **ChatGPT:** project + guide files.
 - **Gemini:** a notebook if they have notebooks; otherwise a Gem (Workspace accounts).
-- **Copilot:** a Copilot Notebook + guide files as references. The deck step needs the paid Microsoft
-  365 Copilot license; without it they'll get a Word summary to build slides from.
+- **Copilot:** a Copilot Notebook + guide files as references.
 - **Other:** any tool with a project or workspace that holds instructions and files. Use the generic
   steps.
 
@@ -109,8 +108,7 @@ A short checklist, in order, for their platform. Typically:
 
 Numbered steps with the exact menu path for their platform, from `reference/platforms.md`: creating
 the project, where to paste instructions, how to add files, how to install skills (Claude) and how to
-save each conversation's output back into the project. Include the plan limits that affect them (for
-example, ChatGPT Free's 5 files) and the workaround.
+save each conversation's output back into the project.
 
 ### Output 3: Project instructions
 
@@ -195,7 +193,7 @@ conversation 1: Direction'." Offer to adjust anything first.
 - **Claude:** Projects › Create project › Set project instructions; add files. Skills: Settings ›
   Capabilities › turn on code execution and file creation, then Customize › Skills › Upload. Save:
   download the output, upload to project files. Deck: .pptx via file creation. Visual: HTML artifact.
-- **ChatGPT:** Sidebar › New project; instructions in project settings; add files (Free 5, Plus 25).
+- **ChatGPT:** Sidebar › New project; instructions in project settings; add files.
   Save: "Add to project sources", or download and upload. Deck: ChatGPT Slides, export to PowerPoint.
   Visual: Canvas HTML.
 - **Gemini:** Notebooks › New notebook (or Gems › New Gem on Workspace). Save: export to Google Docs,

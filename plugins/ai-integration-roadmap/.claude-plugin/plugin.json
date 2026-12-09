@@ -1,0 +1,10 @@
+{
+  "name": "ai-integration-roadmap",
+  "displayName": "AI Integration Roadmap",
+  "version": "0.1.0",
+  "description": "Staff-level: a 45-minute working session in which each staff member builds their Personal AI Integration Roadmap, a short, prioritized list of what to build in their AI tool (skills, projects, scheduled tasks) to get real hours back, grounded in their own calendar, email and documents.",
+  "author": { "name": "Dual Logic", "url": "https://duallogic.ai" },
+  "homepage": "https://duallogic.ai",
+  "license": "UNLICENSED",
+  "keywords": ["enablement", "staff", "roadmap", "self-serve"]
+}

@@ -139,7 +139,7 @@ Add speaker notes with the source file for each slide. Then build the deck on th
   web page with one section per slide.
 - **Copilot:** write the deck content as a Word document (one heading per slide, bullets underneath,
   notes in italics) and tell them to save it to OneDrive, then in PowerPoint use Copilot › "Create a
-  presentation from file". Without the paid license, they build the slides from the Word file by hand.
+  presentation from file".
 
 ## Step 5: The operating model visual
 

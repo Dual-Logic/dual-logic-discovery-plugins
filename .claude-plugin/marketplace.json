@@ -15,6 +15,11 @@
       "name": "leadership-inventory",
       "source": "./plugins/leadership-inventory",
       "description": "A leader interview for any kind of organization (5 or 20 minutes, one-page brief) and a skill that combines the briefs into one leadership readout."
+    },
+    {
+      "name": "ai-integration-roadmap",
+      "source": "./plugins/ai-integration-roadmap",
+      "description": "Staff-level: each staff member builds a Personal AI Integration Roadmap in a 45-minute session grounded in their own calendar, email and documents."
     }
   ]
 }

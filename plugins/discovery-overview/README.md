@@ -33,7 +33,6 @@ AI tool is approved for internal information before you start; the setup asks ab
 | `discovery-*.zip` | Claude skills (Customize › Skills › Upload) |
 | `00-setup-prompt.md` | Paste into a new chat to run the setup on any tool |
 | `01` to `05-*-guide.md` | Add to your project on ChatGPT, Gemini or Copilot |
-| `discovery-guides.md` | All five guides in one file, for projects with a small file limit |
 | `platforms.md` | Platform steps; add it to the project too |
 
 ## Install in Claude Code or Cowork

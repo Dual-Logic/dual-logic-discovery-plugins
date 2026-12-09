@@ -8,8 +8,9 @@ internally.
 |---|---|---|
 | **Discovery Overview** (`plugins/discovery-overview`) | `discovery-setup`, `discovery-direction`, `discovery-operating-model`, `discovery-work`, `discovery-people-and-ai`, `discovery-synthesis` | The sponsor or coordinator, for the whole organization |
 | **Leadership Inventory** (`plugins/leadership-inventory`) | `leader-interview`, `combine-leader-briefs` | Each leader; the coordinator combines |
+| **AI Integration Roadmap** (`plugins/ai-integration-roadmap`) | `ai-integration-roadmap-builder` | Each staff member, after the leader round |
 
-Both work in Claude, ChatGPT, Gemini and Microsoft 365 Copilot. Claude users install skills; everyone
+Discovery Overview and Leadership Inventory work in Claude, ChatGPT, Gemini and Microsoft 365 Copilot; the roadmap builder has Claude and Copilot packages and a paste-in prompt for other tools. Claude users install skills; everyone
 else adds the same content to their project as guide files. Platform steps: `docs/platforms.md`.
 
 ## How Discovery Overview fits together
@@ -44,12 +45,12 @@ python3 scripts/build.py --out ~/Downloads/<org>-discovery-kit \
 ```
 
 The fields fill the leader interview only; Discovery Overview asks for everything in `discovery-setup`.
-Output: Claude skill zips, guide files for other platforms, a combined guide file for small projects,
-and the leader interview paste-in prompt. `dist/` is gitignored.
+Output: Claude skill zips, guide files for other platforms, and the leader interview paste-in prompt. `dist/` is gitignored.
 
 ## Keep in step
 
 - Each `SKILL.md` is the source. The guide files are generated from it.
+- The roadmap builder's source is the knowledge base; copy changes here (see its README).
 - `plugins/leadership-inventory/leader-interview-prompt.md` is a hand-written short version of the
   leader interview. Change both together.
 - Re-check `docs/platforms.md` each quarter; the items marked **verify** first.
