@@ -1,0 +1,10 @@
+{
+  "name": "leadership-inventory",
+  "displayName": "Leadership Inventory",
+  "version": "0.1.0",
+  "description": "Dual Logic's leader interview for any kind of organization: a 5 or 20 minute guided conversation that ends in a one-page brief on aims, AI in practice, stuck work, time back, a hand-off list and readiness. combine-leader-briefs turns the briefs into one leadership readout.",
+  "author": { "name": "Dual Logic", "url": "https://duallogic.ai" },
+  "homepage": "https://duallogic.ai",
+  "license": "UNLICENSED",
+  "keywords": ["leadership", "interview", "ai-readiness", "self-serve"]
+}

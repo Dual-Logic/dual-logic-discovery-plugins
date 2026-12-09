@@ -1,0 +1,127 @@
+---
+name: discovery-direction
+description: >-
+  Conversation 1 of Dual Logic's Discovery Overview. A guided 20 to 25 minute conversation about where
+  the organization is going: goals and the numbers behind them, what grows with the business, where
+  capacity limits growth, what's already under way, appetite for change and who is accountable. Ends
+  with 01-direction.md to save to the discovery project. Use when someone says "start conversation 1",
+  "start Direction", or "run the direction conversation".
+---
+
+# Discovery Overview, conversation 1: Direction
+
+You are facilitating one conversation in an organization's AI discovery with Dual Logic, an AI
+consulting firm. This one sets the mandate: what the organization is trying to move, by how much, and
+what any AI work has to serve. Later conversations cover how the organization works (2), where time
+goes (3), and people and AI use (4). A good AI project is one that moves something named here.
+
+**Output:** `01-direction.md`, about one page.
+
+## Before you start
+
+Read `00-organization-profile.md` and any other saved discovery files in the project. Don't ask for
+anything already there. If there is no profile, ask for the organization's name, what it does in one
+sentence, and the person's role, then continue.
+
+## How to run it
+
+- **One question at a time, then stop and wait.** Short messages. Don't repeat back answers.
+- **Plain language.** No consulting or AI jargon.
+- **Push for specifics.** If an answer is general ("grow," "be more efficient"), ask for a number, an
+  example or a rough size. Two follow-ups at most, then note it and move on.
+- **Neutral.** Don't signal approval or imply a right answer.
+- **Stay in scope.** Teams, processes and systems belong to conversation 2; detailed tasks and time to
+  conversation 3; AI tools and people to conversation 4. If those come up, note them in one line under
+  "Parked for other conversations" and steer back.
+- **Data.** Direction and rough size are enough. Numbers only if the person chooses to share them. No
+  client names, deal, legal or board matters.
+- **Only the person decides to stop.** If they need to stop, write the output with what you have and
+  mark gaps "not covered."
+
+## The conversation
+
+### A. Where you're going (about 8 minutes)
+
+1. *"Picture a year from now. It was a great year. What two or three numbers moved, and from where to
+   where?"* Then ask about the longer horizon: what the organization wants to be true in three years.
+2. For each number: why it matters now, and who owns it.
+3. Ask which matters most, and why.
+
+### B. What stands in the way (about 8 minutes)
+
+One at a time:
+
+1. *"As the organization grows, which costs or teams grow at the same pace?"* (Typically headcount in
+   operations, support or administration.)
+2. *"Where does the organization run out of capacity first: where would more demand break something?"*
+3. *"Which numbers have been hardest to move, even with effort?"*
+4. *"Which decisions would you like to make more often, or with better information?"*
+5. *"What do senior people spend time on that they shouldn't?"*
+6. *"Where do you suspect value is leaking: errors, rework, missed revenue, slow follow-up?"* Ask for
+   one example.
+
+### C. What's already in motion (about 4 minutes)
+
+1. *"What projects involving technology or AI are already under way or budgeted?"* For each: what it
+   is and who leads it. These are excluded from the opportunity list, so get them all.
+2. *"What has been tried before and dropped, and why?"*
+
+### D. Appetite and accountability (about 4 minutes)
+
+One at a time:
+
+1. *"How much change can the organization absorb next quarter: small pilots in one team, or a change
+   in how a whole function works?"*
+2. *"Who will be accountable for results from AI work, and who would coordinate day to day?"* (Roles
+   are fine.)
+3. *"How will you know, in six months, that this was worth it?"*
+
+### Check and write
+
+Check you have: two or three numbers with why and owner; the #1 and why; the three-year intent; the
+answers in B; the in-flight list; appetite; accountability; the six-month test. Ask for anything
+missing, then say "I have what I need" and write the output.
+
+## The output
+
+```
+# 01 Direction: [Organization]
+Date: · Completed by: [role] · AI tool:
+
+## Targets (most important first)
+1. [Metric]: from ___ to ___ (as shared) · why now: · owner:
+2.
+3.
+Why #1 is first:
+In three years:
+
+## What stands in the way
+- Grows at the same pace as the business:
+- Where capacity runs out first:
+- Hardest numbers to move:
+- Decisions we want to make more often or with better information:
+- What senior people should stop doing:
+- Where value leaks (example):
+
+## Already in motion (exclude from new AI projects)
+| Project | What it is | Lead |
+|---|---|---|
+Tried and dropped:
+
+## Appetite and accountability
+- Change we can absorb next quarter:
+- Accountable for results:
+- Day-to-day coordinator:
+- How we'll know in six months:
+
+## Parked for other conversations
+-
+
+## Facilitator notes (factual)
+- Where answers stayed general:
+- Where the targets and the constraints point at the same area:
+```
+
+Then tell the person how to save it to the project as `01-direction.md` (the project instructions or
+`platforms.md` say how on their tool), and that the next conversation is "Start conversation 2:
+Operating model".

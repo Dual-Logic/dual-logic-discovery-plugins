@@ -1,0 +1,20 @@
+{
+  "name": "dual-logic-discovery-plugins",
+  "owner": {
+    "name": "Dual Logic",
+    "url": "https://duallogic.ai"
+  },
+  "description": "Dual Logic's client-facing discovery plugins: self-serve pre-work that prospects and clients run in their own AI tool before or during an AI discovery with Dual Logic.",
+  "plugins": [
+    {
+      "name": "discovery-overview",
+      "source": "./plugins/discovery-overview",
+      "description": "An organization-wide AI discovery in one project: a setup skill, four guided conversations (direction, operating model, work and time, people and AI) and a summary skill that builds an executive deck and an operating model visual."
+    },
+    {
+      "name": "leadership-inventory",
+      "source": "./plugins/leadership-inventory",
+      "description": "A leader interview for any kind of organization (5 or 20 minutes, one-page brief) and a skill that combines the briefs into one leadership readout."
+    }
+  ]
+}
