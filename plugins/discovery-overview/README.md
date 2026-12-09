@@ -31,7 +31,7 @@ about this.
 
 | File | Use |
 |---|---|
-| `discovery-*.zip` | Skills for Claude (Plugins › Add › Upload plugin) and Copilot Cowork (Plugins › Cowork › Add › Upload) |
+| `discovery-overview-<platform>.zip` | The whole plugin in one file: Claude (Plugins › Add › Upload plugin), ChatGPT (Plugins › Add › Upload plugin archive), Copilot Cowork (Plugins › Cowork › Add › Upload) |
 | `00-setup-prompt.md` | Paste into a new chat to run the setup on any tool |
 | `01` to `05-*-guide.md` | Add to your project on ChatGPT, Gemini or Copilot |
 | `platforms.md` | Instructions for each platform. Add it to the project too. |

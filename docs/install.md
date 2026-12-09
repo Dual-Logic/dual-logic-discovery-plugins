@@ -8,14 +8,15 @@ paste-in prompt and guide files. `scripts/build.py` makes every package listed h
 The latest release has a download for each platform:
 https://github.com/Dual-Logic/dual-logic-discovery-plugins/releases/latest
 
-| Download | What is inside |
+| Download | What it is |
 |---|---|
-| `discovery-overview-claude.zip` | The six Discovery Overview skills for Claude |
-| `discovery-overview-chatgpt.zip` | The six skills for ChatGPT |
-| `discovery-overview-copilot.zip` | The six skills for Microsoft 365 Copilot (SKILL.md at each zip root) |
+| `discovery-overview-claude.zip` | The Discovery Overview plugin for Claude: one file, all six skills |
+| `discovery-overview-chatgpt.zip` | The plugin for ChatGPT: one file, all six skills |
+| `discovery-overview-copilot.zip` | The plugin for Copilot Cowork: one file, all six skills |
 | `discovery-overview-guides.zip` | The paste-in setup prompt and guide files, for any other AI tool |
 
-Unzip the download once. Upload the six .zip files inside it as they are.
+Upload the downloaded file as it is. Do not unzip it. If your browser unzips it for you, use the
+.zip file from your Downloads folder or download it again with a different browser.
 
 If a download does not work on your platform, contact Dual Logic. We send an export of the plugin you
 need for your platform.
@@ -26,9 +27,9 @@ or not fully documented. Confirm them on the first real install, then update thi
 | | Claude | ChatGPT | Microsoft 365 Copilot |
 |---|---|---|---|
 | **Org-wide** | Owner provisions the skills (Team/Enterprise) | Admin uploads the plugin zip | Admin uploads the app package |
-| **One person** | Plugins › Add › Upload plugin, each skill zip | Skills › Add › Upload, each skill zip | Plugins › Cowork › Add › Upload, each skill zip |
+| **One person** | Plugins › Add › Upload plugin, one plugin file | Plugins › Add › Upload plugin archive, one plugin file | Plugins › Cowork › Add › Upload, one plugin file |
 | **Plans** | Any paid plan; Team/Enterprise owner must enable Skills | Business, Enterprise, Edu | Microsoft Copilot (Premium) / Microsoft 365 Copilot license (**verify** naming) |
-| **Package** | `claude/<plugin>/<skill>.zip` | `chatgpt/<plugin>-plugin.zip`; single skills in `chatgpt/skills/` | `copilot/<plugin>-app-package.zip`; single skills in `copilot/skills/` |
+| **Package** | `claude/<plugin>-plugin.zip`; single skills in `claude/<plugin>/` | `chatgpt/<plugin>-plugin.zip`; single skills in `chatgpt/skills/` | `copilot/<plugin>-cowork-plugin.zip` (one person), `copilot/<plugin>-app-package.zip` (admin); single skills in `copilot/skills/` |
 | **Not packaged** | | AI Integration Roadmap (use the paste-in prompt) | |
 
 ## Claude
@@ -37,8 +38,10 @@ or not fully documented. Confirm them on the first real install, then update thi
   code execution and file creation" and Skills, then uploads the skills from the org Plugins page
   ("Manage org plugins") to provision them for everyone.
 - **One person:** Settings › Capabilities › turn on "Code execution and file creation" (newer layout:
-  "Create and edit files"). Then Plugins › Add › Upload plugin, one skill zip at a time. Older
-  accounts still show Customize › Skills › + › Upload a skill.
+  "Create and edit files"). Then Plugins › Add › Upload plugin, and pick `claude/<plugin>-plugin.zip`.
+  It installs every skill in the plugin at once. If the upload is refused, upload the single skill
+  zips from `claude/<plugin>/` the same way. Older accounts still show Customize › Skills › + ›
+  Upload a skill, one skill zip at a time.
 - **Claude Code or Cowork:** `/plugin install <plugin> --marketplace Dual-Logic/dual-logic-discovery-plugins`
   (the repo is public).
 
@@ -49,7 +52,9 @@ or not fully documented. Confirm them on the first real install, then update thi
   plugin and uploads `chatgpt/<plugin>-plugin.zip`. New plugins start private: use ••• › Share plugin, or publish it to the
   workspace and set it to Available or Installed. Users find it in the Plugin Directory under "Your
   workspace".
-- **One person:** Skills › Add › Upload from your computer, one zip from `chatgpt/skills/` at a time.
+- **One person:** Plugins › Add › **Upload plugin archive**, and pick `chatgpt/<plugin>-plugin.zip`.
+  It installs every skill at once. Fallback: Skills › Add › Upload from your computer, one zip from
+  `chatgpt/skills/` at a time.
   Share it with colleagues from the Plugin Directory › Skills tab › ••• › Share.
 - **Package:** skills only, with `.codex-plugin/plugin.json` (ChatGPT's manifest) and
   `.claude-plugin/plugin.json` (kept for OpenAI's Claude-plugin import). No apps or connectors.
@@ -65,8 +70,9 @@ or not fully documented. Confirm them on the first real install, then update thi
   `copilot/<plugin>-app-package.zip`. Under Agents › Settings › Agent and plugin access, allow the
   publisher. Under Agents › Tools › Plugins › [plugin] › Users, choose All users or groups.
 - **One person (Cowork, the route the Discovery Overview uses):** Plugins › Cowork tab › Add ›
-  Upload, one zip from `copilot/skills/` at a time (each has SKILL.md at the zip root, as Copilot
-  requires). Run the discovery in a Cowork project, not a Notebook: notebooks don't run skills.
+  Upload, and pick `copilot/<plugin>-cowork-plugin.zip`. It is a Claude-format plugin package, which
+  Cowork converts on upload. Fallback: upload the single skill zips from `copilot/skills/` (each has
+  SKILL.md at the zip root, as Copilot requires). Run the discovery in a Cowork project, not a Notebook: notebooks don't run skills.
 - **One person (Copilot Chat only):** Agents › More agents › Add › Upload skill. Needs Microsoft
   Copilot (Premium).
 - **Package:** a Teams/Microsoft 365 app manifest (v1.31) listing the skills under `agentSkills`, with

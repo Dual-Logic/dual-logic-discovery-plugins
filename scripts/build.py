@@ -10,9 +10,11 @@ placeholders, and the interview asks the leader for them.
 
 Output, under --out (plus install.md, the install steps for each tool):
 
-  claude/<plugin>/<skill>.zip            Claude: Customize › Skills › Upload, one zip per skill
-  chatgpt/<plugin>-plugin.zip            ChatGPT Business/Enterprise: admin console › Plugins › Upload
+  claude/<plugin>-plugin.zip             Claude: Plugins › Add › Upload plugin (all skills in one file)
+  claude/<plugin>/<skill>.zip            Claude, one skill at a time (fallback)
+  chatgpt/<plugin>-plugin.zip            ChatGPT: Plugins › Add › Upload plugin archive (all skills)
   chatgpt/skills/<skill>.zip             ChatGPT: Skills › Add › Upload (one skill at a time)
+  copilot/<plugin>-cowork-plugin.zip     Copilot Cowork: Plugins › Cowork › Add › Upload (all skills)
   copilot/<plugin>-app-package.zip       Microsoft 365 admin center › Agents › Tools › Registry › Upload
   copilot/skills/<skill>.zip             Copilot Chat › Agents › Add › Upload skill (SKILL.md at zip root)
   guides/discovery-overview/00-setup-prompt.md, 01..05-*-guide.md, platforms.md
@@ -161,6 +163,11 @@ def build_native(out: Path, values: dict, warnings: list) -> None:
                 for s in skills:
                     stage_skill(s, root / "skills" / s.name, tool, values)
                 if tool == "claude":
+                    # One plugin file: Claude's Plugins › Add › Upload plugin installs all skills at once.
+                    (root / ".claude-plugin").mkdir()
+                    shutil.copy(plugin / ".claude-plugin" / "plugin.json", root / ".claude-plugin")
+                    zip_dir(root, out / "claude" / f"{plugin.name}-plugin.zip")
+                    shutil.rmtree(root / ".claude-plugin")
                     for s in skills:
                         zip_dir(root / "skills" / s.name, out / "claude" / plugin.name / f"{s.name}.zip",
                                 prefix=f"{s.name}/")
@@ -175,6 +182,12 @@ def build_native(out: Path, values: dict, warnings: list) -> None:
                         zip_dir(root / "skills" / s.name, out / "chatgpt" / "skills" / f"{s.name}.zip",
                                 prefix=f"{s.name}/")
                 elif tool == "copilot":
+                    # One plugin file for Cowork (Plugins › Cowork › Add › Upload): Cowork converts a
+                    # Claude-format plugin package. The app package below is the admin route.
+                    (root / ".claude-plugin").mkdir()
+                    shutil.copy(plugin / ".claude-plugin" / "plugin.json", root / ".claude-plugin")
+                    zip_dir(root, out / "copilot" / f"{plugin.name}-cowork-plugin.zip")
+                    shutil.rmtree(root / ".claude-plugin")
                     (root / "manifest.json").write_text(
                         json.dumps(copilot_manifest(meta, [s.name for s in skills]), indent=2) + "\n")
                     shutil.copy(ICONS / "color.png", root / "color.png")

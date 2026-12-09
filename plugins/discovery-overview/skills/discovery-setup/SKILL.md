@@ -115,8 +115,8 @@ A short checklist, in order, for their platform. Typically:
 - [ ] Create the project and name it "[Organization] AI discovery".
 - [ ] Paste the project instructions (Output 3).
 - [ ] Save the organization profile (Output 4) as `00-organization-profile.md` and add it.
-- [ ] Add the conversation guides from the kit Dual Logic sent (Claude or Copilot with skills: upload the
-      six discovery skill zips; ChatGPT with the plugin installed: nothing to add; every other
+- [ ] Add the conversation guides from the kit Dual Logic sent (Claude, ChatGPT or Copilot: install the
+      Discovery Overview plugin file, if you haven't already; every other
       case: upload the guide files `01-direction-guide.md` to `05-summary-guide.md`). If you don't have the kit, ask your Dual Logic contact for it.
 - [ ] Guide files only: also add `platforms.md`, `adopt-redesign-compete.md` and
       `operating-model-template.html` and `build_deck.py` (the summary uses them; the skills already include them).
@@ -233,7 +233,7 @@ conversation 1: Direction'." Offer to change anything first.
 - **Claude:** Projects › New project (Project coordinator off) › Create project › Set project
   instructions; add files with +. Skills: Settings › Capabilities › turn on code execution and file
   creation (Team/Enterprise: an owner, in Admin settings › Capabilities), then Plugins › Add › Upload
-  plugin, one zip at a time (older accounts: Customize › Skills). Save:
+  plugin, the one plugin file (older accounts: Customize › Skills, one skill zip at a time). Save:
   download the output, upload to project files. Deck: .pptx via file creation (fallback: HTML slide
   artifact). Visual: HTML or SVG artifact.
 - **ChatGPT:** Sidebar › New project; choose project-only memory; instructions in project settings;
@@ -242,8 +242,8 @@ conversation 1: Direction'." Offer to change anything first.
   Visual: Canvas HTML with preview.
 - **Gemini:** Notebooks › New notebook (or Gems › New Gem on Workspace). Save: export to Google Docs,
   add the Doc as a source. Deck and visual: Canvas.
-- **Copilot:** Copilot Cowork (Microsoft 365 Copilot license). Skills: Plugins › Cowork › Add ›
-  Upload, one zip at a time. Project: Projects › + › name › Create, then More actions › Edit
+- **Copilot:** Copilot Cowork (Microsoft 365 Copilot license). Plugin: Plugins › Cowork › Add ›
+  Upload, the one plugin file. Project: Projects › + › name › Create, then More actions › Edit
   instructions › Save; add files to the project context. Not a Notebook (notebooks don't run skills).
   Save: ask Cowork to save the output file; it shows under Outputs. Deck: Cowork's built-in
   PowerPoint skill makes the .pptx. Visual: an .html file, or one slide in the deck.

@@ -13,7 +13,7 @@ Logic. Items marked **verify** were new or unconfirmed when we wrote this guide.
 | | Claude | ChatGPT | Gemini | Microsoft 365 Copilot |
 |---|---|---|---|---|
 | **Workspace** | Project (classic: Project coordinator off) | Project | Gemini notebook (personal or Workspace, rolling out); a Gem for Workspace accounts until Gems move to Skills | Cowork project |
-| **Conversation guides** | Skills, uploaded on the Plugins page (Team/Enterprise owner must enable Skills) | The Discovery Overview plugin, installed by a workspace admin (Business/Enterprise/Edu), or skill uploads; fallback: guide files in the project | Guide files in the notebook (or Gem knowledge), called by name | The Discovery Overview skills, uploaded to Cowork on the Plugins page; fallback: guide files in the project |
+| **Conversation guides** | Skills, uploaded on the Plugins page (Team/Enterprise owner must enable Skills) | The Discovery Overview plugin: Plugins › Add › Upload plugin archive (or a workspace admin installs it); fallback: guide files in the project | Guide files in the notebook (or Gem knowledge), called by name | The Discovery Overview skills, uploaded to Cowork on the Plugins page; fallback: guide files in the project |
 | **Saving an output** | Download the file, upload it to project files | "Add to project sources" on the response (**verify**); otherwise download and upload | Export to Google Docs, then add the Doc as a Drive source (it stays current) | Cowork saves the output file to OneDrive; it shows under the project's Outputs |
 | **Slide deck** | File creation makes a .pptx (needs code execution and file creation on); fallback: an HTML slide artifact | ChatGPT Slides, export to .pptx or Google Slides (**verify**) | Canvas, ask for a presentation; Slides export **unconfirmed**, fallback: Canvas web page | Cowork makes the .pptx with its built-in PowerPoint skill |
 | **Operating model visual** | HTML/SVG artifact (renders natively) | Canvas, HTML with preview | Canvas, ask for a web page | An .html file from Cowork, or one PowerPoint slide in the deck |
@@ -28,8 +28,9 @@ Claude renamed **Customize** to **Plugins** in late 2026. Older accounts may sti
   layouts call it "Create and edit files"). Team and Enterprise: an owner turns on **Cloud code
   execution and file creation** in Admin settings › Capabilities, and turns on **Skills**. Skills
   need this setting.
-- **Install the skills.** Sidebar › **Plugins** › **Add** › **Upload plugin**, one skill zip at a
-  time. Each zip holds one skill folder. The skills show under "Your plugins". Older layout:
+- **Install the plugin.** Sidebar › **Plugins** › **Add** › **Upload plugin**, and pick the plugin
+  file. It installs all the skills at once; they show under "Your plugins". If the upload is
+  refused, upload the single skill zips the same way. Older layout:
   Customize › Skills › + › Upload a skill. Skills belong to the account, not the project, so start
   each conversation inside the project and call the skill there.
 - **Create the project.** Sidebar › Projects › **New project**. Type the name. Turn **Project
@@ -52,8 +53,10 @@ Claude renamed **Customize** to **Plugins** in late 2026. Older accounts may sti
 
 - **Create the project.** Sidebar › New project. Add instructions (project settings) and files. Files
   per project: 25 on Plus, 40 on Pro, Business and Enterprise. Choose project-only memory when asked.
-- **Guides.** Upload the guide files as project files. You can't use a custom GPT inside a project, so
-  don't build one.
+- **Install the plugin.** Plugins › Add › **Upload plugin archive**, and pick the plugin file. It
+  installs all the skills at once.
+- **No plugin?** Upload the guide files as project files. You can't use a custom GPT inside a project,
+  so don't build one.
 - **Share with colleagues.** Business and Enterprise: share the project from its menu (shared projects
   use project-only memory) (**verify**).
 - **Save outputs.** Use "Add to project sources" on the response if it shows (**verify**). Otherwise,
@@ -87,8 +90,9 @@ notebooks don't run skills. Cowork needs a Microsoft 365 Copilot license. Cowork
 usage, and an admin can turn it off or set limits, so check with IT first. Microsoft renamed
 Cowork's **Customize** page to **Plugins** in November 2026.
 
-- **Install the skills.** Sidebar › **Plugins** › **Cowork** tab › **Add** › **Upload**, one skill zip
-  at a time (each zip has SKILL.md at its root, up to 10 MB). Cowork does not check uploaded skills.
+- **Install the plugin.** Sidebar › **Plugins** › **Cowork** tab › **Add** › **Upload**, and pick the
+  Cowork plugin file. Cowork converts the Claude-format package and installs all the skills. If the
+  upload is refused, upload the single skill zips (each has SKILL.md at its root, up to 10 MB). Cowork does not check uploaded skills.
   An admin can also install the app package for everyone (see `install.md`).
 - **Create the project.** Sidebar › **Projects** › **+** (or "Add project"). Type the name, pick a
   color, click **Create**. Then open the project › **More actions** (•••) › **Edit instructions**,
