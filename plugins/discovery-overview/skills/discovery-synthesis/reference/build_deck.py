@@ -92,6 +92,7 @@ class Deck:
         s.fill.solid()
         s.fill.fore_color.rgb = color
         s.line.fill.background()
+        s.shadow.inherit = False
         if label:
             tf = s.text_frame
             tf.margin_left = tf.margin_right = tf.margin_top = tf.margin_bottom = 0
@@ -105,12 +106,19 @@ class Deck:
     def new(self, title, notes=""):
         self.n += 1
         s = self.prs.slides.add_slide(self.prs.slide_layouts[6])
-        self.text(s, M, Inches(0.55), W - 2 * M - Inches(1.6), Inches(1.2), title, 26, False, self.ink, self.head)
+        logo_w = 0
+        if self.logo and Path(self.logo).exists():
+            # Small corner logo: at most 0.4 in tall and 1.8 in wide, right-aligned to the margin.
+            pic = s.shapes.add_picture(self.logo, 0, Inches(0.55), height=Inches(0.4))
+            if pic.width > Inches(1.8):
+                pic.height = int(pic.height * Inches(1.8) / pic.width)
+                pic.width = Inches(1.8)
+            pic.left = W - M - pic.width
+            logo_w = pic.width + Inches(0.4)
+        self.text(s, M, Inches(0.55), W - 2 * M - logo_w, Inches(1.2), title, 26, False, self.ink, self.head)
         self.line(s, M, Inches(1.62), Inches(1.2), self.primary, 2.25)
         self.text(s, M, H - Inches(0.5), Inches(8), Inches(0.3), f"{self.org} · AI discovery summary", 10, color=self.muted)
         self.text(s, W - M - Inches(1), H - Inches(0.5), Inches(1), Inches(0.3), str(self.n), 10, color=self.muted, align=PP_ALIGN.RIGHT)
-        if self.logo and Path(self.logo).exists():
-            s.shapes.add_picture(self.logo, W - M - Inches(1.3), Inches(0.5), height=Inches(0.45))
         if notes:
             s.notes_slide.notes_text_frame.text = notes
         return s
@@ -187,9 +195,11 @@ class Deck:
         bar.fill.solid()
         bar.fill.fore_color.rgb = self.primary
         bar.line.fill.background()
+        bar.shadow.inherit = False
         if self.logo and Path(self.logo).exists():
             sl.shapes.add_picture(self.logo, Inches(1.1), Inches(0.9), height=Inches(0.8))
-        self.text(sl, Inches(1.1), Inches(2.1), Inches(10.5), Inches(0.5), self.org, 18, False, self.primary)
+        if not (self.logo and Path(self.logo).exists()):  # the logo already names the organization
+            self.text(sl, Inches(1.1), Inches(2.1), Inches(10.5), Inches(0.5), self.org, 18, False, self.primary)
         self.text(sl, Inches(1.1), Inches(2.6), Inches(10.5), Inches(1.8), s["title"], 40, False, self.ink, self.head)
         self.text(sl, Inches(1.1), Inches(4.5), Inches(10.5), Inches(0.8), s.get("subtitle", ""), 18, color=self.muted)
         self.text(sl, Inches(1.1), H - Inches(1.0), Inches(10), Inches(0.4), f"{self.date} · Prepared with Dual Logic", 12, color=self.muted)
