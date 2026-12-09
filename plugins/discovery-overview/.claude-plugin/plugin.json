@@ -1,7 +1,7 @@
 {
   "name": "discovery-overview",
   "displayName": "Discovery Overview",
-  "version": "0.1.0",
+  "version": "1.1.0",
   "description": "A self-serve AI discovery for an organization, run in one project in Claude, ChatGPT, Gemini or Microsoft 365 Copilot. discovery-setup creates the project; four conversations cover direction, operating model, work and time, and people and AI; discovery-synthesis builds an executive deck and an operating model visual.",
   "author": { "name": "Dual Logic", "url": "https://duallogic.ai" },
   "homepage": "https://duallogic.ai",
