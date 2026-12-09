@@ -60,7 +60,7 @@ motion" list. Merge duplicates.
 For each candidate, fill in:
 
 - **What it is** in plain words, and the area and stage (from 02) where it belongs.
-- **Kind of work** (rule / documents / judgment within limits / human call), from the traced steps.
+- **Kind of work** (rule / documents / weighing options / human call), from the traced steps.
 - **Who could build it:** the person themselves with some training; a champion sharing a prompt,
   skill or template; a no-code automation; or a custom build. Pick the simplest that would work.
 - **Time today** (from 03, with the working) and **where the time would go** (from the time-back
@@ -68,16 +68,17 @@ For each candidate, fill in:
 - **Target it serves** (from 01).
 - **Score, 1 to 3 on each:** valuable (3 = moves a target in 01 and has a time figure or named use;
   2 = one of the two; 1 = neither);
-  reachable (the information and systems exist and the team can get to them; an owner wants it);
-  contained (could be in use in 4 to 8 weeks without changing how a whole function works); builds the
-  base (leaves something the next opportunity can use, such as cleaner data, a shared knowledge source
-  or a reusable step).
+  reachable (3 = the information and systems exist and the team can get to them, and an owner wants
+  it; 2 = one of the two; 1 = neither); contained (3 = one team could use it in 4 to 8 weeks; 2 = it
+  needs two teams or up to 12 weeks; 1 = bigger); builds the base (3 = leaves something the next
+  opportunity can use, such as cleaner data, a shared knowledge source or a reusable step; 2 = a
+  little; 1 = nothing).
 - **Confidence:** hypothesis (from conversation only) or validated (backed by examples, a traced task
   or a time study). Nothing is "ready to build" until Dual Logic has looked at the data and systems.
 
 - **Step:** Adopt, Redesign or Compete (from 03's tags; check them against the definitions).
 
-Rank by total score. Break ties by value, then validated before hypothesis, then reachable. Keep the
+Rank by total score. Break ties by value, then validated before hypothesis, then reachable, then the person's own ranking in 03. Keep the
 top five on the shortlist and list the rest. Sometimes an opportunity's step is ahead of its team (a
 Redesign item in a team where few people use AI yet). Then keep the tag, and make the missing gate
 (the condition the team must meet first) the opportunity's first step. A good shortlist usually mixes
@@ -196,7 +197,7 @@ Add speaker notes with the source file for each slide.
 on-brand .pptx from a JSON file, so the deck looks the same on every platform. Write the JSON (brand
 from the profile, then one entry per slide using the layouts it lists: title, figures, points, table,
 steps, shortlist), save it as deck.json, and run `python3 build_deck.py deck.json deck.pptx`. Use the
-"steps" layout for slide 5 and "shortlist" for slide 8. Don't restyle the result.
+"steps" layout for slide 5 (rows: team, step, progress, next step) and "shortlist" for slide 8. Don't restyle the result.
 
 Then give the person the deck on their platform:
 
@@ -243,7 +244,8 @@ What goes where. Write every label and line in plain words, the way the organiza
 - **support:** support teams with size, systems and any opportunity numbers (a board report goes here).
 - **retyped, offsystem, questioned:** from 02, one short line each.
 - **areas:** each team's step from step 2b, with progress written as "About 25% use AI regularly;
-  goal 70%" and its next step if one is missing.
+  goal 70%" and its next step in "next" (for a team that hasn't started, the missing piece, such as seats or a
+  data rule).
 - **opportunities:** the top five, with step, where, a short "why" (what it saves or improves) and
   confidence.
 

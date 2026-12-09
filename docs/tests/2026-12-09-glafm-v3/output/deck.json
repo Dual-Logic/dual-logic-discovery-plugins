@@ -1,0 +1,76 @@
+{
+  "brand": {"primary": "#0E5E6F", "headingFont": "Georgia"},
+  "org": "Great Lakes Association of Facility Managers",
+  "date": "9 December 2026",
+  "slides": [
+    {"layout": "title", "title": "AI discovery summary", "subtitle": "Where staff time goes, where AI already works, and five places to start", "notes": "Sources: 00-organization-profile, 01 to 04, 05-discovery-summary."},
+    {"layout": "figures", "title": "Member retention comes first: from 81% to 86% this year",
+     "figures": [{"value": "86%", "label": "member retention, from 81% (Director of Member Services)"}, {"value": "+15%", "label": "non-dues revenue: education and sponsorship"}, {"value": "< 1 week", "label": "certification turnaround, from about 3 weeks"}],
+     "points": ["Retention is first because dues are about 45% of revenue and it has been stuck at 80-82% for four years", "Pilots in one or two teams in Q1; nothing that touches the AMS before the May go-live", "The 81% starting figure is questioned: the AMS and finance count lapses differently"],
+     "notes": "Source: 01-direction (targets, why #1, appetite); 02-operating-model (retention figure not trusted)."},
+    {"layout": "table", "title": "The most staff time sits with member services and certification, where AI use is low",
+     "columns": ["Stage", "Volume", "Who does the work", "Regular AI use", "Where the time goes"],
+     "rows": [
+       ["1 Attract", "about 3,000 leads a year", "Marketing and comms (4), chapters", "about 75%", "not covered"],
+       ["2 Join", "about 900 new members a year", "Member services (9)", "about 25%", "corporate invoice checks, not shared"],
+       ["3 Onboard", "follows Join", "Member services (9)", "about 25%", "not covered"],
+       ["4 Engage", "about 25,000 enrollments a year", "Education (7), events (6), chapters (4)", "about 45% (education)", "CE credit emails: 76 to 303 hrs a month"],
+       ["5 Renew", "about 5,500 renewals a year", "Member services (9), finance (3)", "about 25%", "renewal calls: 87 hrs a month, Oct to Jan"],
+       ["6 Certify", "about 900 applications a year", "Certification (5)", "none yet", "review: 94 hrs a month in Mar to Apr"]
+     ],
+     "widths": [2, 3, 3.4, 2, 4],
+     "notes": "Source: 02-operating-model (stages, teams, volumes); 03-work-and-time (time); 04-people-and-ai (AI use, self-reported rough guesses). The full one-page picture is operating-model.html."},
+    {"layout": "table", "title": "Member email and spring certification review take the most staff time",
+     "columns": ["Work", "How often", "Time per month", "What breaks"],
+     "rows": [
+       ["Member emails (4 people)", "about 600 a week", "about 130 to 260 hours", "Lapsed member follow-up gets skipped"],
+       ["of which CE credit questions", "about 210 a week", "about 76 to 303 hours", "The weekly Cvent import fails"],
+       ["Certification eligibility review", "about 900 a year", "94 hours Mar to Apr; 49 other months", "1 in 5 missing items adds a week"],
+       ["Retyping applications into Access", "every application", "21 hours Mar to Apr; 11 other months", "Same data typed twice"],
+       ["Renewal reminder calls (2 people)", "weekly, Oct to Jan", "about 87 hours, Oct to Jan", "Lapsed members nobody calls"],
+       ["Board report (CEO and COO)", "monthly", "about a day each", "Numbers pulled from spreadsheets"]
+     ],
+     "widths": [3.6, 2.4, 3.4, 3.6],
+     "notes": "Source: 03-work-and-time; board report from 01-direction. Member email: low end to typical; the 650-hour top estimate would take nearly all four people's hours, so it's not used. Hours are per item and are not added together."},
+    {"layout": "steps", "title": "Marketing and exec are near the Adopt goal; certification and finance haven't started",
+     "rows": [
+       ["Marketing and comms", "Adopt", "About 75%; goal 70%. Next: confirm over 3 months"],
+       ["Exec and admin", "Adopt", "About 60%; goal 70%. Next: a rule for board material"],
+       ["IT", "Adopt", "About 50%; goal 70%. Next: pull the usage report"],
+       ["Education", "Adopt", "About 45%; goal 70%. Next: share the course project"],
+       ["Member services", "Adopt", "About 25%; goal 70%. Next: seats and a rule on member names"],
+       ["Events", "Adopt", "About 15%; goal 50%. Next: one shared use"],
+       ["Certification", "Adopt", "None yet; goal 70%. Next: seats and a rule for applications"],
+       ["Finance", "Adopt", "None yet; goal 70%. Next: seats and a first use"],
+       ["Chapters and advocacy, HR", "Adopt", "Not known yet. Next: ask the teams"]
+     ],
+     "notes": "Source: 04-people-and-ai (shares, self-reported rough guesses; no usage report yet); 02-operating-model (events about half their time on-site, so the 50% goal). No team has a rebuilt process yet, so all are at Adopt. A direction, not a grade."},
+    {"layout": "points", "title": "AI is already working in education and marketing every week",
+     "points": ["Education manager: a Claude project that drafts course descriptions, used weekly by 3 people", "Marketing coordinator: a prompt that turns each webinar into a blog post, about 2 a month", "Member services lead: saved reply templates, used only by her so far", "Champions to build on: the education manager, the marketing coordinator, the member services lead", "Most common everyday use: rewriting emails shorter and friendlier"],
+     "notes": "Source: 04-people-and-ai (AI in practice, champions)."},
+    {"layout": "points", "title": "Clear data rules, seats and the May AMS go-live decide what can start",
+     "points": ["The rule on member names in CE questions isn't written down yet", "Board material stays out of AI tools, but a board memo was drafted in Claude", "About 20 Claude seats, mostly managers; personal ChatGPT fills the gaps", "Nothing touches the AMS before May; read-only exports are fine (to confirm with IT)", "The Cvent import fails and retention figures disagree between AMS and finance", "Spring has no room for change; January and February have some"],
+     "notes": "Source: 04-people-and-ai (guardrails, gaps, capacity); 02-operating-model (systems, untrusted figures); 01-direction (AMS limit); COO answers in conversation 5."},
+    {"layout": "shortlist", "title": "Start with CE credit replies, a certification pre-check and the course project",
+     "items": [
+       {"n": 1, "name": "Draft replies to CE credit and member emails; staff approve (top 3)", "step": "Adopt", "detail": "Member services · retention · score 11 · hypothesis"},
+       {"n": 3, "name": "Share the course-description project with all of education (top 3)", "step": "Adopt", "detail": "Education · non-dues revenue · score 10 · validated"},
+       {"n": 5, "name": "Sponsor follow-up drafts", "step": "Adopt", "detail": "Conference · non-dues revenue · score 8 · hypothesis"},
+       {"n": 2, "name": "Pre-check certification applications against the handbook (top 3)", "step": "Redesign", "detail": "Certify · turnaround · score 10 · validated · first: seats and an owner"},
+       {"n": 4, "name": "List of members at risk of lapsing", "step": "Redesign", "detail": "Renew · retention · score 8 · hypothesis · after the May AMS go-live"}
+     ],
+     "notes": "Source: 05-discovery-summary (scores: valuable, reachable, contained, builds the base, 1 to 3 each); 03-work-and-time hand-off list. Grouped by step: Adopt, then Redesign. Nothing is ready to build until Dual Logic has looked at the data and systems."},
+    {"layout": "table", "title": "Time back goes to calls with at-risk members and certification outreach",
+     "columns": ["Opportunity", "Time today", "Where the time would go", "How we'd see it"],
+     "rows": [
+       ["1 CE credit reply drafts", "about 76 to 303 hours a month", "Calls to at-risk members; orientation calls", "Retention rate"],
+       ["2 Certification pre-check", "94 hours Mar to Apr; 49 other months", "Outreach to handbook downloaders", "Application numbers; no spring weekends"],
+       ["3 Course-description project", "not measured", "to confirm with education", "to confirm"]
+     ],
+     "widths": [3, 3.2, 4, 3],
+     "notes": "Source: 03-work-and-time (time back, time); 01-direction (six-month test). Each line stands alone: hours are not added together or turned into money."},
+    {"layout": "points", "title": "Next: settle the data rule and open figures before the January 22 session",
+     "points": ["Write down the rule on member names; confirm the read-only AMS line with IT", "Confirm the retention count behind 81% and who has Claude seats", "Add the five leader interview briefs; we'll rebuild the shortlist with them", "Leaving alone: the AMS upgrade, LMS renewal, new website and Claude Team rollout", "Bring this deck, the summary and the one-page visual to the session with Dual Logic"],
+     "notes": "Source: 05-discovery-summary (open questions); 01-direction (already in motion); 00-organization-profile (January 22 session, March 12 board)."}
+  ]
+}

@@ -3,9 +3,9 @@ name: discovery-work
 description: >-
   Conversation 3 of Dual Logic's Discovery Overview. A guided conversation of up to 30 minutes about where time
   goes in two priority areas: recurring work and what it costs, stuck work, hidden work
-  (work checked twice, spreadsheets kept to fill gaps, exceptions, work nobody owns), one real task
+  (work checked twice, spreadsheets kept to fill gaps, unusual cases), one real task
   traced step by step, what the team would do with time back, and a ranked hand-off list. Ends with
-  03-work-and-time.md, including workflow cards. Use when someone says "start conversation 3" or
+  03-work-and-time.md, including one workflow card. Use when someone says "start conversation 3" or
   "start Work and time".
 ---
 
@@ -26,7 +26,8 @@ nothing on it goes on the hand-off list.
 
 ## Time budget
 
-Up to 30 minutes: about 20 questions, including follow-ups. Start the hand-off list (D) by minute 18.
+Up to 30 minutes: about 17 questions, including follow-ups. Start the hand-off list (D) by minute 18;
+if that means skipping the second team's hidden-work question, skip it and write "not covered".
 
 ## Scope
 
@@ -53,9 +54,10 @@ Up to 30 minutes: about 20 questions, including follow-ups. Start the hand-off l
   you reach the budget, tell the person in one line. Then ask only the questions you still need, and
   write "not covered" for the rest. Go past 30 minutes only if the person asks to continue. The check
   before you write never brings back a question you skipped; it stays "not covered".
+  If the person adds the answer themselves (for example at the draft), use it.
 - **Start short.** In two or three sentences, say what this conversation covers. Say that it takes
   up to 30 minutes and that the person can skip any question. Name Dual Logic's three steps once:
-  Adopt (people use AI in the work they do today), Redesign (we rebuild a process around AI) and
+  Adopt (people use AI in the work they do today), Redesign (you rebuild a process so AI does core work in it) and
   Compete (AI changes what you offer or how you win). Then ask the first question.
 - **One question per message.** Then stop and wait. If a step asks two things about the same item
   ("why it matters, and who owns it"), ask both in one short question. Never ask more than two things.
@@ -66,8 +68,8 @@ Up to 30 minutes: about 20 questions, including follow-ups. Start the hand-off l
 - **Ask for specifics.** If an answer is general, ask for one real example, a number, how often, how
   long, or how many people. Ask two follow-up questions at most. Then write what you have and move on.
 - **Stay neutral.** Don't show approval or surprise, and don't suggest a right answer. Don't rate or
-  score the organization. If the person asks for a rating, say that the summary shows each team's
-  next step on Adopt, Redesign and Compete. It is a direction, not a grade.
+  score the organization. If the person asks for a rating, say that the summary at the end shows where
+  each team stands on Adopt, Redesign and Compete. It is a direction, not a grade.
 - **Numbers are optional.** If the person would rather not give a number, write "not shared". Don't
   ask again.
 - **Keep some things out.** Don't record names of members, customers, clients or other people outside
@@ -109,12 +111,12 @@ traced task. The hand-off list is never dropped.
 
 1. *"What do managers check again, correct or redo? Or which spreadsheets and trackers does the team
    keep because a system doesn't do what they need?"*
-2. *(if time)* *"Which cases come up often but don't follow the usual pattern? The usual case may be
-   most of the volume, and the unusual ones can still take most of the time."*
+2. *(if time)* *"Which cases come up often but don't follow the usual pattern? The usual cases are
+   most of the work, but the odd ones can take most of the time."*
 
 ### D. Time back and the hand-off list (2 questions; start by minute 18)
 
-1. *"Say you could hand three to five pieces of work to an AI assistant or a purpose-built tool next
+1. *"Say you could hand three to five pieces of work to an AI assistant or a tool built for that job next
    month. Which would you pick, and which matters most?"* For each item, record: area, who does it now
    (role), how often, and the systems or data it needs. Also record the ranking, with why #1 is first.
    If an item is already in motion (from 01), say so and ask for another. If an item conflicts with
@@ -136,9 +138,9 @@ it waits. If you're past about 22 minutes, ask for all the steps in one answer i
 into one of four kinds and show the person the list:
 
 - **Rule:** fixed inputs, predictable output. Best done by ordinary software or automation.
-- **Documents:** reading, sorting or pulling information from emails, PDFs, forms or notes. Often a
+- **Documents:** reading, writing, sorting or pulling information from emails, PDFs, forms or notes. Often a
   good fit for AI, with a person checking.
-- **Judgment within limits:** someone weighs several factors, and you can define what a good answer
+- **Weighing options:** someone weighs several factors, and you can define what a good answer
   looks like. AI or models can recommend; a person approves.
 - **Human call:** relationships, high stakes or unclear cases. AI prepares information; a person
   decides.
@@ -185,7 +187,7 @@ Date: · Completed by: [role] · Areas covered:
 - Trigger · how often · volume:
 - Time today (how often × how long × people):
 - Steps:
-  | # | Step | Who | System | Kind of work (rule / documents / judgment within limits / human call) |
+  | # | Step | Who | System | Kind of work (rule / documents / weighing options / human call) |
   |---|---|---|---|---|
 - Common exceptions:
 - Who checks the output, and why:

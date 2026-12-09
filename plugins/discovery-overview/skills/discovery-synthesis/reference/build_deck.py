@@ -17,7 +17,7 @@ Needs python-pptx (installed in Claude, ChatGPT and Copilot code tools). The JSO
     {"layout": "table", "title": "...", "columns": ["Team", "Step", "Progress"],
      "rows": [["Member services", "Adopt", "About 25%; goal 70%"]], "notes": "..."},
     {"layout": "steps", "title": "...", "rows": [["Member services", "Adopt", "About 25%; goal 70%"]],
-     "notes": "..."},                         # rows: team, step, progress; draws the step marker
+     "notes": "..."},                         # rows: team, step, progress[, next step]
     {"layout": "shortlist", "title": "...", "items": [{"n": 1, "name": "...", "step": "Adopt",
      "detail": "..."}], "notes": "..."},
     {"layout": "image", "title": "...", "image": "operating-model.png", "notes": "..."}
@@ -32,6 +32,8 @@ from pathlib import Path
 from pptx import Presentation
 from pptx.dml.color import RGBColor
 from pptx.enum.text import PP_ALIGN
+from lxml import etree
+from pptx.oxml.ns import qn
 from pptx.util import Emu, Inches, Pt
 
 W, H = Inches(13.333), Inches(7.5)
@@ -98,7 +100,7 @@ class Deck:
             r = p.add_run()
             r.text = str(label)
             r.font.size, r.font.bold, r.font.name = Pt(12), True, self.body
-            r.font.color.rgb = RGBColor(255, 255, 255)
+            r.font.color.rgb = self.ink if color == self.steps["Adopt"] else RGBColor(255, 255, 255)
 
     def new(self, title, notes=""):
         self.n += 1
@@ -157,17 +159,25 @@ class Deck:
                 if r > 0 and step_col is not None and c == step_col and val in self.steps:
                     run.font.color.rgb = self.steps[val] if val != "Adopt" else mix(self.primary, .6)
                     run.font.bold = True
-        # a rule under the header, and a light rule under each row (placed after layout settles)
-        self.line(slide, M, y + row_h, W - 2 * M, self.ink, 1)
-        for r in range(1, n_r):
+        # Cell borders: a dark rule under the header row, a light rule under every other row, nothing
+        # else. In tcPr the border elements (lnL, lnR, lnT, lnB) must come before the fill, or
+        # PowerPoint ignores them, so they are inserted at the start.
+        for r in range(n_r):
             for c in range(n_c):
-                tc = tbl.cell(r, c)._tc
-                tcPr = tc.get_or_add_tcPr()
-                from pptx.oxml.ns import qn
-                from lxml import etree
-                ln = etree.SubElement(tcPr, qn("a:lnB"), w="9525")
-                sf = etree.SubElement(ln, qn("a:solidFill"))
-                etree.SubElement(sf, qn("a:srgbClr"), val="D9DEE4")
+                tcPr = tbl.cell(r, c)._tc.get_or_add_tcPr()
+                for tag in ("a:lnL", "a:lnR", "a:lnT", "a:lnB"):
+                    for old in tcPr.findall(qn(tag)):
+                        tcPr.remove(old)
+                bottom = ("1F2933", "12700") if r == 0 else ("D9DEE4", "9525")
+                borders = [("a:lnL", None), ("a:lnR", None), ("a:lnT", None), ("a:lnB", bottom)]
+                for i, (tag, spec) in enumerate(borders):
+                    ln = etree.Element(qn(tag), w=spec[1] if spec else "0")
+                    if spec:
+                        sf = etree.SubElement(ln, qn("a:solidFill"))
+                        etree.SubElement(sf, qn("a:srgbClr"), val=spec[0])
+                    else:
+                        etree.SubElement(ln, qn("a:noFill"))
+                    tcPr.insert(i, ln)
 
     # layouts
     def title(self, s):
@@ -197,8 +207,9 @@ class Deck:
             w = (W - 2 * M) / len(figs)
             for i, f in enumerate(figs):
                 x = M + int(w * i)
-                self.text(sl, x, Inches(2.1), int(w) - Inches(0.3), Inches(0.9), f["value"], 40, False, self.primary, self.head)
-                self.text(sl, x, Inches(3.05), int(w) - Inches(0.3), Inches(0.9), f["label"], 15, color=self.ink)
+                size = 40 if len(f["value"]) <= 7 else 30
+                self.text(sl, x, Inches(2.1), int(w) - Inches(0.3), Inches(0.9), f["value"], size, False, self.primary, self.head)
+                self.text(sl, x, Inches(3.1), int(w) - Inches(0.3), Inches(0.9), f["label"], 15, color=self.ink)
                 if i:
                     ln = sl.shapes.add_connector(1, x - Inches(0.15), Inches(2.15), x - Inches(0.15), Inches(3.7))
                     ln.line.color.rgb, ln.line.width = self.rule, Pt(1)
@@ -219,7 +230,11 @@ class Deck:
             self.dot(sl, x, Inches(1.95), Inches(0.18), self.steps[k])
             self.text(sl, x + Inches(0.28), Inches(1.9), Inches(4.2), Inches(0.3), label, 13, color=self.muted)
             x += Inches(4.1) if k != "Adopt" else Inches(4.6)
-        self.table(sl, ["Team", "Step", "Progress"], s["rows"], y=Inches(2.45), widths=[3, 2, 7], step_col=1)
+        rows = s["rows"]
+        if rows and len(rows[0]) >= 4:  # team, step, progress, next step
+            self.table(sl, ["Team", "Step", "Progress", "Next step"], rows, y=Inches(2.45), widths=[3, 2, 4, 4], step_col=1)
+        else:
+            self.table(sl, ["Team", "Step", "Progress"], rows, y=Inches(2.45), widths=[3, 2, 7], step_col=1)
 
     def shortlist(self, s):
         sl = self.new(s["title"], s.get("notes", ""))

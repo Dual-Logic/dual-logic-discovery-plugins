@@ -57,7 +57,8 @@ Up to 10 minutes, and never more than 30: about 11 questions.
 
 Ask which AI tool they'll use for the discovery: Claude, ChatGPT, Gemini, Microsoft 365 Copilot, or
 another. If it's a company or team plan, ask whether they can upload files and create projects or notebooks
-(admins sometimes turn these off).
+(admins sometimes turn these off). On a Claude Team or Enterprise plan, also ask whether they can add
+skills (Customize › Skills); if they aren't sure, plan for both routes.
 
 Note what that means, from the platform guide:
 
@@ -79,18 +80,20 @@ before they share anything beyond public information. Record the answer.
 ## Step 2: The organization (about 5 questions, one at a time)
 
 1. Organization name, and what it does in one or two sentences.
-2. Type and size: company, nonprofit, association or public body; roughly how many people; roughly
+2. Type and size: company, nonprofit, association or government agency; roughly how many people; roughly
    how many locations or markets.
 3. The person's role, and whether they're completing the discovery alone or sharing conversations
    with colleagues (and which roles).
 4. Why now: what made them start this, and what they want from it (for example, "a short list of AI
    opportunities to start in Q1").
-5. What this feeds and when: a working session or follow-up call with Dual Logic, a leadership
-   meeting, a date.
-6. Brand, so the final summary looks like it came from them: *"We can use your own brand on the
-   summary deck and the one-page picture. What is your main brand color? A hex code like #0E5E6F is
-   ideal, if you have it. Which fonts do you use? Please also add your logo file to the project."* If they
-   don't know, record "not known"; the summary then uses neutral colors. Never guess a color.
+5. *"What will you use the results for, and by when?"* For example, a working session or follow-up
+   call with Dual Logic, a leadership meeting, a board date.
+6. Brand, so the final summary looks like it came from them. Ask in one message: *"We can put the
+   summary deck and the one-page picture in your own brand. What is your main brand color? If you
+   know its color code (it looks like #1A2B3C), that's best, but a description is fine too. And which
+   fonts do you use?"* Then tell them to add their logo file once the project exists (it's on the
+   checklist). If they don't know, record "not known"; the summary then uses neutral colors. Never
+   guess a color.
 
 If they mention that their leaders are also doing Dual Logic's leader interview, note it. They can add
 those briefs to the project, and the summary will use them.

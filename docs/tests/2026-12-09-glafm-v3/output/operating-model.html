@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Operating model</title>
+<!--
+  Discovery Overview: operating model page (template v3)
+  How to use: replace only the JSON object in the script block with id "data" below. Do not change the
+  rest of the file. Use "" or [] when you don't know a value; empty parts do not show. Never invent a
+  figure: write "to confirm". Write any less-than sign as \u003c inside the JSON.
+  step: "Adopt", "Redesign" or "Compete". evidence: "measured", "self-reported" or "observed"
+  (only "measured" and "observed" show; the footer says the rest is self-reported).
+  time: short items, under 8 words for "what", hours as a figure ("about 90 hours a month, March to April").
+  brand: the organization's own colors, fonts and logo. Leave them empty to use the neutral defaults.
+  fontUrl (optional): a web font stylesheet, such as a Google Fonts link for the brand font. If it
+  can't load, the page falls back to standard fonts.
+-->
+<script id="data" type="application/json">
+{
+ "brand": {
+  "primary": "#0E5E6F",
+  "ink": "",
+  "headingFont": "Georgia",
+  "bodyFont": "",
+  "fontUrl": "",
+  "logo": ""
+ },
+ "org": "Great Lakes Association of Facility Managers",
+ "title": "CE credit questions and spring certification review take the most staff time, and both are where to start",
+ "date": "9 December 2026",
+ "sources": "Organization profile and discovery conversations 1 to 4",
+ "figures": [
+  {
+   "value": "55",
+   "label": "staff",
+   "note": "Chicago office and remote staff",
+   "evidence": "self-reported"
+  },
+  {
+   "value": "7,000",
+   "label": "members",
+   "note": "about 6,200 individual; 300 corporate organizations",
+   "evidence": "self-reported"
+  },
+  {
+   "value": "600",
+   "label": "member emails a week",
+   "note": "about 35% are CE credit questions",
+   "evidence": "self-reported"
+  },
+  {
+   "value": "900",
+   "label": "certification applications a year",
+   "note": "about 250 in March and April",
+   "evidence": "self-reported"
+  },
+  {
+   "value": "20",
+   "label": "Claude seats",
+   "note": "Copilot Chat for all staff",
+   "evidence": "self-reported"
+  },
+  {
+   "value": "45%",
+   "label": "of income from dues",
+   "note": "conference 30%, certification 15%, education 10%",
+   "evidence": "self-reported"
+  }
+ ],
+ "targets": [
+  {
+   "name": "Member retention",
+   "from": "81%",
+   "to": "86%",
+   "owner": "Director of Member Services"
+  },
+  {
+   "name": "Non-dues revenue",
+   "from": "today",
+   "to": "up about 15%",
+   "owner": "Directors of Education and Events"
+  },
+  {
+   "name": "Certification turnaround",
+   "from": "about 3 weeks",
+   "to": "under 1 week",
+   "owner": "Certification Manager"
+  }
+ ],
+ "serve": [
+  {
+   "group": "Individual members",
+   "size": "about 6,200",
+   "gets": "credential path, education, conference, chapters"
+  },
+  {
+   "group": "Corporate members",
+   "size": "about 300 organizations",
+   "gets": "membership for their staff"
+  },
+  {
+   "group": "Certification candidates",
+   "size": "about 900 a year",
+   "gets": "the CFMx credential"
+  },
+  {
+   "group": "Sponsors and exhibitors",
+   "size": "about 120",
+   "gets": "visibility with about 1,800 attendees"
+  },
+  {
+   "group": "Chapters",
+   "size": "14 volunteer boards",
+   "gets": "staff support, budget, event help"
+  }
+ ],
+ "stages": [
+  {
+   "name": "Attract",
+   "volume": "about 3,000 leads a year",
+   "teams": "Marketing and comms (4), chapters",
+   "systems": "HubSpot, website",
+   "aiUse": {
+    "share": 75,
+    "label": "about 3 in 4",
+    "evidence": "self-reported"
+   },
+   "time": [],
+   "notes": [],
+   "opps": []
+  },
+  {
+   "name": "Join",
+   "volume": "about 900 new members a year",
+   "teams": "Member services (9)",
+   "systems": "Online form, AMS",
+   "aiUse": {
+    "share": 25,
+    "label": "about 1 in 4",
+    "evidence": "self-reported"
+   },
+   "time": [],
+   "notes": [
+    "Corporate seat counts often wrong"
+   ],
+   "opps": []
+  },
+  {
+   "name": "Onboard",
+   "volume": "follows Join",
+   "teams": "Member services (9)",
+   "systems": "HubSpot welcome emails, calls",
+   "aiUse": {
+    "share": 25,
+    "label": "about 1 in 4",
+    "evidence": "self-reported"
+   },
+   "time": [],
+   "notes": [],
+   "opps": []
+  },
+  {
+   "name": "Engage",
+   "volume": "about 25,000 course enrollments a year",
+   "teams": "Education (7), events (6), chapters (4)",
+   "systems": "LMS, Zoom, AMS",
+   "aiUse": {
+    "share": 45,
+    "label": "about 45% (education)",
+    "evidence": "self-reported"
+   },
+   "time": [
+    {
+     "what": "CE credit emails (member services)",
+     "hours": "76 to 303 hours a month"
+    }
+   ],
+   "notes": [
+    "Cvent attendance import often fails"
+   ],
+   "opps": [
+    1,
+    3
+   ]
+  },
+  {
+   "name": "Renew",
+   "volume": "about 5,500 renewals a year",
+   "teams": "Member services (9), finance (3)",
+   "systems": "AMS invoices, HubSpot, calls",
+   "aiUse": {
+    "share": 25,
+    "label": "about 1 in 4",
+    "evidence": "self-reported"
+   },
+   "time": [
+    {
+     "what": "Renewal reminder calls",
+     "hours": "87 hours a month, Oct to Jan"
+    }
+   ],
+   "notes": [
+    "Lapsed member follow-up rarely happens"
+   ],
+   "opps": [
+    4
+   ]
+  },
+  {
+   "name": "Certify",
+   "volume": "about 900 applications a year",
+   "teams": "Certification (5)",
+   "systems": "Access, email, shared drive, exam portal",
+   "aiUse": {
+    "share": 0,
+    "label": "none yet",
+    "evidence": "self-reported"
+   },
+   "time": [
+    {
+     "what": "Eligibility review",
+     "hours": "94 hours a month, Mar to Apr; 49 other months"
+    },
+    {
+     "what": "Retyping into Access",
+     "hours": "21 hours a month, Mar to Apr; 11 other months"
+    }
+   ],
+   "notes": [
+    "About 1 in 5 missing items"
+   ],
+   "opps": [
+    2
+   ]
+  }
+ ],
+ "alongside": [
+  {
+   "name": "Annual conference",
+   "volume": "about 1,800 attendees, 120 sponsors",
+   "teams": "Events (6)",
+   "systems": "Cvent, sponsor spreadsheet",
+   "aiUse": {
+    "share": 15,
+    "label": "about 15%",
+    "evidence": "self-reported"
+   },
+   "time": [
+    {
+     "what": "Sponsor follow-up",
+     "hours": "not measured"
+    }
+   ],
+   "notes": [],
+   "opps": [
+    5
+   ]
+  }
+ ],
+ "support": [
+  {
+   "name": "Finance",
+   "teams": "3",
+   "systems": "QuickBooks, AMS",
+   "opps": []
+  },
+  {
+   "name": "IT",
+   "teams": "2",
+   "systems": "Microsoft 365, AMS admin",
+   "opps": []
+  },
+  {
+   "name": "Communications",
+   "teams": "4",
+   "systems": "HubSpot, website CMS",
+   "opps": []
+  },
+  {
+   "name": "HR",
+   "teams": "1",
+   "systems": "payroll outsourced",
+   "opps": []
+  },
+  {
+   "name": "Exec and admin",
+   "teams": "5",
+   "systems": "board report from spreadsheets",
+   "opps": []
+  }
+ ],
+ "retyped": [
+  "Certification applications from PDF into Access: about 10 minutes each",
+  "Cvent attendance into the AMS by weekly import, which often fails",
+  "Chapter rosters checked against the AMS by hand each quarter"
+ ],
+ "offsystem": [
+  "Sponsor tracker spreadsheet, kept by one person",
+  "Chapter rosters in each chapter's Google Sheets",
+  "Certification reviewer notes in email",
+  "CE credit approvals in a shared drive"
+ ],
+ "questioned": [
+  "Retention: the AMS and finance count lapses differently",
+  "CE credit totals: the import fails",
+  "Corporate seat counts on AMS invoices"
+ ],
+ "areas": [
+  {
+   "area": "Marketing and comms",
+   "step": "Adopt",
+   "progress": "About 75% use AI regularly; goal 70%",
+   "evidence": "self-reported"
+  },
+  {
+   "area": "Exec and admin",
+   "step": "Adopt",
+   "progress": "About 60%; goal 70%. Next: a rule for board material",
+   "evidence": "self-reported"
+  },
+  {
+   "area": "IT",
+   "step": "Adopt",
+   "progress": "About 50%; goal 70%",
+   "evidence": "self-reported"
+  },
+  {
+   "area": "Education",
+   "step": "Adopt",
+   "progress": "About 45%; goal 70%",
+   "evidence": "self-reported"
+  },
+  {
+   "area": "Member services",
+   "step": "Adopt",
+   "progress": "About 25%; goal 70%. Next: seats and a rule on member names",
+   "evidence": "self-reported"
+  },
+  {
+   "area": "Events",
+   "step": "Adopt",
+   "progress": "About 15%; goal 50%",
+   "evidence": "self-reported"
+  },
+  {
+   "area": "Certification",
+   "step": "Adopt",
+   "progress": "None yet; goal 70%. Next: seats and a rule for application documents",
+   "evidence": "self-reported"
+  },
+  {
+   "area": "Finance",
+   "step": "Adopt",
+   "progress": "None yet; goal 70%. Next: seats and a first use",
+   "evidence": "self-reported"
+  },
+  {
+   "area": "Chapters and advocacy, HR",
+   "step": "Adopt",
+   "progress": "Not known yet",
+   "evidence": ""
+  }
+ ],
+ "opportunities": [
+  {
+   "n": 1,
+   "name": "Draft replies to CE credit and member emails; staff approve",
+   "step": "Adopt",
+   "where": "Member services",
+   "why": "Frees time to call at-risk members",
+   "confidence": "hypothesis"
+  },
+  {
+   "n": 2,
+   "name": "Pre-check certification applications against the handbook",
+   "step": "Redesign",
+   "where": "Certify",
+   "why": "Cuts review time in the spring rush",
+   "confidence": "validated"
+  },
+  {
+   "n": 3,
+   "name": "Share the course-description project with all of education",
+   "step": "Adopt",
+   "where": "Education",
+   "why": "Spreads a tool already in weekly use",
+   "confidence": "validated"
+  },
+  {
+   "n": 4,
+   "name": "List of members at risk of lapsing",
+   "step": "Redesign",
+   "where": "Renew",
+   "why": "Points calls at the right members; after May",
+   "confidence": "hypothesis"
+  },
+  {
+   "n": 5,
+   "name": "Sponsor follow-up drafts",
+   "step": "Adopt",
+   "where": "Conference",
+   "why": "Earlier sponsor renewals",
+   "confidence": "hypothesis"
+  }
+ ]
+}
+</script>
+<style>
+  :root{
+    --primary:#2B4C7E; --ink:#1F2933; --muted:#616E7C; --rule:#D9DEE4; --soft:#F4F6F8;
+    --head:Georgia,"Times New Roman",serif; --body:"Segoe UI",-apple-system,Helvetica,Arial,sans-serif;
+    --adopt:color-mix(in srgb,var(--primary) 38%,white);
+    --redesign:color-mix(in srgb,var(--primary) 70%,white);
+    --compete:var(--primary);
+    --time:color-mix(in srgb,var(--primary) 85%,black);
+  }
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{margin:0;color:var(--ink);font:15px/1.5 var(--body);-webkit-font-smoothing:antialiased}
+  .page{max-width:1240px;margin:0 auto;padding:40px 48px 32px}
+  header{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:start;padding-bottom:18px;border-bottom:2px solid var(--primary)}
+  .org{font-size:13px;letter-spacing:.04em;color:var(--muted)}
+  h1{font-family:var(--head);font-weight:600;font-size:28px;line-height:1.25;margin:6px 0 0;max-width:900px}
+  header img{display:block;height:40px;width:auto;max-width:220px;object-fit:contain}
+  .meta{font-size:13px;color:var(--muted);margin-top:8px}
+  .figures{display:flex;flex-wrap:wrap;margin:22px 0 6px}
+  .fig{flex:1 1 150px;padding:4px 20px 4px 0;margin-right:20px;border-right:1px solid var(--rule)}
+  .fig:last-child{border-right:0}
+  .fig .v{font-family:var(--head);font-size:28px;line-height:1.1;color:var(--primary)}
+  .fig .l{font-size:14px}
+  .fig .n{font-size:12.5px;color:var(--muted)}
+  .targets{font-size:14.5px;margin:14px 0 0;color:var(--ink);display:flex;flex-wrap:wrap;gap:4px 0}
+  .targets b{font-weight:600}
+  .targets span{white-space:nowrap;margin-right:22px}
+  .targets .k{color:var(--muted);margin-right:10px}
+  h2{font-family:var(--head);font-weight:600;font-size:19px;margin:34px 0 4px}
+  .lede{font-size:13.5px;color:var(--muted);margin:0 0 14px}
+  .serve{display:flex;flex-wrap:wrap;gap:6px 26px;font-size:14.5px}
+  .serve div b{font-weight:600}
+  .serve div span{color:var(--muted)}
+  .strip{display:flex;margin:6px 0 0}
+  .strip div{flex:1;position:relative;background:var(--soft);padding:9px 10px 9px 22px;font-size:13.5px;font-weight:600;color:var(--ink);clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%,12px 50%)}
+  .strip div:first-child{clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%);padding-left:12px}
+  .strip div i{font-style:normal;color:var(--muted);font-weight:400;margin-right:6px}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  table.flow{table-layout:fixed}
+  td{overflow-wrap:break-word}
+  th{font-size:12px;font-weight:600;color:var(--muted);text-align:left;padding:10px 10px 6px;border-bottom:1px solid var(--ink)}
+  td{padding:10px;border-bottom:1px solid var(--rule);vertical-align:top}
+  td.stage{font-weight:600}
+  td.stage i{font-style:normal;color:var(--muted);font-weight:400;margin-right:6px}
+  tr.group td{padding:14px 10px 4px;border-bottom:0;font-size:12px;color:var(--muted);font-weight:600}
+  .bar{display:flex;align-items:flex-start;gap:8px}
+  .bar u{flex:none;display:inline-block;width:44px;height:6px;margin-top:8px;background:var(--rule);text-decoration:none;position:relative}
+  .bar u s{position:absolute;left:0;top:0;bottom:0;background:var(--primary)}
+  .ev{color:var(--muted);font-size:12px}
+  .time{margin-bottom:4px}
+  .time b{color:var(--time);font-weight:600;white-space:nowrap}
+  .note{color:var(--muted)}
+  .num{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;font-size:12px;font-weight:700;color:#fff;margin:0 3px 3px 0}
+  .s-Adopt{background:var(--adopt)} .s-Redesign{background:var(--redesign)} .s-Compete{background:var(--compete)}
+  .num.s-Adopt{color:var(--ink)}
+  .support{font-size:14px;margin-top:12px;display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center}
+  .support b{font-weight:600;margin-right:4px}
+  .support .num{margin:0 0 0 6px;vertical-align:middle}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+  .steps{display:inline-flex;gap:3px;vertical-align:middle;margin-right:8px}
+  .steps i{width:18px;height:6px;background:var(--rule)}
+  .steps i.on{background:var(--primary)}
+  .opp{display:grid;grid-template-columns:30px 1fr;padding:10px 0;border-bottom:1px solid var(--rule);font-size:14.5px}
+  .opp b{font-weight:600}
+  .opp div div{font-size:13px;color:var(--muted)}
+  .three{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+  .three ul{margin:0;padding-left:18px;font-size:14px}
+  .three li{margin-bottom:4px}
+  h3{font-size:13.5px;font-weight:600;margin:0 0 6px}
+  footer{margin-top:34px;padding-top:12px;border-top:1px solid var(--rule);font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center}
+  footer .k{display:inline-flex;align-items:center;gap:6px}
+  footer .k i{width:12px;height:12px;border-radius:50%;display:inline-block}
+  @media (max-width:900px){.two,.three{grid-template-columns:1fr}.page{padding:24px}}
+  @media print{.page{padding:0}}
+</style>
+</head>
+<body>
+<div class="page" id="app"></div>
+<script>
+(function(){
+  const D = JSON.parse(document.getElementById('data').textContent);
+  const B = D.brand || {}, root = document.documentElement.style;
+  if (B.primary) root.setProperty('--primary', B.primary);
+  if (B.ink) root.setProperty('--ink', B.ink);
+  if (B.fontUrl) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = B.fontUrl; document.head.appendChild(l); }
+  if (B.headingFont) root.setProperty('--head', `"${B.headingFont}", Georgia, serif`);
+  if (B.bodyFont) root.setProperty('--body', `"${B.bodyFont}", "Segoe UI", Helvetica, Arial, sans-serif`);
+  const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const has = a => Array.isArray(a) && a.length;
+  const stepOf = {}; (D.opportunities||[]).forEach(o => stepOf[o.n] = o.step);
+  const nums = ns => (ns||[]).map(n => `<span class="num s-${esc(stepOf[n]||'Adopt')}" title="${esc(stepOf[n]||'')}">${esc(n)}</span>`).join('');
+  const lines = (a, c) => (a||[]).map(x => `<div class="${c||''}">${esc(x)}</div>`).join('');
+  const ev = e => (e && e !== 'self-reported') ? ` <span class="ev">(${esc(e)})</span>` : '';
+  const bar = u => (u && (u.label || u.share != null)) ? `<div class="bar"><u><s style="width:${Math.max(0,Math.min(100,+u.share||0))}%"></s></u>${esc(u.label)}</div>${(u.evidence && u.evidence!=='self-reported')?`<div class="ev">${esc(u.evidence)}</div>`:''}` : '';
+  const row = (s, i) => `<tr><td class="stage">${i!=null?`<i>${i+1}</i>`:''}${esc(s.name)}</td><td>${esc(s.volume)}</td><td>${esc(s.teams)}</td><td>${esc(s.systems)}</td><td>${bar(s.aiUse)}</td><td>${(s.time||[]).map(t=> typeof t === 'string' ? `<div class="time">${esc(t)}</div>` : `<div class="time">${esc(t.what)}: <b>${esc(t.hours)}</b></div>`).join('')}${lines(s.notes,'note')}</td><td>${nums(s.opps)}</td></tr>`;
+
+  let h = `<header><div><div class="org">${esc(D.org)}</div><h1>${esc(D.title)}</h1><div class="meta">${esc(D.date)} · Sources: ${esc(D.sources)}</div></div>${B.logo?`<img src="${esc(B.logo)}" alt="${esc(D.org)} logo">`:''}</header>`;
+  if (has(D.figures)) h += `<div class="figures">${D.figures.map(f=>`<div class="fig"><div class="v">${esc(f.value)}</div><div class="l">${esc(f.label)}${ev(f.evidence)}</div>${f.note?`<div class="n">${esc(f.note)}</div>`:''}</div>`).join('')}</div>`;
+  if (has(D.targets)) h += `<div class="targets"><span class="k">Targets for the year</span>${D.targets.map(t=>`<span><b>${esc(t.name)}</b> ${esc(t.from)} → ${esc(t.to)}${t.owner?` <span class="ev">(${esc(t.owner)})</span>`:''}</span>`).join('')}</div>`;
+  if (has(D.serve)) h += `<h2>Who we serve</h2><div class="serve">${D.serve.map(s=>`<div><b>${esc(s.group)}</b> ${esc(s.size)}${s.gets?` <span>· ${esc(s.gets)}</span>`:''}</div>`).join('')}</div>`;
+  if (has(D.stages)) {
+    h += `<h2>How the work flows</h2><p class="lede">The main path of the work, in order. The numbered circles show where each opportunity sits.</p>`;
+    h += `<div class="strip">${D.stages.map((s,i)=>`<div><i>${i+1}</i>${esc(s.name)}</div>`).join('')}</div>`;
+    h += `<table class="flow"><thead><tr><th style="width:13%">Stage</th><th style="width:11%">Volume</th><th style="width:14%">Who does the work</th><th style="width:13%">Systems</th><th style="width:15%">Regular AI use</th><th>Where the time goes</th><th style="width:9%">Opportunities</th></tr></thead><tbody>`;
+    D.stages.forEach((s,i)=> h += row(s,i));
+    if (has(D.alongside)) { h += `<tr class="group"><td colspan="7">Runs alongside the main path</td></tr>`; D.alongside.forEach(s=> h += row(s,null)); }
+    h += `</tbody></table>`;
+    if (has(D.support)) h += `<div class="support"><b>Support teams</b>${D.support.map(s=>`<span>${esc(s.name)}${s.teams?` (${esc(s.teams)})`:''}${s.systems?` · ${esc(s.systems)}`:''}${nums(s.opps)}</span>`).join('')}</div>`;
+  }
+  if (has(D.areas) || has(D.opportunities)) {
+    h += `<div class="two"><div>`;
+    if (has(D.areas)) {
+      const idx = {Adopt:1, Redesign:2, Compete:3};
+      h += `<h2>Where each team is on Adopt, Redesign, Compete</h2><p class="lede">A direction for each team, not a grade.</p><table><thead><tr><th>Team</th><th>Step</th><th>Progress</th></tr></thead><tbody>`;
+      D.areas.forEach(a=>{ const k = idx[a.step]||1; h += `<tr><td>${esc(a.area)}</td><td style="white-space:nowrap"><span class="steps">${[1,2,3].map(j=>`<i class="${j<=k?'on':''}"></i>`).join('')}</span>${esc(a.step)}</td><td>${esc(a.progress)}${ev(a.evidence)}${a.next?`<div class="ev">Next: ${esc(a.next)}</div>`:''}</td></tr>`; });
+      h += `</tbody></table>`;
+    }
+    h += `</div><div>`;
+    if (has(D.opportunities)) {
+      h += `<h2>Where to start</h2><p class="lede">The opportunities we recommend, in order.</p>`;
+      D.opportunities.forEach(o=> h += `<div class="opp"><span class="num s-${esc(o.step)}">${esc(o.n)}</span><div><b>${esc(o.name)}</b><div>${esc(o.step)} · ${esc(o.where)}${o.why?` · ${esc(o.why)}`:''}${o.confidence?` · ${esc(o.confidence)}`:''}</div></div></div>`);
+    }
+    h += `</div></div>`;
+  }
+  if (has(D.retyped) || has(D.offsystem) || has(D.questioned)) {
+    h += `<h2>What slows the work down</h2><div class="three">`;
+    h += `<div><h3>Typed in twice</h3><ul>${(D.retyped||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`;
+    h += `<div><h3>Kept outside our systems</h3><ul>${(D.offsystem||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`;
+    h += `<div><h3>Figures people question</h3><ul>${(D.questioned||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`;
+    h += `</div>`;
+  }
+  h += `<footer><span class="k"><i class="s-Adopt"></i>Adopt: people use AI in the work they do today</span><span class="k"><i class="s-Redesign"></i>Redesign: we rebuild a process around AI</span><span class="k"><i class="s-Compete"></i>Compete: AI changes what we offer</span><span>Figures are what people told us, unless marked measured or observed.</span><span>Prepared with Dual Logic</span></footer>`;
+  document.getElementById('app').innerHTML = h;
+  document.title = D.org + ': how we work';
+})();
+</script>
+</body>
+</html>

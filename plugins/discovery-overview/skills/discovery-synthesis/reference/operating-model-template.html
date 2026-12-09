@@ -8,15 +8,17 @@
   Discovery Overview: operating model page (template v3)
   How to use: replace only the JSON object in the script block with id "data" below. Do not change the
   rest of the file. Use "" or [] when you don't know a value; empty parts do not show. Never invent a
-  figure: write "to confirm". Write any "<" as "<" inside the JSON.
+  figure: write "to confirm". Write any less-than sign as \u003c inside the JSON.
   step: "Adopt", "Redesign" or "Compete". evidence: "measured", "self-reported" or "observed"
   (only "measured" and "observed" show; the footer says the rest is self-reported).
   time: short items, under 8 words for "what", hours as a figure ("about 90 hours a month, March to April").
   brand: the organization's own colors, fonts and logo. Leave them empty to use the neutral defaults.
+  fontUrl (optional): a web font stylesheet, such as a Google Fonts link for the brand font. If it
+  can't load, the page falls back to standard fonts.
 -->
 <script id="data" type="application/json">
 {
-  "brand": {"primary": "", "ink": "", "headingFont": "", "bodyFont": "", "logo": ""},
+  "brand": {"primary": "", "ink": "", "headingFont": "", "bodyFont": "", "fontUrl": "", "logo": ""},
   "org": "Example Organization",
   "title": "Example: member email and the spring certification review take the most staff time",
   "date": "1 January 2027",
@@ -52,7 +54,7 @@
   "offsystem": ["Sponsor tracker spreadsheet"],
   "questioned": ["Retention: the AMS and finance figures do not agree"],
   "areas": [
-    {"area": "Member services", "step": "Adopt", "progress": "About 25% use AI regularly; the goal is 70%", "evidence": "self-reported"}
+    {"area": "Member services", "step": "Adopt", "progress": "About 25% use AI regularly; the goal is 70%", "next": "Share the saved reply templates", "evidence": "self-reported"}
   ],
   "opportunities": [
     {"n": 1, "name": "Check certification documents before review", "step": "Redesign", "where": "Certify", "why": "Saves review time in the spring peak", "confidence": "validated"}
@@ -75,7 +77,7 @@
   header{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:start;padding-bottom:18px;border-bottom:2px solid var(--primary)}
   .org{font-size:13px;letter-spacing:.04em;color:var(--muted)}
   h1{font-family:var(--head);font-weight:600;font-size:28px;line-height:1.25;margin:6px 0 0;max-width:900px}
-  header img{max-height:48px;max-width:180px}
+  header img{display:block;height:40px;width:auto;max-width:220px;object-fit:contain}
   .meta{font-size:13px;color:var(--muted);margin-top:8px}
   .figures{display:flex;flex-wrap:wrap;margin:22px 0 6px}
   .fig{flex:1 1 150px;padding:4px 20px 4px 0;margin-right:20px;border-right:1px solid var(--rule)}
@@ -97,13 +99,15 @@
   .strip div:first-child{clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%);padding-left:12px}
   .strip div i{font-style:normal;color:var(--muted);font-weight:400;margin-right:6px}
   table{width:100%;border-collapse:collapse;font-size:14px}
+  table.flow{table-layout:fixed}
+  td{overflow-wrap:break-word}
   th{font-size:12px;font-weight:600;color:var(--muted);text-align:left;padding:10px 10px 6px;border-bottom:1px solid var(--ink)}
   td{padding:10px;border-bottom:1px solid var(--rule);vertical-align:top}
-  td.stage{font-weight:600;white-space:nowrap}
+  td.stage{font-weight:600}
   td.stage i{font-style:normal;color:var(--muted);font-weight:400;margin-right:6px}
   tr.group td{padding:14px 10px 4px;border-bottom:0;font-size:12px;color:var(--muted);font-weight:600}
-  .bar{display:flex;align-items:center;gap:8px;white-space:nowrap}
-  .bar u{display:inline-block;width:56px;height:6px;background:var(--rule);text-decoration:none;position:relative}
+  .bar{display:flex;align-items:flex-start;gap:8px}
+  .bar u{flex:none;display:inline-block;width:44px;height:6px;margin-top:8px;background:var(--rule);text-decoration:none;position:relative}
   .bar u s{position:absolute;left:0;top:0;bottom:0;background:var(--primary)}
   .ev{color:var(--muted);font-size:12px}
   .time{margin-bottom:4px}
@@ -111,6 +115,7 @@
   .note{color:var(--muted)}
   .num{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;font-size:12px;font-weight:700;color:#fff;margin:0 3px 3px 0}
   .s-Adopt{background:var(--adopt)} .s-Redesign{background:var(--redesign)} .s-Compete{background:var(--compete)}
+  .num.s-Adopt{color:var(--ink)}
   .support{font-size:14px;margin-top:12px;display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center}
   .support b{font-weight:600;margin-right:4px}
   .support .num{margin:0 0 0 6px;vertical-align:middle}
@@ -140,6 +145,7 @@
   const B = D.brand || {}, root = document.documentElement.style;
   if (B.primary) root.setProperty('--primary', B.primary);
   if (B.ink) root.setProperty('--ink', B.ink);
+  if (B.fontUrl) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = B.fontUrl; document.head.appendChild(l); }
   if (B.headingFont) root.setProperty('--head', `"${B.headingFont}", Georgia, serif`);
   if (B.bodyFont) root.setProperty('--body', `"${B.bodyFont}", "Segoe UI", Helvetica, Arial, sans-serif`);
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -156,9 +162,9 @@
   if (has(D.targets)) h += `<div class="targets"><span class="k">Targets for the year</span>${D.targets.map(t=>`<span><b>${esc(t.name)}</b> ${esc(t.from)} → ${esc(t.to)}${t.owner?` <span class="ev">(${esc(t.owner)})</span>`:''}</span>`).join('')}</div>`;
   if (has(D.serve)) h += `<h2>Who we serve</h2><div class="serve">${D.serve.map(s=>`<div><b>${esc(s.group)}</b> ${esc(s.size)}${s.gets?` <span>· ${esc(s.gets)}</span>`:''}</div>`).join('')}</div>`;
   if (has(D.stages)) {
-    h += `<h2>How the work flows</h2><p class="lede">The main path, from first contact to renewal. The numbered circles show where each opportunity sits.</p>`;
+    h += `<h2>How the work flows</h2><p class="lede">The main path of the work, in order. The numbered circles show where each opportunity sits.</p>`;
     h += `<div class="strip">${D.stages.map((s,i)=>`<div><i>${i+1}</i>${esc(s.name)}</div>`).join('')}</div>`;
-    h += `<table><thead><tr><th style="width:11%">Stage</th><th style="width:12%">Volume</th><th style="width:14%">Who does the work</th><th style="width:13%">Systems</th><th style="width:12%">Regular AI use</th><th>Where the time goes</th><th style="width:9%">Opportunities</th></tr></thead><tbody>`;
+    h += `<table class="flow"><thead><tr><th style="width:13%">Stage</th><th style="width:11%">Volume</th><th style="width:14%">Who does the work</th><th style="width:13%">Systems</th><th style="width:15%">Regular AI use</th><th>Where the time goes</th><th style="width:9%">Opportunities</th></tr></thead><tbody>`;
     D.stages.forEach((s,i)=> h += row(s,i));
     if (has(D.alongside)) { h += `<tr class="group"><td colspan="7">Runs alongside the main path</td></tr>`; D.alongside.forEach(s=> h += row(s,null)); }
     h += `</tbody></table>`;
@@ -169,7 +175,7 @@
     if (has(D.areas)) {
       const idx = {Adopt:1, Redesign:2, Compete:3};
       h += `<h2>Where each team is on Adopt, Redesign, Compete</h2><p class="lede">A direction for each team, not a grade.</p><table><thead><tr><th>Team</th><th>Step</th><th>Progress</th></tr></thead><tbody>`;
-      D.areas.forEach(a=>{ const k = idx[a.step]||1; h += `<tr><td>${esc(a.area)}</td><td style="white-space:nowrap"><span class="steps">${[1,2,3].map(j=>`<i class="${j<=k?'on':''}"></i>`).join('')}</span>${esc(a.step)}</td><td>${esc(a.progress)}${ev(a.evidence)}</td></tr>`; });
+      D.areas.forEach(a=>{ const k = idx[a.step]||1; h += `<tr><td>${esc(a.area)}</td><td style="white-space:nowrap"><span class="steps">${[1,2,3].map(j=>`<i class="${j<=k?'on':''}"></i>`).join('')}</span>${esc(a.step)}</td><td>${esc(a.progress)}${ev(a.evidence)}${a.next?`<div class="ev">Next: ${esc(a.next)}</div>`:''}</td></tr>`; });
       h += `</tbody></table>`;
     }
     h += `</div><div>`;
