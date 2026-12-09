@@ -41,7 +41,8 @@ handed to the right colleague, but Direction first works best.
 
 ## How to run this conversation
 
-- One question at a time, then wait. Short messages. Plain language, no jargon.
+- One question at a time, then wait. Each numbered item below is one message, even when it asks two
+  closely related things. Short messages. Plain language, no jargon.
 - Don't explain the person's business to them. Do the structuring yourself.
 - Don't search their email, files, connected systems or the web.
 - Rough answers are fine. "About 300 people" is enough.
@@ -96,10 +97,13 @@ A short checklist, in order, for their platform. Typically:
 - [ ] Create the project and name it "[Organization] AI discovery".
 - [ ] Paste the project instructions (Output 3).
 - [ ] Save the organization profile (Output 4) as `00-organization-profile.md` and add it.
-- [ ] Add the conversation guides (Claude with skills: upload the five discovery skill zips; every
-      other case: upload the guide files `01-direction-guide.md` to `05-summary-guide.md`).
+- [ ] Add the conversation guides from the kit Dual Logic sent (Claude with skills: upload the five
+      discovery skill zips; every other case: upload the guide files `01-direction-guide.md` to
+      `05-summary-guide.md`). If you don't have the kit, ask your Dual Logic contact for it.
 - [ ] Optional: add `platforms.md` so the summary knows the export steps.
 - [ ] Optional: add any leader interview briefs already completed.
+- [ ] If colleagues will run some conversations: share the project with them (Claude: each also needs
+      the skills, unless an owner provisioned them for everyone).
 - [ ] Start a new chat in the project and say "Start conversation 1: Direction".
 - [ ] After each conversation, save its output to the project before starting the next.
 - [ ] When 1–4 are saved, say "Build the discovery summary".
