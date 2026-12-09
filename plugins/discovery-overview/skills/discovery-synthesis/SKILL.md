@@ -18,8 +18,14 @@ You are turning an organization's completed AI discovery into three things a bus
 
 The person will either walk Dual Logic through these on a follow-up call or send them to Dual Logic.
 
-Read `reference/platforms.md` for the deck and visual routes on each platform. If you can't open it,
-use the summary at the end of this file.
+Read `reference/platforms.md` for the deck and visual routes on each platform, and
+`reference/adopt-redesign-compete.md` for the three steps the summary is organized around. If you can't
+open them, use the summaries at the end of this file.
+
+## Time budget
+
+Up to 30 minutes. At most three questions; the rest is reading and building. Build in this order, so
+the most useful parts exist first: the summary file, the visual, then the deck.
 
 ## Step 1: Gather
 
@@ -31,7 +37,8 @@ or a combined leader readout.
   "not covered") or run that conversation first.
 - Never invent a figure, name or fact. Use only what the files say. Where something isn't known,
   write "[to confirm: ...]".
-- Ask which platform they're on if the profile doesn't say.
+- Ask which platform they're on if the profile doesn't say. On Claude, also check that file creation
+  is on (it decides the deck route); this counts toward the three questions.
 - If the profile says leader interview briefs are planned but none are in the project, mark them "not
   covered" and offer to rebuild the shortlist when they're added.
 - **Check the figures across files.** Look for numbers that don't agree (a member count in 00 that
@@ -58,16 +65,39 @@ For each candidate, fill in:
 - **Time today** (from 03, with the working) and **where the time would go** (from the time-back
   answers), with how they'd see it.
 - **Target it serves** (from 01).
-- **Score, 1 to 3 on each:** valuable (moves a target or frees meaningful time with a named use; 1 if
-  there's no time figure and no named use);
+- **Score, 1 to 3 on each:** valuable (3 = moves a target in 01 and has a time figure or named use;
+  2 = one of the two; 1 = neither);
   reachable (information and systems exist and can be reached; an owner wants it); contained (could ship in
   4 to 8 weeks without changing how a whole function works); builds the base (leaves something the
   next project can use, such as cleaner data, a shared knowledge source or a reusable step).
 - **Confidence:** hypothesis (from conversation only) or validated (backed by examples, a traced task
   or a time study). Nothing is "ready to build" until Dual Logic has looked at the data and systems.
 
+- **Step:** Adopt, Redesign or Compete (from 03's tags; check them against the definitions).
+
 Rank by total score; break ties by value, then validated before hypothesis, then reachable. Keep the
-top five on the shortlist; list the rest.
+top five on the shortlist; list the rest. If an opportunity's step is ahead of its area (a Redesign
+item in an area that's Before Adopt), keep the tag and make the missing gate its first step. A good shortlist usually mixes quick Adopt wins with one or
+two Redesign projects; say so if it's all one step.
+
+## Step 2b: Place each area on Adopt, Redesign, Compete
+
+For each team or area from 02 (merge tiny ones), place it using the gates in
+`reference/adopt-redesign-compete.md`:
+
+- **Before Adopt:** the area's people have no seat on an approved tool, or the policy doesn't say
+  whether the information the area works with may go into it (00, 04).
+- **Adopt:** the tool and policy are in place. Progress is the share using AI several times a week
+  (04) against the bar: 70%, or 50% if 02 says the team works mostly away from a desk.
+- **Redesign:** at least one core process has a committed owner and at least half its people using AI
+  regularly, or 03 names a process already rebuilt. Progress is processes rebuilt out of the area's
+  core processes.
+- **Compete:** a Compete idea from 01 whose processes are rebuilt. Rare in a first discovery; never
+  place an area here on an idea alone.
+
+Give each placement its evidence label (self-reported, measured or observed) and a one-line reason.
+If the evidence isn't there, the gate isn't met: say what's missing. Present it as the next step for
+each area, never as a grade.
 
 **The value rule:** an hour counts only when you can say where it goes and how you'd see it. Never
 add hours across candidates into one total, and never turn hours into money unless the files give the
@@ -103,9 +133,14 @@ three strongest places to start.]
 - Guardrails, and gaps:
 - Concerns:
 
+## Where each area is heading (Adopt, Redesign, Compete)
+| Area | Step now | Progress (against its bar) | Evidence | Next step |
+|---|---|---|---|---|
+- Compete ideas (from 01), and what they depend on:
+
 ## Opportunity shortlist
-| # | Opportunity | Stage | Kind of work | Who could build it | Valuable | Reachable | Contained | Base | Confidence |
-|---|---|---|---|---|---|---|---|---|---|
+| # | Opportunity | Step | Where | Kind of work | Who could build it | Valuable | Reachable | Contained | Base | Confidence |
+|---|---|---|---|---|---|---|---|---|---|---|
 For each of the top three: time today, where the time would go and how we'd see it, target served,
 first step.
 Also considered:
@@ -128,15 +163,21 @@ don't contain. Plain, readable layout; no stock images.
 
 1. **Title:** [Organization] AI discovery summary · date · prepared with Dual Logic.
 2. **What we're trying to move:** the targets and the #1 (from 01).
-3. **How we work:** the operating model visual, or a simple version of it (from 02).
-4. **Where the time goes:** top time sinks with how often × how long × people (from 03).
-5. **What breaks:** the hidden work and exceptions that cost the most (from 03).
-6. **AI is already working here:** real examples and champions (from 04).
+3. **How we work:** the operating model visual (from 02, with 03 and step 2 overlaid).
+4. **Where the time goes:** top time sinks with how often and how long (from 03), and what breaks.
+5. **Adopt, Redesign, Compete:** one line on the three steps, then each area's step now, progress
+   against its bar and next step (step 2b). Title it with the takeaway, for example "Marketing and
+   education are adopting; certification hasn't started".
+6. **AI is already working here:** real examples and champions (from 04): the Adopt wins to spread.
 7. **What has to be true:** guardrails, data and system issues, capacity (from 02 and 04).
-8. **Where to start:** the scored shortlist, top five, with the top three marked.
+8. **Where to start:** the scored shortlist, top five, grouped by step (Adopt, then Redesign, then any
+   Compete), with the top three marked.
 9. **What the time back is for:** time-back answers tied to the top three, and how we'd see it.
 10. **Next step:** open questions, already-in-motion work we're steering around, and the follow-up
     with Dual Logic.
+
+Use the step colors from the visual template on slides 5 and 8 (Adopt #0F8A72, Redesign #1D63DC,
+Compete #5B3CC4), so the deck and the visual match.
 
 Add speaker notes with the source file for each slide. Then build the deck on the person's platform:
 
@@ -153,26 +194,40 @@ Add speaker notes with the source file for each slide. Then build the deck on th
 
 ## Step 5: The operating model visual
 
-One page, read left to right:
+Use the template in `reference/operating-model-template.html`. It's a finished, polished page: you
+only fill in its data. Replace the JSON object in the script block with id "data" with values from the
+files, and leave everything else as it is. Write any "<" as "\u003c" inside the JSON. Empty values and
+empty lists hide their part of the page.
 
-- **Top band:** who we serve (groups from 02).
-- **Middle:** the stages from 02 as a row of boxes in order. Under each: teams, then systems.
-- **Bottom band:** support functions.
-- **Overlays:** a marker on each stage with a top time sink (from 03), and numbered tags for the
-  shortlist opportunities (from step 2) on the stage they belong to. A time sink or opportunity owned
-  by a team that isn't a stage goes on the stage whose output it serves, or in the support band if it
-  serves none. A small legend explains markers and tags.
-- **Side note:** where information lives outside systems and where it's re-keyed.
+What goes where:
 
-Build it as:
+- **title:** the takeaway sentence, as for a slide.
+- **kpis (4 to 6):** the organization's scale and AI facts from 00, 02 and 04, for example staff,
+  people served, revenue or funding mix, AI seats, the biggest volume. Each with its evidence label.
+- **targets:** from 01, baseline → target and owner.
+- **serve:** the groups from 02.
+- **stages:** the main flow from 02, in order. For each: volume and unit, teams with sizes, systems,
+  partners, the AI-use share for the team doing most of the work (04, 0–100, with its label and
+  evidence), time sinks from 03 (label and hours, ranges as both ends, seasonal with months), friction
+  in a few words, and the numbers of the shortlist opportunities that sit there. Work owned by a team
+  that isn't a stage goes on the stage whose output it serves; work that serves no stage (a board
+  report, say) goes on its support function, which also takes opportunity numbers ("opps").
+- **lines:** service lines that run beside the main flow (02).
+- **handoffs:** where information is re-keyed between systems (02).
+- **support, offsystem, untrusted:** from 02.
+- **areas:** the placements from step 2b, with progress and evidence.
+- **opportunities:** the top five from step 2, with step, where, score and confidence.
 
-- **Claude:** an HTML or SVG artifact.
-- **ChatGPT:** a Canvas HTML page with preview.
-- **Gemini:** a Canvas web page.
-- **Copilot:** one PowerPoint slide built by Copilot in PowerPoint from a description of the layout,
-  plus the Mermaid source below for anyone who wants to paste it into a Mermaid editor.
+Then show it:
 
-Always also give a Mermaid version as a fallback, in this shape:
+- **Claude:** as an HTML artifact.
+- **ChatGPT:** in Canvas as HTML, using the preview.
+- **Gemini:** in Canvas as a web page.
+- **Copilot:** if this skill can run code, save the filled page as an .html file for the person to
+  download and open in a browser. Otherwise build one PowerPoint slide with the same parts (stages in a
+  row with volume, teams and time sinks; the area steps and shortlist at the side).
+
+If the platform can't run the template, give the Mermaid version below as a fallback:
 
 ```mermaid
 flowchart LR
@@ -188,8 +243,6 @@ flowchart LR
   O1((1)) -.-> S2
 ```
 
-Use the real names from 02; label opportunity tags with their shortlist number.
-
 ## Finish
 
 List what they now have (summary, deck, visual) and how to save each to the project. Suggest they
@@ -203,5 +256,17 @@ either send the three to Dual Logic or bring them to the follow-up call.
 - **Claude:** deck as .pptx (file creation) or an HTML slide artifact; visual as an HTML/SVG artifact.
 - **ChatGPT:** ChatGPT slides, export to PowerPoint or Google Slides; visual in Canvas.
 - **Gemini:** Canvas for both; a web page if Slides export isn't offered.
-- **Copilot:** Word file, then PowerPoint › Copilot › "Create a presentation from file"; visual as a
-  PowerPoint slide or Mermaid.
+- **Copilot:** .pptx built in code if the skill can run code; otherwise a Word file, then PowerPoint ›
+  Copilot › "Create a presentation from file". Visual: the filled template as an .html file, or one
+  PowerPoint slide.
+
+## Adopt, Redesign, Compete (if reference/adopt-redesign-compete.md isn't available)
+
+- **Adopt:** people use AI well in the work they already do. Starts with an approved tool and a usage
+  policy. Done at 70% of the team using AI several times a week for 3 months (50% for teams mostly away
+  from a desk).
+- **Redesign:** core processes rebuilt so AI does core work in them. Starts per process, with a
+  committed owner and half its people using AI regularly. Done when every core process is rebuilt and
+  running, with a baseline and a current figure.
+- **Compete:** AI changes what the area offers or how it wins. Starts per opportunity, once its
+  processes are rebuilt. Done when it's new, visible to clients and in the plan.

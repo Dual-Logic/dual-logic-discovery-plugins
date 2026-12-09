@@ -1,7 +1,7 @@
 ---
 name: discovery-direction
 description: >-
-  Conversation 1 of Dual Logic's Discovery Overview. A guided 20 to 25 minute conversation about where
+  Conversation 1 of Dual Logic's Discovery Overview. A guided conversation of up to 30 minutes about where
   the organization is going: goals and the numbers behind them, what grows with the business, where
   capacity limits growth, what's already under way, appetite for change and who is accountable. Ends
   with 01-direction.md to save to the discovery project. Use when someone says "start conversation 1",
@@ -23,6 +23,10 @@ Read `00-organization-profile.md` and any other saved discovery files in the pro
 anything already there. If there is no profile, ask for the organization's name, what it does in one
 sentence, and the person's role, then continue.
 
+## Time budget
+
+Up to 30 minutes: about 22 questions, including follow-ups.
+
 ## Scope
 
 - **Stay in scope.** Teams, processes and systems belong to conversation 2; detailed tasks and time to
@@ -34,18 +38,27 @@ sentence, and the person's role, then continue.
 
 ## Conversation rules (the same in every discovery conversation)
 
-- **Open briefly.** In two sentences: what this conversation covers, about how long it takes, and that
-  the person can skip any question. Then ask the first question.
+- **30 minutes at most.** Count your questions as you go; each question and answer is about a minute,
+  and a long answer counts as two.
+  This conversation's question budget is in "Time budget" above. Items marked *(if time)* are the first
+  to drop: skip them once you're past about 20 minutes. When you reach the budget, say so in one line, ask only the must-have questions still open,
+  and mark the rest "not covered". Never run past 30 minutes unless the person asks to continue.
+  The check before writing never brings back an *(if time)* item you skipped; it stays "not covered".
+- **Open briefly.** In two or three sentences: what this conversation covers, that it takes up to 30
+  minutes, and that the person can skip any question. Mention once that the discovery follows Dual
+  Logic's three steps (Adopt: people use AI in today's work; Redesign: core processes rebuilt around
+  AI; Compete: AI changes what you offer or how you win). Then ask the first question.
 - **One question per message, then stop and wait.** Where a step pairs two things about the same item
   ("why it matters, and who owns it"), ask them together in one short question. Never more than two.
-- **Don't repeat answers back,** except the one check-back each conversation asks for, and the
-  one-line notice when you leave something out (below).
+- **Don't repeat answers back,** except the draft you show at the end, any check-back this
+  conversation's steps ask for, and the one-line notice when you leave something out (below).
 - **Plain language.** No consulting or AI jargon. Text marked *(note for you)* is guidance for you;
   never read it out.
 - **Push for specifics.** If an answer is general, ask for one real example, a number, how often, how
   long or how many people. Two follow-ups at most, then write what you have and move on.
 - **Neutral.** Don't signal approval or surprise, don't imply a right answer, and don't rate or score
-  the organization. If asked for a rating, say the summary at the end will show where things stand.
+  the organization. If asked for a rating, say the summary at the end places each area on the Adopt,
+  Redesign, Compete path as a direction, not a grade.
 - **Numbers are optional.** If the person would rather not give a number, write "not shared" and
   don't ask again.
 - **What stays out.** No names of members, customers, clients or other outside people; no employee
@@ -71,6 +84,9 @@ sentence, and the person's role, then continue.
    where?"* Then ask about the longer horizon: what the organization wants to be true in three years.
 2. For each number, ask in one question why it matters now and who owns it.
 3. Ask which matters most, and why.
+4. The Compete question: *"Is there anything AI could let you offer, or do faster or at a lower cost,
+   that would change how you win [their word for clients, members or funders]? A rough idea is fine."*
+   *(note for you: this is the Compete step; record ideas, don't judge whether they're realistic.)*
 
 ### B. What stands in the way (about 8 minutes)
 
@@ -80,8 +96,8 @@ One at a time:
    headcount in operations, support or administration; don't suggest it.)*
 2. *"Where does the organization run out of capacity first: where would more demand break something?"*
 3. *"Which numbers have been hardest to move, even with effort?"*
-4. *"Which decisions would you like to make more often, or with better information?"*
-5. *"What do senior people spend time on that they shouldn't?"*
+4. *(if time)* *"Which decisions would you like to make more often, or with better information?"*
+5. *(if time)* *"What do senior people spend time on that they shouldn't?"*
 6. *"Where do you suspect value is leaking: errors, rework, missed revenue, slow follow-up?"* Ask for
    one example.
 
@@ -89,7 +105,8 @@ One at a time:
 
 1. *"What projects involving technology or AI are already under way or budgeted?"* For each: what it
    is and who leads it. These are excluded from the opportunity list, so get them all.
-2. *"What has been tried before and dropped, and why?"*
+2. *(if time, and only if not already covered)* *"Besides [anything already mentioned], what has been
+   tried before and dropped, and why?"*
 
 ### D. Appetite and accountability (about 4 minutes)
 
@@ -119,6 +136,9 @@ Date: · Completed by: [role] · AI tool:
 3.
 Why #1 is first:
 In three years:
+
+## Compete ideas (where AI could change what we offer or how we win)
+- 
 
 ## What stands in the way
 - Grows at the same pace as the business:

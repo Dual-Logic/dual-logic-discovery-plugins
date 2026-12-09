@@ -14,6 +14,14 @@ All three install natively on Claude, ChatGPT and Microsoft 365 Copilot (the roa
 and Copilot), and run anywhere else from paste-in prompts and guide files. Install steps:
 `docs/install.md`. Platform steps for running the discovery: `docs/platforms.md`.
 
+## The frame: Adopt, Redesign, Compete
+
+The whole kit is organized around Dual Logic's three steps (`docs/adopt-redesign-compete.md`):
+Adopt (people use AI in today's work), Redesign (core processes rebuilt around AI) and Compete (AI
+changes what the organization offers or how it wins). The conversations gather the evidence for each
+step, and the summary places every area on the path and tags every opportunity. Each conversation is
+capped at 30 minutes.
+
 ## How Discovery Overview fits together
 
 ```

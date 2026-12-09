@@ -34,6 +34,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PLATFORMS = ROOT / "docs" / "platforms.md"
+FRAMEWORK = ROOT / "docs" / "adopt-redesign-compete.md"
 ICONS = ROOT / "assets" / "copilot"
 PLUGINS = ROOT / "plugins"
 
@@ -93,6 +94,8 @@ def stage_skill(src: Path, dest: Path, tool: str, values: dict) -> None:
     if src.name in NEEDS_PLATFORMS:
         (dest / "reference").mkdir(exist_ok=True)
         shutil.copy(PLATFORMS, dest / "reference" / "platforms.md")
+    if src.name == "discovery-synthesis":
+        shutil.copy(FRAMEWORK, dest / "reference" / "adopt-redesign-compete.md")
     if src.name == ROADMAP and tool == "copilot":
         shutil.copy(src / "platform" / "copilot_cowork" / "reference" / "ai-tool.md",
                     dest / "reference" / "ai-tool.md")
@@ -190,8 +193,11 @@ def build_guides(out: Path, values: dict) -> None:
         "Please run this setup conversation with me. There is no reference/platforms.md here: use the "
         "platform summary at the end of this message instead.\n\n" + body(do / "discovery-setup" / "SKILL.md"))
     for folder, fname in GUIDE_NAMES.items():
-        (g / fname).write_text(body(do / folder / "SKILL.md").replace("reference/platforms.md", "platforms.md"))
+        (g / fname).write_text(body(do / folder / "SKILL.md").replace("reference/", ""))
     shutil.copy(PLATFORMS, g / "platforms.md")
+    shutil.copy(FRAMEWORK, g / "adopt-redesign-compete.md")
+    shutil.copy(do / "discovery-synthesis" / "reference" / "operating-model-template.html",
+                g / "operating-model-template.html")
 
     li = PLUGINS / "leadership-inventory"
     g = out / "guides" / "leadership-inventory"

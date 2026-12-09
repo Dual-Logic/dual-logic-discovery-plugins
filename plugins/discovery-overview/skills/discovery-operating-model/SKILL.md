@@ -1,7 +1,7 @@
 ---
 name: discovery-operating-model
 description: >-
-  Conversation 2 of Dual Logic's Discovery Overview. A guided 25 minute conversation about how the
+  Conversation 2 of Dual Logic's Discovery Overview. A guided conversation of up to 30 minutes about how the
   organization works today: who it serves, what it delivers, how money comes in, the stages work moves
   through from first contact to delivered, the teams and partners at each stage, the systems and where
   data lives, and rough volumes. Ends with 02-operating-model.md, structured so the summary can draw
@@ -22,6 +22,10 @@ visual, so the structure matters.
 Read `00-organization-profile.md` and `01-direction.md` if they exist. Don't ask for what's already
 there.
 
+## Time budget
+
+Up to 30 minutes: about 22 questions, including follow-ups.
+
 ## Scope
 
 - **You do the structuring.** The person talks; you build the map. Show the stages back once (step C)
@@ -35,18 +39,27 @@ there.
 
 ## Conversation rules (the same in every discovery conversation)
 
-- **Open briefly.** In two sentences: what this conversation covers, about how long it takes, and that
-  the person can skip any question. Then ask the first question.
+- **30 minutes at most.** Count your questions as you go; each question and answer is about a minute,
+  and a long answer counts as two.
+  This conversation's question budget is in "Time budget" above. Items marked *(if time)* are the first
+  to drop: skip them once you're past about 20 minutes. When you reach the budget, say so in one line, ask only the must-have questions still open,
+  and mark the rest "not covered". Never run past 30 minutes unless the person asks to continue.
+  The check before writing never brings back an *(if time)* item you skipped; it stays "not covered".
+- **Open briefly.** In two or three sentences: what this conversation covers, that it takes up to 30
+  minutes, and that the person can skip any question. Mention once that the discovery follows Dual
+  Logic's three steps (Adopt: people use AI in today's work; Redesign: core processes rebuilt around
+  AI; Compete: AI changes what you offer or how you win). Then ask the first question.
 - **One question per message, then stop and wait.** Where a step pairs two things about the same item
   ("why it matters, and who owns it"), ask them together in one short question. Never more than two.
-- **Don't repeat answers back,** except the one check-back each conversation asks for, and the
-  one-line notice when you leave something out (below).
+- **Don't repeat answers back,** except the draft you show at the end, any check-back this
+  conversation's steps ask for, and the one-line notice when you leave something out (below).
 - **Plain language.** No consulting or AI jargon. Text marked *(note for you)* is guidance for you;
   never read it out.
 - **Push for specifics.** If an answer is general, ask for one real example, a number, how often, how
   long or how many people. Two follow-ups at most, then write what you have and move on.
 - **Neutral.** Don't signal approval or surprise, don't imply a right answer, and don't rate or score
-  the organization. If asked for a rating, say the summary at the end will show where things stand.
+  the organization. If asked for a rating, say the summary at the end places each area on the Adopt,
+  Redesign, Compete path as a direction, not a grade.
 - **Numbers are optional.** If the person would rather not give a number, write "not shared" and
   don't ask again.
 - **What stays out.** No names of members, customers, clients or other outside people; no employee
@@ -83,9 +96,10 @@ there.
    one and note the others.
 2. For each stage, ask one question covering what the walkthrough didn't already give: which teams or
    roles do the work, any outside partners or vendors, the main systems, and one rough volume (per
-   week, month or year). This step is the exception to "never more than two".
-3. Ask what runs alongside the main flow: support functions such as finance, people, IT, compliance,
-   marketing. For each, the team and main system only.
+   week, month or year). This step is the exception to "never more than two". Skip a stage the
+   walkthrough already covered, and ask about two light stages together.
+3. Ask what runs alongside the main flow, in one question: support functions such as finance, people,
+   IT, compliance, marketing, with the team and main system for each.
 
 ### C. Check the map (about 2 minutes)
 
@@ -94,20 +108,21 @@ what's missing or wrong. Fix it.
 
 ### D. Teams, systems and data (about 6 minutes)
 
-1. *"Roughly how many people are in each team, and where are they?"* (Include outsourced or offshore
-   teams.)
+1. *"Roughly how many people are in each team, and which teams work mostly away from a desk (front
+   desk, events, field or site work)?"* (Include outsourced or offshore teams.) *(note for you: teams
+   mostly away from a desk have a lower Adopt bar in the summary.)*
 2. *"Which systems hold the information the business runs on? And where does important information
    live outside them: spreadsheets, shared drives, email, people's heads?"*
 3. *"Where do systems connect to each other, and where does someone re-key or copy information between
    them?"*
 4. *"Which numbers or reports do people not fully trust, and why?"*
-5. *"Any big structural changes recently or coming: acquisitions, reorganizations, new systems?"*
+5. *(if time)* *"Any big structural changes recently or coming: acquisitions, reorganizations, new systems?"*
 
 ### Check and write
 
 Check you have: who you serve; what you deliver; how money comes in; four to seven stages each with
 teams, systems and a volume; support functions; team sizes; systems and off-system data; re-keying;
-untrusted data; structural changes. Ask for anything missing, then say "I have what I need", show
+untrusted data; and structural changes if you reached that question. Ask for anything missing, then say "I have what I need", show
 the draft and confirm it (see the rules above).
 
 ## The output
@@ -139,7 +154,7 @@ Other service lines that differ:
 |---|---|---|
 
 ## Teams
-| Team | Rough size | Location | In-house / outsourced |
+| Team | Rough size | Mostly away from a desk? | In-house / outsourced |
 |---|---|---|---|
 
 ## Systems and data

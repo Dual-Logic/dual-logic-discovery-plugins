@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Operating model</title>
+<!--
+  Discovery Overview: operating model visual (template v2)
+  HOW TO USE: replace ONLY the JSON object in the script block with id "data" (just below) with values
+  from the discovery files. Leave everything else as it is. Use "" or [] for anything not known; empty
+  parts hide themselves. Never invent a figure: write "to confirm" instead.
+  Stage values for areas and opportunities: "Before Adopt", "Adopt", "Redesign", "Compete".
+  Evidence values: "measured", "self-reported", "observed".
+-->
+<script id="data" type="application/json">
+{
+  "org": "Example Organization",
+  "title": "Example takeaway: six stages, with the largest time sinks in Renew and Certify",
+  "date": "1 January 2027",
+  "sources": "01 direction · 02 operating model · 03 work and time · 04 people and AI",
+  "kpis": [
+    {"label": "Staff", "value": "~55", "note": "one office + remote", "evidence": "self-reported"},
+    {"label": "Members", "value": "~7,000", "note": "6,200 individual · 300 corporate", "evidence": "self-reported"}
+  ],
+  "targets": [
+    {"name": "Member retention", "from": "81%", "to": "86%", "owner": "COO"}
+  ],
+  "serve": [
+    {"group": "Individual members", "size": "~6,200", "gets": "Benefits, education, credential"}
+  ],
+  "stages": [
+    {
+      "name": "Join",
+      "volume": "~900", "volumeUnit": "new members / yr",
+      "teams": [{"name": "Member services", "size": "9"}],
+      "systems": ["AMS", "Join form"],
+      "partners": [],
+      "adoption": {"share": 30, "label": "~30% use AI weekly", "evidence": "self-reported"},
+      "sinks": [{"label": "Member emails", "hours": "~130–650 hrs/mo"}],
+      "friction": ["Corporate seat counts wrong"],
+      "opps": [2]
+    }
+  ],
+  "lines": [
+    {"name": "Annual conference", "detail": "Events team · Cvent · ~1,800 attendees · ~120 sponsors", "sinks": [{"label": "Sponsor follow-up", "hours": "to confirm"}], "opps": [5]}
+  ],
+  "support": [
+    {"function": "Finance", "size": "3", "system": "QuickBooks + AMS", "opps": []}
+  ],
+  "handoffs": [
+    {"from": "Cvent", "to": "AMS", "what": "Attendance for CE credits, weekly CSV, often fails"}
+  ],
+  "offsystem": ["Sponsor tracker spreadsheet"],
+  "untrusted": ["Retention: AMS and finance disagree"],
+  "areas": [
+    {"area": "Member services", "stage": "Adopt", "progress": "~30% regular users vs 70% bar", "evidence": "self-reported"}
+  ],
+  "opportunities": [
+    {"n": 1, "name": "Certification document pre-check", "stage": "Redesign", "score": "10/12", "confidence": "validated", "where": "Certify"}
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#14213D; --muted:#5B6472; --line:#DDE2E9; --bg:#F6F8FB; --card:#FFFFFF;
+    --blue:#1D63DC; --blue-l:#E8F0FD;
+    --adopt:#0F8A72; --adopt-l:#E3F4F0;
+    --redesign:#1D63DC; --redesign-l:#E8F0FD;
+    --compete:#5B3CC4; --compete-l:#EEE9FB;
+    --before:#8A94A3; --before-l:#EFF1F4;
+    --sink:#B4531A; --sink-l:#FCF0E7;
+    --use:#3E5A8A;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,"Segoe UI",-apple-system,Calibri,Arial,sans-serif}
+  .page{max-width:1480px;margin:0 auto;padding:28px 32px 36px}
+  header h1{font-size:26px;line-height:1.25;margin:0 0 6px;font-weight:700;max-width:1100px}
+  header .sub{color:var(--muted);font-size:14px}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:20px 0 14px}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+  .kpi .v{font-size:26px;font-weight:700;line-height:1.1}
+  .kpi .l{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-top:4px}
+  .kpi .n{font-size:13px;color:var(--muted)}
+  .ev{display:inline-block;font-size:11px;padding:1px 6px;border-radius:999px;border:1px solid var(--line);color:var(--muted);margin-left:4px;vertical-align:middle;text-transform:none;letter-spacing:0}
+  .targets{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+  .target{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:8px;padding:8px 12px;font-size:14px}
+  .target b{font-weight:600}
+  .target .arrow{color:var(--blue);font-weight:700;margin:0 6px}
+  .grid{display:grid;grid-template-columns:1fr 340px;gap:20px;align-items:start}
+  .band{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:14px}
+  h2{font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:0 0 10px;font-weight:600}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:14px;background:#fff}
+  .chip b{font-weight:600}
+  .chip span{color:var(--muted)}
+  .flow{display:grid;gap:14px;margin-bottom:14px}
+  .stage{position:relative;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:10px;padding:12px 12px 12px}
+  .stage:not(:last-child)::after{content:"";position:absolute;right:-12px;top:30px;width:10px;height:10px;border-top:2px solid var(--blue);border-right:2px solid var(--blue);transform:rotate(45deg)}
+  .stage .num{font-size:12px;color:var(--muted);font-weight:600}
+  .stage h3{margin:0;font-size:17px}
+  .stage .vol{margin:8px 0 2px;font-size:22px;font-weight:700;line-height:1}
+  .stage .unit{font-size:12px;color:var(--muted)}
+  .lbl{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:10px 0 4px}
+  .teams div{font-size:14px}
+  .teams span{color:var(--muted)}
+  .pills{display:flex;flex-wrap:wrap;gap:4px}
+  .pill{font-size:12px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:1px 8px}
+  .meter{height:8px;background:var(--before-l);border-radius:999px;overflow:hidden;margin-top:4px}
+  .meter i{display:block;height:100%;background:var(--use)}
+  .meter-l{font-size:12px;color:var(--muted);margin-top:3px}
+  .sink{background:var(--sink-l);border-left:3px solid var(--sink);border-radius:4px;padding:5px 7px;font-size:13px;margin-top:5px}
+  .sink b{color:var(--sink)}
+  .fric{font-size:13px;color:var(--muted);margin-top:4px}
+  .fric::before{content:"• "}
+  .tags{position:absolute;top:-13px;right:10px;display:flex;gap:4px}
+  .tag{width:26px;height:26px;border-radius:50%;color:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;border:2px solid #fff;box-shadow:0 1px 2px rgba(0,0,0,.15)}
+  .s-Adopt{background:var(--adopt)} .s-Redesign{background:var(--redesign)} .s-Compete{background:var(--compete)} .s-Before{background:var(--before)}
+  .line{position:relative;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;background:var(--card);border:1px dashed var(--blue);border-radius:10px;padding:10px 14px;margin-bottom:14px;font-size:14px}
+  .line b{font-weight:600}
+  .line .sink{margin:0}
+  .support{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}
+  .support div{position:relative;font-size:14px;border:1px solid var(--line);border-radius:8px;padding:6px 10px}
+  .support span{color:var(--muted)}
+  .hand{font-size:14px;margin:4px 0}
+  .hand b{font-weight:600}
+  .hand .x{color:var(--sink);font-weight:700;margin:0 4px}
+  aside .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:14px}
+  .ladder{display:grid;grid-template-columns:1fr 12px 1fr 12px 1fr 12px 1fr;align-items:center;gap:2px;margin-bottom:10px}
+  .ladder b{color:var(--muted);text-align:center;font-size:12px}
+  .ladder div{font-size:11px;text-align:center;padding:4px 2px;border-radius:6px;color:#fff;font-weight:600}
+  .area{display:grid;grid-template-columns:1fr auto;gap:2px 8px;padding:7px 0;border-top:1px solid var(--line);font-size:14px}
+  .area:first-of-type{border-top:0}
+  .badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;color:#fff;white-space:nowrap;align-self:start}
+  .area .p{grid-column:1/3;font-size:12px;color:var(--muted)}
+  .opp{display:grid;grid-template-columns:26px 1fr;gap:8px;padding:7px 0;border-top:1px solid var(--line);font-size:14px}
+  .opp:first-of-type{border-top:0}
+  .opp .tag{position:static;border:0;box-shadow:none}
+  .opp .m{font-size:12px;color:var(--muted)}
+  ul.notes{margin:0;padding-left:18px;font-size:14px}
+  ul.notes li{margin-bottom:4px}
+  .legend div{display:flex;align-items:center;gap:8px;font-size:13px;margin-bottom:6px}
+  .legend .sw{width:22px;height:14px;border-radius:3px}
+  footer{color:var(--muted);font-size:12px;margin-top:8px}
+  @media (max-width:1100px){.grid{grid-template-columns:1fr}.flow{grid-template-columns:1fr 1fr!important}.stage::after{display:none}}
+  @media print{body{background:#fff}.page{padding:12px}}
+</style>
+</head>
+<body>
+<div class="page" id="app"></div>
+<script>
+(function(){
+  const D = JSON.parse(document.getElementById('data').textContent);
+  const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const has = a => Array.isArray(a) && a.length;
+  const cls = st => 's-' + (String(st||'').startsWith('Before') ? 'Before' : esc(st));
+  const ev = e => e ? `<span class="ev">${esc(e)}</span>` : '';
+  const oppStage = {}; (D.opportunities||[]).forEach(o => oppStage[o.n] = o.stage);
+  const tags = ns => has(ns) ? `<div class="tags">${ns.map(n=>`<div class="tag ${cls(oppStage[n])}" title="Opportunity ${n}">${n}</div>`).join('')}</div>` : '';
+  const sinks = ss => (ss||[]).map(s=>`<div class="sink">▲ ${esc(s.label)} · <b>${esc(s.hours)}</b></div>`).join('');
+  const sec = (title, body) => body ? `<section class="band"><h2>${title}</h2>${body}</section>` : '';
+  let h = `<header><h1>${esc(D.title)}</h1><div class="sub">${esc(D.org)} · ${esc(D.date)} · prepared with Dual Logic · Sources: ${esc(D.sources)}</div></header>`;
+  if (has(D.kpis)) h += `<div class="kpis">${D.kpis.map(k=>`<div class="kpi"><div class="v">${esc(k.value)}</div><div class="l">${esc(k.label)}${ev(k.evidence)}</div>${k.note?`<div class="n">${esc(k.note)}</div>`:''}</div>`).join('')}</div>`;
+  if (has(D.targets)) h += `<div class="targets">${D.targets.map(t=>`<div class="target"><b>${esc(t.name)}</b> ${esc(t.from)}<span class="arrow">→</span>${esc(t.to)}${t.owner?` <span style="color:var(--muted)">· ${esc(t.owner)}</span>`:''}</div>`).join('')}</div>`;
+  h += `<div class="grid"><main>`;
+  if (has(D.serve)) h += sec('Who we serve', `<div class="chips">${D.serve.map(s=>`<div class="chip"><b>${esc(s.group)}</b> ${esc(s.size)}${s.gets?` <span>· ${esc(s.gets)}</span>`:''}</div>`).join('')}</div>`);
+  if (has(D.stages)) {
+    h += `<h2 style="margin:4px 0 16px">How the work flows</h2><div class="flow" style="grid-template-columns:repeat(${D.stages.length},1fr)">`;
+    D.stages.forEach((s,i)=>{
+      h += `<div class="stage">${tags(s.opps)}<div class="num">STAGE ${i+1}</div><h3>${esc(s.name)}</h3>`;
+      if (s.volume) h += `<div class="vol">${esc(s.volume)}</div><div class="unit">${esc(s.volumeUnit)}</div>`;
+      if (has(s.teams)) h += `<div class="lbl">Teams</div><div class="teams">${s.teams.map(t=>`<div>${esc(t.name)}${t.size?` <span>· ${esc(t.size)}</span>`:''}</div>`).join('')}</div>`;
+      if (has(s.systems)) h += `<div class="lbl">Systems</div><div class="pills">${s.systems.map(x=>`<span class="pill">${esc(x)}</span>`).join('')}</div>`;
+      if (has(s.partners)) h += `<div class="lbl">Partners</div><div class="pills">${s.partners.map(x=>`<span class="pill">${esc(x)}</span>`).join('')}</div>`;
+      if (s.adoption && (s.adoption.label || s.adoption.share!=null)) { const p = Math.max(0,Math.min(100,+s.adoption.share||0)); h += `<div class="lbl">AI use${ev(s.adoption.evidence)}</div><div class="meter"><i style="width:${p}%"></i></div><div class="meter-l">${esc(s.adoption.label)}</div>`; }
+      if (has(s.sinks)) h += `<div class="lbl">Where time goes</div>${sinks(s.sinks)}`;
+      (s.friction||[]).forEach(f=> h += `<div class="fric">${esc(f)}</div>`);
+      h += `</div>`;
+    });
+    h += `</div>`;
+  }
+  (D.lines||[]).forEach(l=>{ h += `<div class="line">${tags(l.opps)}<b>${esc(l.name)}</b><span>${esc(l.detail)}</span>${sinks(l.sinks)}</div>`; });
+  if (has(D.handoffs)) h += sec('Where information is re-keyed', D.handoffs.map(x=>`<div class="hand"><b>${esc(x.from)}</b><span class="x">⇢</span><b>${esc(x.to)}</b> · ${esc(x.what)}</div>`).join(''));
+  if (has(D.support)) h += sec('Support functions', `<div class="support">${D.support.map(s=>`<div>${tags(s.opps)}<b>${esc(s.function)}</b>${s.size?` <span>· ${esc(s.size)}</span>`:''}<br><span>${esc(s.system)}</span></div>`).join('')}</div>`);
+  h += `</main><aside>`;
+  if (has(D.areas)) {
+    h += `<div class="card"><h2>Where each area is heading</h2><div class="ladder"><div class="s-Before">Before</div><b>›</b><div class="s-Adopt">Adopt</div><b>›</b><div class="s-Redesign">Redesign</div><b>›</b><div class="s-Compete">Compete</div></div>`;
+    D.areas.forEach(a=> h += `<div class="area"><div>${esc(a.area)}</div><div class="badge ${cls(a.stage)}">${esc(a.stage)}</div><div class="p">${esc(a.progress)}${ev(a.evidence)}</div></div>`);
+    h += `</div>`;
+  }
+  if (has(D.opportunities)) {
+    h += `<div class="card"><h2>Where to start</h2>`;
+    D.opportunities.forEach(o=> h += `<div class="opp"><div class="tag ${cls(o.stage)}">${esc(o.n)}</div><div><b>${esc(o.name)}</b><div class="m">${esc(o.stage)} · ${esc(o.where)} · score ${esc(o.score)} · ${esc(o.confidence)}</div></div></div>`);
+    h += `</div>`;
+  }
+  if (has(D.offsystem) || has(D.untrusted)) {
+    h += `<div class="card">`;
+    if (has(D.offsystem)) h += `<h2>Information outside systems</h2><ul class="notes">${D.offsystem.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+    if (has(D.untrusted)) h += `<h2 style="margin-top:10px">Numbers people don't trust</h2><ul class="notes">${D.untrusted.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+    h += `</div>`;
+  }
+  h += `<div class="card legend"><h2>Key</h2><div><span class="sw" style="background:var(--sink-l);border-left:3px solid var(--sink)"></span>Time sink, from conversation 3</div><div><span class="sw s-Adopt"></span>Adopt: people use AI in the work they do today</div><div><span class="sw s-Redesign"></span>Redesign: a core process rebuilt around AI</div><div><span class="sw s-Compete"></span>Compete: AI changes what we offer or how we win</div><div><span class="sw" style="background:var(--use)"></span>AI use bar: share of the team using AI several times a week</div><div style="color:var(--muted)">Evidence: measured (system data), self-reported, observed</div></div>`;
+  h += `</aside></div><footer>Stages are a direction for each area, not a grade. Figures are as reported in the discovery files; ranges show both ends.</footer>`;
+  document.getElementById('app').innerHTML = h;
+  document.title = D.org + ': operating model';
+})();
+</script>
+</body>
+</html>

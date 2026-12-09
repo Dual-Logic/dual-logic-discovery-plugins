@@ -267,6 +267,9 @@ Date:                     AI tool used:          Version: full / short
    • Where the measures, the stuck work and the hand-off list overlap:
    • Readiness signals: for each of vision, agreement, skills, incentives, resources and plan,
      "present", "gap" or "unclear", with a few words of evidence from the answers
+   • Adopt, Redesign, Compete: tag each hand-off item (Adopt: use AI in the task as it is; Redesign:
+     rebuild the process so AI does core work; Compete: change what we offer or how we win), and give
+     a first read of the area's step now, with the evidence (self-reported)
 ```
 
 After the brief, ask the leader to read it and remove anything they don't want to share. Then tell

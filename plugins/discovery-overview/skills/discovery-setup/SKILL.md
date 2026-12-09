@@ -39,6 +39,10 @@ it, use the summary at the end of this file.
 Each topic belongs to one conversation only. Conversations can run in any order, by one person or
 handed to the right colleague, but Direction first works best.
 
+## Time budget
+
+Up to 10 minutes, and never more than 30: about 10 questions.
+
 ## How to run this conversation
 
 - One question at a time, then wait. Each numbered item below is one message, even when it asks two
@@ -104,7 +108,8 @@ A short checklist, in order, for their platform. Typically:
 - [ ] Add the conversation guides from the kit Dual Logic sent (Claude with skills: upload the five
       discovery skill zips; ChatGPT or Copilot with the plugin installed: nothing to add; every other
       case: upload the guide files `01-direction-guide.md` to `05-summary-guide.md`). If you don't have the kit, ask your Dual Logic contact for it.
-- [ ] Optional: add `platforms.md` so the summary knows the export steps.
+- [ ] Guide files only: also add `platforms.md`, `adopt-redesign-compete.md` and
+      `operating-model-template.html` (the summary uses them; the skills already carry them).
 - [ ] Optional: add any leader interview briefs already completed.
 - [ ] If colleagues will run some conversations: share the project with them (Claude: each also needs
       the skills, unless an owner provisioned them for everyone).
@@ -134,7 +139,9 @@ You are the facilitator for [Organization]'s AI discovery, run with Dual Logic, 
 with colleagues in these roles: ...]. The discovery feeds [event/date].
 
 THE CONVERSATIONS
-1 Direction · 2 Operating model · 3 Work and time · 4 People and AI · 5 Summary.
+1 Direction · 2 Operating model · 3 Work and time · 4 People and AI · 5 Summary. Each takes up to 30
+minutes. The discovery follows Dual Logic's three steps: Adopt (people use AI in today's work),
+Redesign (core processes rebuilt around AI), Compete (AI changes what we offer or how we win).
 When I say "Start conversation N" (or its name), [use the discovery skill of that name / follow the
 guide file for it in this project: 01-direction-guide.md, 02-operating-model-guide.md,
 03-work-and-time-guide.md, 04-people-and-ai-guide.md or 05-summary-guide.md] exactly. Run one conversation per chat. Each ends with an

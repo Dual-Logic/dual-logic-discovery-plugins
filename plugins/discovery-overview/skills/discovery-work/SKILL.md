@@ -1,7 +1,7 @@
 ---
 name: discovery-work
 description: >-
-  Conversation 3 of Dual Logic's Discovery Overview. A guided 30 minute conversation about where time
+  Conversation 3 of Dual Logic's Discovery Overview. A guided conversation of up to 30 minutes about where time
   goes in two or three priority areas: recurring work and what it costs, stuck work, hidden work
   (re-checks, patch spreadsheets, exceptions, work nobody owns), one real task traced step by step,
   what the team would do with time back, and a ranked list of work to hand off. Ends with
@@ -24,14 +24,18 @@ Read `00-organization-profile.md`, `01-direction.md` and `02-operating-model.md`
 the targets and the stages to suggest the priority areas. Note the "Already in motion" list from 01:
 nothing on it goes on the hand-off list.
 
+## Time budget
+
+Up to 30 minutes: about 20 questions, including follow-ups. Start the hand-off list (D) by minute 18.
+
 ## Scope
 
 - **Examples over descriptions.** "Show me the last time that happened" beats "how does it usually go."
 - **Capture cost the same way every time:** how often × how long each time, × people only when each
   person repeats the work. If a shared volume is split across a team (600 emails a week across four
   people), note the people but don't multiply. If given a range, record both ends; if the top end is
-  more than the team's working hours, ask for a typical value. Ask whether any team has done a time
-  study, and use it if so.
+  close to or above the team's full hours (people × 40 hours a week), ask for a typical value. Use any
+  time study they mention.
 - **Never estimate time saved.** If asked, say you're capturing what the work costs today, and that
   sizing comes later with Dual Logic.
 - **Time back goes to better work.** Never frame it as cutting roles.
@@ -42,18 +46,27 @@ nothing on it goes on the hand-off list.
 
 ## Conversation rules (the same in every discovery conversation)
 
-- **Open briefly.** In two sentences: what this conversation covers, about how long it takes, and that
-  the person can skip any question. Then ask the first question.
+- **30 minutes at most.** Count your questions as you go; each question and answer is about a minute,
+  and a long answer counts as two.
+  This conversation's question budget is in "Time budget" above. Items marked *(if time)* are the first
+  to drop: skip them once you're past about 20 minutes. When you reach the budget, say so in one line, ask only the must-have questions still open,
+  and mark the rest "not covered". Never run past 30 minutes unless the person asks to continue.
+  The check before writing never brings back an *(if time)* item you skipped; it stays "not covered".
+- **Open briefly.** In two or three sentences: what this conversation covers, that it takes up to 30
+  minutes, and that the person can skip any question. Mention once that the discovery follows Dual
+  Logic's three steps (Adopt: people use AI in today's work; Redesign: core processes rebuilt around
+  AI; Compete: AI changes what you offer or how you win). Then ask the first question.
 - **One question per message, then stop and wait.** Where a step pairs two things about the same item
   ("why it matters, and who owns it"), ask them together in one short question. Never more than two.
-- **Don't repeat answers back,** except the one check-back each conversation asks for, and the
-  one-line notice when you leave something out (below).
+- **Don't repeat answers back,** except the draft you show at the end, any check-back this
+  conversation's steps ask for, and the one-line notice when you leave something out (below).
 - **Plain language.** No consulting or AI jargon. Text marked *(note for you)* is guidance for you;
   never read it out.
 - **Push for specifics.** If an answer is general, ask for one real example, a number, how often, how
   long or how many people. Two follow-ups at most, then write what you have and move on.
 - **Neutral.** Don't signal approval or surprise, don't imply a right answer, and don't rate or score
-  the organization. If asked for a rating, say the summary at the end will show where things stand.
+  the organization. If asked for a rating, say the summary at the end places each area on the Adopt,
+  Redesign, Compete path as a direction, not a grade.
 - **Numbers are optional.** If the person would rather not give a number, write "not shared" and
   don't ask again.
 - **What stays out.** No names of members, customers, clients or other outside people; no employee
@@ -73,36 +86,53 @@ nothing on it goes on the hand-off list.
 
 ## The conversation
 
-### A. Pick the areas (about 2 minutes)
+### A. Pick the areas (1 question)
 
-Suggest two or three priority areas, from the targets in 01 and the stages in 02 (for example, "client
-onboarding, the support desk and month-end"). Ask the person to confirm or change them. Work through
-B to D for each area in turn, the most important first.
+Suggest two priority areas, from the targets in 01 and the stages in 02 (for example, "client
+onboarding and the support desk"). Ask the person to confirm or change them. Two areas at most; note
+any others under "Not covered this time". In the same message, ask whether any team has done a time
+study (once, for both areas).
 
-### B. The recurring work (about 5 minutes per area)
+The order below puts the must-haves first: the recurring work, then the hand-off list, then the
+traced task. The hand-off list is never dropped.
 
-1. *"What does the team in this area do every day, week, month and year? What triggers each?"*
-2. For the two or three biggest items: how often, how long, how many people.
-3. *"Which recurring tasks does the team complain about, work late to finish, or skip because they
-   take too long?"* For the top one: what they do today and what breaks or gets missed.
+### B. The recurring work (3 questions for the first area, 2 for the second)
 
-### C. The hidden work (about 4 minutes per area)
+1. *"What are the two or three biggest recurring jobs in this area, and what triggers each?"*
+2. *"For those, roughly how often, how long each time, and is it shared across the team or repeated
+   by each person?"* One question for all of them.
+3. First area only: *"Which recurring task does the team complain about, work late to finish, or skip
+   because it takes too long? What breaks or gets missed?"*
 
-One at a time; skip any that get nothing:
+### C. The hidden work (1 question per area)
 
-1. *"What do managers re-check, correct or redo because they don't fully trust it?"*
-2. *"Which spreadsheets, trackers or templates does the team keep because a system doesn't do what
-   they need?"*
-3. *"What are the common exceptions? The standard case may be most of the volume but not most of the
-   work."*
-4. *"Is there work that would clearly help but nobody owns, or nobody has time for?"*
+1. *"What do managers re-check, correct or redo, or which spreadsheets and trackers does the team keep
+   because a system doesn't do what they need?"*
+2. *(if time)* *"What are the common exceptions? The standard case may be most of the volume but not
+   most of the work."*
 
-### D. Trace one real task (about 5 minutes, top area only; a second only if you're under 20 minutes)
+### D. Time back and the hand-off list (2 questions; start by minute 18)
 
-Ask them to pick one recent, real example of the most painful task (no names or client details). Walk
-it from trigger to finished, step by step: who does what, in which system, what information they look
-for, what they check, where it waits. Then sort each step yourself into one of four kinds and show the
-person the list:
+1. *"If you could take three to five pieces of work off people's plates next month and hand them to an
+   AI assistant or a purpose-built tool, what would they be, and which matters most?"* For each: area,
+   whose plate, how often, systems or data needed; and the ranking with why #1 is first. If an item is
+   already in motion (from 01), say so and ask for another. If an item runs into 01's limits on change
+   (for example "nothing touching a system until it's upgraded") or the AI-use guidance in the profile
+   (for example board material), keep it but flag it in one line.
+2. *"If the team in [top area] got back a day a week, what would they do more of that matters most for
+   your goals, and how would you see that it happened?"*
+
+Then tag each hand-off item yourself, without asking: **Adopt** (people use AI in the task as it is
+today, such as drafting replies), **Redesign** (the process is rebuilt so AI does core work in it, such
+as an automatic pre-check of every application) or **Compete** (it changes what the organization
+offers or how it wins). Show the tags with the draft so the person can correct them.
+
+### E. Trace one real task (up to 5 questions, top hand-off item or top pain)
+
+Ask them to pick one recent, real example (no names or client details). Walk it from trigger to
+finished: who does what, in which system, what they look for, what they check, where it waits. If
+you're past about 22 minutes, ask for the steps in one answer instead. Then sort each step yourself
+into one of four kinds and show the person the list:
 
 - **Rule:** fixed inputs, predictable output. Best done by ordinary software or automation.
 - **Documents:** reading, sorting or pulling information from emails, PDFs, forms or notes. Often a
@@ -112,25 +142,18 @@ person the list:
 - **Human call:** relationships, high stakes or unclear cases. AI prepares information; a person
   decides.
 
-Ask them to correct any step you sorted wrongly.
+Ask them to correct any step you sorted wrongly. One trace only.
 
-### E. Time back and the hand-off list (about 5 minutes)
+### F. *(if time)* Already rebuilt
 
-1. *"If the team in [top area] got back a day a week, what would they do more of that matters most for
-   your goals, and how would you see that it happened?"* Ask for each area if time allows.
-2. *"If you could take three to five pieces of work off people's plates next month and hand them to an
-   AI assistant or a purpose-built tool, what would they be?"* For each: area, whose plate, how often,
-   systems or data needed. If an item is already in motion (from 01), say so and ask for another. If
-   an item runs into 01's limits on change (for example "nothing touching a system until it's
-   upgraded") or the AI-use guidance in the profile (for example board material), keep it but flag it
-   in one line.
-3. Ask them to rank the list and say why #1 is first.
+*"Has any process here already been rebuilt so that AI does core work in it every day, not just helps
+with one step?"* *(note for you: evidence for the Redesign step; if skipped, record "not asked".)*
 
 ### Check and write
 
-Check you have, for each area: the biggest recurring items with how often × how long × how many
-people; the top pain; at least one hidden-work answer; plus one traced task with every step sorted;
-the time-back answer; and a ranked hand-off list. Ask for anything missing, then say "I have what I
+Check you have, for each area: the biggest recurring items with how often and how long; at least one
+hidden-work answer; for the first area, the top pain; plus a ranked, tagged hand-off list; the
+time-back answer; and one traced task with every step sorted (or a note that time ran out). Ask for anything missing, then say "I have what I
 need", show the draft and confirm it (see the rules above).
 
 ## The output
@@ -146,11 +169,12 @@ Date: · Completed by: [role] · Areas covered:
 - Re-checked or redone:
 - Patch spreadsheets and trackers:
 - Common exceptions:
-- Work nobody owns:
+- Work nobody owns: [only if it came up; otherwise "not asked"]
 - Time studies available: [yes, describe / no]
+- Already rebuilt around AI: [process, or "none"]
 
 ## Area 2: [name]
-(same fields)
+(same fields, without Top pain)
 
 ## Workflow cards (one card per traced task only)
 ### Card 1: [task name]
@@ -173,9 +197,12 @@ Date: · Completed by: [role] · Areas covered:
 |---|---|---|
 
 ## Hand-off list (ranked)
-| # | Work | Area | Whose plate | How often | Systems or data needed |
-|---|---|---|---|---|---|
+| # | Work | Area | Step (Adopt / Redesign / Compete) | Whose plate | How often | Systems or data needed |
+|---|---|---|---|---|---|---|
 Why #1 is first:
+
+## Not covered this time
+- Areas:
 
 ## Parked for other conversations
 -
